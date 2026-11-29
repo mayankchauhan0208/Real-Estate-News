@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T14:49:10.501Z",
+  "updatedAt": "2026-11-29T01:29:28.329Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17107,6 +17107,31 @@
       "claimedAt": "2026-11-28T14:49:08.369Z",
       "expiresAt": "2026-11-28T15:04:08.369Z",
       "finalizedAt": "2026-11-28T14:49:10.501Z"
+    },
+    {
+      "claimId": "40f9de52-9aed-408a-943c-23fce254852e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://livehindustan.com/ncr/new-noida-developed-on-land-spanning-80-villages-with-114-sectors-201795911104530.html",
+        "title-city:नए न एड क त य र श र 80 ग व क जम न पर 114 स क टर बस ए ज ए ग|noida",
+        "dedupe:0e0902ea687086f57ffe7757e71189c59f8711c07e476415a5251d8d0aa81ad6",
+        "dedupe:4ad5128c5a326d1773b0b1b1d85fcc7908efd2d1049fec711f79a930cff03a3d",
+        "dedupe:cc8a84c79c1e372624b45089a549a892e82014b43f9169290a9d4450e1117101",
+        "dedupe:dae9694d14017a838f69ca3e1eacf45d841c39b304f3ba5fbbdcb42b93307471",
+        "dedupe:88f342db337131cf3a6c9d9f8732f6fd6db48f1bc70e21125661e8666bc0e90a",
+        "dedupe:f6852e2c797c01c05113c52ba98b1944939d8a2971f4049598bc57483d73f6a2"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-29T01:29:28.329Z",
+      "expiresAt": "2026-11-29T01:44:28.329Z"
     }
   ]
 }
