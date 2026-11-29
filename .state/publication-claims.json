@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T01:29:30.445Z",
+  "updatedAt": "2026-11-29T12:12:38.876Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17133,6 +17133,30 @@
       "claimedAt": "2026-11-29T01:29:28.329Z",
       "expiresAt": "2026-11-29T01:44:28.329Z",
       "finalizedAt": "2026-11-29T01:29:30.445Z"
+    },
+    {
+      "claimId": "a086e545-4c2e-43af-8120-ec4442013d78",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/infrastructure/three-new-townships-in-prayagraj-to-meet-housing-demand/136266619",
+        "title-city:three new townships in prayagraj to meet housing demand|allahabad",
+        "dedupe:f24a36793c897ed0e5d26c40817f429e7b4df89ae69d7c720c9c147c75ca22fc",
+        "dedupe:49f10b598b105e3c7b0e722376054abf972e575f3f5772c0c4aa2a006b87c7d4",
+        "dedupe:f7159ef8c0a08ae9ba3d71a432110a6899f38843eacdda7d55c64afc93f7a911",
+        "dedupe:36fdc74d6bec68b25b984e43f4f74e6298725156c890bce4ec449aeaaab59895",
+        "dedupe:e1452026ec82680e40e9be5cf2f4a317bf8f23d2e4edc9a10c756d3a1d663135"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "allahabad",
+      "canonicalEventCity": "allahabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "allahabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-29T12:12:38.876Z",
+      "expiresAt": "2026-11-29T12:27:38.876Z"
     }
   ]
 }
