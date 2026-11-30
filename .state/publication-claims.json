@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T14:55:55.338Z",
+  "updatedAt": "2026-11-30T14:56:06.020Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17444,6 +17444,31 @@
       "claimedAt": "2026-11-30T14:55:52.554Z",
       "expiresAt": "2026-11-30T15:10:52.554Z",
       "finalizedAt": "2026-11-30T14:55:55.338Z"
+    },
+    {
+      "claimId": "6c0987ec-3a34-43b6-976e-11041917f309",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://outlookmoney.com/invest/delhis-luxury-housing-market-gets-a-boost-from-redevelopment-and-premium-residential-demand",
+        "title-city:delhi luxury housing market redevelopment premium demand drive growth|new_delhi",
+        "dedupe:91683f6cc1dc3199b4e3279444ae1db8e27c350ef1cd807b85c5c93d17c0f795",
+        "dedupe:dea4270d62642b5017a6ffddc6fd5b3fe101ebc075683f2e1009db3926184813",
+        "dedupe:161b6be014a457fdba56c61362732aa4068299e1c4dcd8249698948a81f9de6e",
+        "dedupe:806e31e101cf184b5dfc40487c34a97e4f465182af9ac3af71a48277037d6a64",
+        "dedupe:85fa2398d6262bfd2b33cf54e32dd60fe096c9b5819197870c05b9cdf1f32808",
+        "dedupe:50bba627b9864576367b5f014cbcc338486d8b4866b11c926ba655029534806f"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T14:56:06.020Z",
+      "expiresAt": "2026-11-30T15:11:06.020Z"
     }
   ]
 }
