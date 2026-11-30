@@ -2520,6 +2520,22 @@ function getSourceRetryAttempts() {
   return Math.min(getPositiveIntegerEnv("SOURCE_RETRY_ATTEMPTS", 4), 4);
 }
 
+function isReraAuthoritySource(sourceUrl) {
+  try {
+    const host = new URL(sourceUrl).hostname.replace(/^www\./, "").toLowerCase();
+    return host.includes("rera") && (host.endsWith(".gov.in") || host.endsWith("mahaonline.gov.in"));
+  } catch {
+    return false;
+  }
+}
+
+function getSourceAttemptTimeoutMs(sourceUrl, remainingMs, timeoutMsOverride = getSourceTimeoutMs()) {
+  // RERA portals frequently fail before a 90-second request expires. Reserve
+  // bounded slices so all four configured attempts can actually occur.
+  const perAttemptLimit = isReraAuthoritySource(sourceUrl) ? 20_000 : timeoutMsOverride;
+  return Math.max(1, Math.min(perAttemptLimit, timeoutMsOverride, remainingMs));
+}
+
 function getSourceCleanupReserveMs() {
   return Math.max(30_000, getPositiveIntegerEnv("SOURCE_CLEANUP_RESERVE_MS", 180_000));
 }
@@ -10880,7 +10896,8 @@ async function fetchSourceWithRetry(sourceUrl, timeoutMsOverride = getSourceTime
       if (remainingMs <= getSourceMinimumSafeStartWindowMs()) {
         throw createBudgetExhaustedError("source budget exhausted before attempt");
       }
-      return { articles: await fetchSourceWithTimeout(sourceUrl, Math.min(timeoutMsOverride, remainingMs), options), attempts: attempt };
+      const attemptTimeoutMs = getSourceAttemptTimeoutMs(sourceUrl, remainingMs, timeoutMsOverride);
+      return { articles: await fetchSourceWithTimeout(sourceUrl, attemptTimeoutMs, options), attempts: attempt };
     } catch (error) {
       lastError = error;
       if (error?.sourceStatus === "BUDGET_EXHAUSTED" || isSourceExecutionTimeout(error)) throw error;
@@ -11978,6 +11995,7 @@ export {
   fetchSourceWithTimeout,
   execFileWithHardTimeout,
   getSourcePageUrls,
+  getSourceAttemptTimeoutMs,
   getSourceUrls,
   getGeographicAliasAudit,
   getArticleFinalState,

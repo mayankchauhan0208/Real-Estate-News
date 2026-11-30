@@ -14,6 +14,7 @@ import {
   localQualityJudge,
   needsLocalQualityReview,
   getSourcePageUrls,
+  getSourceAttemptTimeoutMs,
   getSourceUrls,
   getArticleFinalState,
   getArticleTrace,
@@ -55,6 +56,9 @@ assert.deepEqual(getSourceRecoveryAliases("https://rera.py.gov.in/"), ["https://
 assert.equal(getResponseBodyMaxBytes("https://www.bptp.com/media"), 8 * 1024 * 1024, "BPTP's verified media listing gets a bounded dedicated HTML allowance");
 assert.equal(getResponseBodyMaxBytes("https://example.com/news"), 4 * 1024 * 1024, "generic HTML must retain the anti-starvation body cap");
 assert.equal(getResponseBodyMaxBytes("https://rera.wb.gov.in/notice.php"), 1 * 1024 * 1024, "West Bengal RERA keeps its stricter known portal cap");
+assert.equal(getSourceAttemptTimeoutMs("https://gujrera.gujarat.gov.in", 90_000), 20_000, "RERA portals reserve bounded time for all configured retry attempts");
+assert.equal(getSourceAttemptTimeoutMs("https://gujrera.gujarat.gov.in", 12_000), 12_000, "RERA retry slices never exceed the remaining source budget");
+assert.equal(getSourceAttemptTimeoutMs("https://example.com/feed", 90_000), 90_000, "non-RERA sources retain their existing source deadline");
 
 const reportedOffTopicArticles = [
   {
