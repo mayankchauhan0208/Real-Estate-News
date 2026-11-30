@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T08:30:28.245Z",
+  "updatedAt": "2026-11-30T08:30:30.902Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17184,7 +17184,7 @@
     },
     {
       "claimId": "85169026-6873-4227-bbb3-04715eef4676",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://magicbricks.com/news/kavya-marans-100-crore-home-how-many-luxury-flats-could-you-buy-in-chennai-for-this-price-pmmb/153116.html",
         "title-city:kavya maran s 100 crore home how many luxury flats could you buy in chennai for this price|chennai",
@@ -17206,7 +17206,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-11-30T08:30:28.245Z",
-      "expiresAt": "2026-11-30T08:45:28.245Z"
+      "expiresAt": "2026-11-30T08:45:28.245Z",
+      "finalizedAt": "2026-11-30T08:30:30.902Z"
     }
   ]
 }
