@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T08:30:56.434Z",
+  "updatedAt": "2026-11-30T09:53:49.643Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17262,6 +17262,30 @@
       "claimedAt": "2026-11-30T08:30:53.698Z",
       "expiresAt": "2026-11-30T08:45:53.698Z",
       "finalizedAt": "2026-11-30T08:30:56.434Z"
+    },
+    {
+      "claimId": "1a52029b-ffa5-4c38-9f63-b364094e958a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://infra.economictimes.indiatimes.com/news/corporate/noel-tata-withholds-approval-of-tata-sons-board-minutes-over-chandrasekarans-reappointment-record-sources/136288079",
+        "title-city:noel tata withholds approval of tata sons board minutes over chandrasekaran s reappointment record sources|mumbai",
+        "dedupe:519ee5205835157d221c9b518d70b0f4248f8af69c0d973d2549e340d245f7c5",
+        "dedupe:8206b1ccab7310116d093dd89d3045a2d8a0aee83b90416b0a1b68c08113b527",
+        "dedupe:2f953a4eb4391b0a191d3a5c5969c1a939bb781afcca378a2b7ffd2a8bc7f891",
+        "dedupe:79a02ded0a628a44463aa6b81c2c7ffcbc8727a603c6fdb4d73099abbb922abb",
+        "dedupe:456ecb0c74bf552d39bc469ad37ef975101108f7dfc58baf522a4bc88d3ea9c0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T09:53:49.643Z",
+      "expiresAt": "2026-11-30T10:08:49.643Z"
     }
   ]
 }
