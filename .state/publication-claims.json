@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T12:45:29.864Z",
+  "updatedAt": "2026-11-30T12:45:32.633Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17341,7 +17341,7 @@
     },
     {
       "claimId": "1dd46c00-da28-4330-b559-47e2b0354def",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/m3m-group-holds-foundation-ceremony-for-gurgaon-international-city/101184",
         "title-city:m3m group holds foundation ceremony for gurgaon international city|gurugram",
@@ -17361,7 +17361,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-11-30T12:45:29.864Z",
-      "expiresAt": "2026-11-30T13:00:29.864Z"
+      "expiresAt": "2026-11-30T13:00:29.864Z",
+      "finalizedAt": "2026-11-30T12:45:32.633Z"
     }
   ]
 }
