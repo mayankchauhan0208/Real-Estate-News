@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T12:45:32.633Z",
+  "updatedAt": "2026-11-30T12:45:42.896Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17363,6 +17363,32 @@
       "claimedAt": "2026-11-30T12:45:29.864Z",
       "expiresAt": "2026-11-30T13:00:29.864Z",
       "finalizedAt": "2026-11-30T12:45:32.633Z"
+    },
+    {
+      "claimId": "fdb4e048-fa95-4ad4-a7ac-b017cdbd52a7",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/neoliv-launches-43-acre-forest-theme-project-in-khopoli-near-mumbai-aims-600-crore-revenue-potential-101796039209412.html",
+        "title-city:neoliv launches 43 acre forest theme project in khopoli near mumbai aims 600 crore revenue potential|mumbai",
+        "dedupe:58f9c0e3a0d898244a5f6d2861b629acd1d795914f32266e339c3173e517c3ae",
+        "dedupe:cb5a48fd877c6314d849a57fea13d408ac13fd54cfb631607bdd932bb286fb57",
+        "dedupe:4934705ad66b29c7c339d56a1a26cc4730c29289ef32a7238e8a37db9c9329c8",
+        "dedupe:3e012a6808bd05e7a3350907768c905ff2dd94c991850622bbe0c44ec2a4885d",
+        "dedupe:neoliv launches acre forest theme khopoli near mumbai aims revenue potential|scale:43-acre|amount:600-crore|mumbai",
+        "dedupe:c4b84250dcff1e34e25c0cfb308947645d58adc242f3782dd173cc84fb2e0e49",
+        "dedupe:41e29a746e6cbb90d9f91a933a2bf2bc7a24cee5ea7a687f6d89b874793f2839"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T12:45:42.896Z",
+      "expiresAt": "2026-11-30T13:00:42.896Z"
     }
   ]
 }
