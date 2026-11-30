@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T14:08:03.343Z",
+  "updatedAt": "2026-11-30T14:08:05.635Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17393,7 +17393,7 @@
     },
     {
       "claimId": "cdf528fd-f5bd-478c-aa92-b4aaa230197f",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/srijan-realty-buys-kolkata-tech-park-owner-for-rs-170-crore/articleshow/136295540.cms",
         "title-city:srijan realty buys kolkata tech park owner for rs 170 crore|kolkata",
@@ -17416,7 +17416,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-11-30T14:08:03.343Z",
-      "expiresAt": "2026-11-30T14:23:03.343Z"
+      "expiresAt": "2026-11-30T14:23:03.343Z",
+      "finalizedAt": "2026-11-30T14:08:05.635Z"
     }
   ]
 }
