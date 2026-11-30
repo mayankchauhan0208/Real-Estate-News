@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T12:45:45.504Z",
+  "updatedAt": "2026-11-30T14:08:03.343Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17390,6 +17390,33 @@
       "claimedAt": "2026-11-30T12:45:42.896Z",
       "expiresAt": "2026-11-30T13:00:42.896Z",
       "finalizedAt": "2026-11-30T12:45:45.504Z"
+    },
+    {
+      "claimId": "cdf528fd-f5bd-478c-aa92-b4aaa230197f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/srijan-realty-buys-kolkata-tech-park-owner-for-rs-170-crore/articleshow/136295540.cms",
+        "title-city:srijan realty buys kolkata tech park owner for rs 170 crore|kolkata",
+        "dedupe:6c24865768e973240e671360003818bd9e3786f5401f988cb4095b6df0e35e3b",
+        "dedupe:b0c9eae0347465fcd5a1db8c6a694bcabe6efc3c864e1166063751af66aaee00",
+        "dedupe:603457f5225c47da6bb9d52cb1850939a8ffbddd0714803ae28e862608db0bc0",
+        "dedupe:a70610d6ff5589d40c296e6bee3aaaa429d243c834f43d42da9493ef5545f14d",
+        "dedupe:srijan buys kolkata tech park owner|amount:170-crore|kolkata",
+        "dedupe:4ceb4631d5ceab3e27fad860c5ec9fb744f2942a85ebfb7ae507af46c8aafd87",
+        "dedupe:5017001b89c9255e13d51e77cfb584145c17a14bb1a8f900497abbb69ea4af46",
+        "dedupe:17f65564d7cf0f6bdf7264a9e41a097317f8af10e3ccca619255627e19478269"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T14:08:03.343Z",
+      "expiresAt": "2026-11-30T14:23:03.343Z"
     }
   ]
 }
