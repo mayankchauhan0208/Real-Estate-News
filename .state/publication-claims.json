@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T08:30:43.118Z",
+  "updatedAt": "2026-11-30T08:30:53.698Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17236,6 +17236,31 @@
       "claimedAt": "2026-11-30T08:30:40.719Z",
       "expiresAt": "2026-11-30T08:45:40.719Z",
       "finalizedAt": "2026-11-30T08:30:43.118Z"
+    },
+    {
+      "claimId": "d926b03f-2d45-477a-a732-1b61a8e99235",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/hoabl-to-invest-over-2-000-crore-in-land-acquisition-over-next-three-years-eyes-expansion-in-ujjain-varanasi-khopoli-kamshet-and-the-konkan-belt-101796022821535.html",
+        "title-city:hoabl to invest over 2 000 crore in land acquisition over next three years eyes expansion in ujjain varanasi|hyderabad",
+        "dedupe:404f90b37d94859c13aeccf0224c5c663d28e1baff5604389c8411acb980c053",
+        "dedupe:f7d68915eee6d21dea2bc6e8cecf1f2275b4d6819af93ff72fa77996b5b2f5f5",
+        "dedupe:a45156730d3602f3eadf531cc2888a467dbf2436e6b9ac7c0c7f60aa49927741",
+        "dedupe:36568cea2c7b741701fa28cc10ad6ddcc7081db49e3923e93371a7ed640752e1",
+        "dedupe:0664a9523c61c2c90cf48ddeb3e1e34c60bfe54fab0f7df8866b002a2f8a8836",
+        "dedupe:af017a31de3aadb8841de2ea88b23016f4d6d8638097da1f93f3566277dde728"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T08:30:53.698Z",
+      "expiresAt": "2026-11-30T08:45:53.698Z"
     }
   ]
 }
