@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T10:40:15.713Z",
+  "updatedAt": "2026-11-30T12:01:23.737Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17313,6 +17313,30 @@
       "claimedAt": "2026-11-30T10:40:13.432Z",
       "expiresAt": "2026-11-30T10:55:13.432Z",
       "finalizedAt": "2026-11-30T10:40:15.713Z"
+    },
+    {
+      "claimId": "6d530a75-33bf-4933-92f5-1e32756d1048",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/jaipur-development-body-to-launch-residential-schemes-in-december/136287364",
+        "title-city:jaipur development body to launch residential schemes in december|jaipur",
+        "dedupe:983db3e679c5ffb0bcf1a6957943133667b25bd33b9c2fafc4ac8436dd7bed73",
+        "dedupe:bf782f08b6f255351361ec9c7aab2a3a26a635e811e45af1db6b64ae91c351e0",
+        "dedupe:e7432c75acb139c115d77990b9cd5bbc7ec2e0981b8ac5d6902d190ec78dc4cf",
+        "dedupe:55bd429e2c01fa4712a502d0561d034b48073d6d12379e62cbdfad82f6843cb1",
+        "dedupe:3d92799959919cf20e09e37cdb3d4f3af735864b0f044c22cd75572d32686d26"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "jaipur",
+      "canonicalEventCity": "jaipur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "jaipur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T12:01:23.737Z",
+      "expiresAt": "2026-11-30T12:16:23.737Z"
     }
   ]
 }
