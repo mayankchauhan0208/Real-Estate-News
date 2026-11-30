@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T08:30:30.902Z",
+  "updatedAt": "2026-11-30T08:30:40.719Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17208,6 +17208,33 @@
       "claimedAt": "2026-11-30T08:30:28.245Z",
       "expiresAt": "2026-11-30T08:45:28.245Z",
       "finalizedAt": "2026-11-30T08:30:30.902Z"
+    },
+    {
+      "claimId": "a701a954-102b-49a4-9c33-439daecd62c6",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/srijan-realty-acquires-salt-lake-land-parcel-kolkata-rs-170-crore-126113000425_1.html",
+        "title-city:srijan realty acquires 3 5 acre kolkata land parcel for 170 crore|kolkata",
+        "dedupe:424aead2834fa3c985ee585da411bf9582b4631509511a7e195cdcb29dfe5a70",
+        "dedupe:889c51db0343033fcc3132a86b6f7cd3270f82a6bc5af2069fd9f5940cb6b12c",
+        "dedupe:ca74a86288d42fe5843a4653f0b0c4f696b59e49a1869ea6523723a8bea5b74f",
+        "dedupe:d43e5705293ae7632f895a5e4d78bdfff79dad361d85d43de733b4d3b7a574d5",
+        "dedupe:srijan acquires acre kolkata land parcel|scale:3.5-acre|amount:170-crore|kolkata",
+        "dedupe:b6778f6b17f75b7d19261b56f9763bcd39379d12095c60cee27bd6f0c6ee3223",
+        "dedupe:f16d7e955a43fa523aba48b0d44d650e8d94cd3db0a99489a55da64d0bdb8bb7",
+        "dedupe:b96cded6d4a6a91a663b3f249195624a42cdd8d421f5f7f9aa050a6bd9cf6b57"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T08:30:40.719Z",
+      "expiresAt": "2026-11-30T08:45:40.719Z"
     }
   ]
 }
