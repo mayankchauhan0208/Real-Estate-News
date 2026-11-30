@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T09:53:52.046Z",
+  "updatedAt": "2026-11-30T10:40:13.432Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17287,6 +17287,31 @@
       "claimedAt": "2026-11-30T09:53:49.643Z",
       "expiresAt": "2026-11-30T10:08:49.643Z",
       "finalizedAt": "2026-11-30T09:53:52.046Z"
+    },
+    {
+      "claimId": "e66d2651-8ac8-49c9-ae36-1d9b02cf3d9b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/sumadhura-group-to-invest-rs-6-billion-in-tamil-nadu-industrial-park/101171",
+        "title-city:sumadhura group to invest rs 6 billion in tamil nadu industrial park|chennai",
+        "dedupe:f7ea0f8f2d0db1d2f54b10fb10c98245759a1e65053da64edbb1e1b1a072fe77",
+        "dedupe:7362e5806100a2477722d80f707bf12a0732c12ac1e66b0151bd82c1454c3ae5",
+        "dedupe:7917502d9e9be1d9eab588ab7133551b8bf617aa9b7425962ad4693fda4b14c3",
+        "dedupe:sumadhura group tamil nadu industrial park|amount:6-billion|chennai",
+        "dedupe:21c27cba4873c8e1595f6aadcc0406681d3a93864f26704594226d210d2131ad",
+        "dedupe:c181922a79a2cc0491c86ba9599188ce12429280bcb6c1bc01a4846e8c09d388"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T10:40:13.432Z",
+      "expiresAt": "2026-11-30T10:55:13.432Z"
     }
   ]
 }
