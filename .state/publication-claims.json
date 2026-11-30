@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T14:08:05.635Z",
+  "updatedAt": "2026-11-30T14:55:52.554Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17418,6 +17418,31 @@
       "claimedAt": "2026-11-30T14:08:03.343Z",
       "expiresAt": "2026-11-30T14:23:03.343Z",
       "finalizedAt": "2026-11-30T14:08:05.635Z"
+    },
+    {
+      "claimId": "94477732-b7d4-44fd-8b41-84daa5563aa2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/pharma-firm-promoter-ajay-agarwal-buys-258-crore-luxury-apartment-in-mumbais-juhu-101796034495433.html",
+        "title-city:pharma firm promoter ajay agarwal buys 258 crore luxury apartment in mumbai s juhu|mumbai",
+        "dedupe:7f518387a965b709a388476bb0fde20722adaf19efc8df24ff249bd9dc32a94a",
+        "dedupe:6dae2b9929900c6487ad54bc6b1b75058a1937ea598156d723b7311c931fea21",
+        "dedupe:498d63ba6531e9f2dbc8ffa5df42a85f0d738b1b766189a858515756ca46bf5c",
+        "dedupe:43c25226b6d001774fd3e902745c8f7c68f57474286fd64cfa092033b8608866",
+        "dedupe:af2b4962c6a995731981487fcc2130050e512cb0a362220654579d28e7f7b9c0",
+        "dedupe:172fd4c72eb6f89d5323a6361e32dc55c87bfab23e3967cf465dc42821b806c6"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T14:55:52.554Z",
+      "expiresAt": "2026-11-30T15:10:52.554Z"
     }
   ]
 }
