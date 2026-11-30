@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T12:12:41.121Z",
+  "updatedAt": "2026-11-30T05:33:44.972Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17158,6 +17158,28 @@
       "claimedAt": "2026-11-29T12:12:38.876Z",
       "expiresAt": "2026-11-29T12:27:38.876Z",
       "finalizedAt": "2026-11-29T12:12:41.121Z"
+    },
+    {
+      "claimId": "5847ad2b-9ec5-44a5-b060-a0edc0525ae2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/kolkata-and-guwahati-attract-over-rs-5000-crore-in-mall-investments-as-retail-shifts-east/articleshow/136281297.cms",
+        "title-city:kolkata and guwahati attract over rs 5 000 crore in mall investments as retail shifts east|guwahati",
+        "dedupe:eb58419cfbf0ca76755795b29d2801ba1f82f92a14ae13aa7ddb62536e8d1017",
+        "dedupe:56804042e37526851c0c9e012e14bd0a02efdaa39718b3844285a59002464be6",
+        "dedupe:02218ec65eafb310e7473123f89e4664518c6f9f4601baf85e5e7f650231372c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "guwahati",
+      "canonicalEventCity": "guwahati",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "guwahati"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-11-30T05:33:44.972Z",
+      "expiresAt": "2026-11-30T05:48:44.972Z"
     }
   ]
 }
