@@ -7573,6 +7573,12 @@ function isNegativeNews(article) {
     return true;
   }
 
+  // Rental-market oversupply is an adverse market update even when it does
+  // not use the broader residential-inventory vocabulary above.
+  if (/\b(?:to-let boards? (?:rise|surge|increase)|rental supply grows? faster than (?:tenant )?demand|rental (?:market )?(?:oversupply|downturn|slump)|vacanc(?:y|ies) (?:rise|rising|increase|increasing)|(?:falling|declining) rents?)\b/i.test(`${primaryText} ${bodyText}`)) {
+    return true;
+  }
+
   // A legal order that freezes, bars, or bans property activity is adverse
   // even if it contains words such as construction or development.
   if (isAdverseConstructionRestrictionArticle(article)) {

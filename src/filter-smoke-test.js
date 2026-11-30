@@ -2034,6 +2034,17 @@ assert.match(
 
 assert.match(
   reasons({
+    title: "Hyd: To-let Boards Rise As Rental Mkt Gets Competitive",
+    description: "Hyderabad's rental housing market is becoming increasingly competitive as rental supply grows faster than tenant demand.",
+    articleText: "Rental supply is growing faster than tenant demand, increasing vacancy and pressure on rents in Hyderabad.",
+    newsLink: "https://example.com/hyderabad-rental-oversupply"
+  }).join("; "),
+  /negative/i,
+  "adverse rental-market oversupply must not publish as positive real-estate news"
+);
+
+assert.match(
+  reasons({
     title: "Gurugram's built-up area expands 64% in a decade: GIS study",
     description: "The built-up area expansion signals infrastructure growth and real estate market momentum in Gurugram.",
     articleText: "The city has seen positive development, housing demand and infrastructure-led real estate growth.",
