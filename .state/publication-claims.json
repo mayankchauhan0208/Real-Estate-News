@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T10:40:13.432Z",
+  "updatedAt": "2026-11-30T10:40:15.713Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17290,7 +17290,7 @@
     },
     {
       "claimId": "e66d2651-8ac8-49c9-ae36-1d9b02cf3d9b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/sumadhura-group-to-invest-rs-6-billion-in-tamil-nadu-industrial-park/101171",
         "title-city:sumadhura group to invest rs 6 billion in tamil nadu industrial park|chennai",
@@ -17311,7 +17311,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-11-30T10:40:13.432Z",
-      "expiresAt": "2026-11-30T10:55:13.432Z"
+      "expiresAt": "2026-11-30T10:55:13.432Z",
+      "finalizedAt": "2026-11-30T10:40:15.713Z"
     }
   ]
 }
