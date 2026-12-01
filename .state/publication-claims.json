@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T09:34:22.389Z",
+  "updatedAt": "2026-12-01T10:20:37.654Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17650,6 +17650,31 @@
       "claimedAt": "2026-12-01T09:34:20.119Z",
       "expiresAt": "2026-12-01T09:49:20.119Z",
       "finalizedAt": "2026-12-01T09:34:22.389Z"
+    },
+    {
+      "claimId": "a3bcd644-15a3-4bf3-9285-6ba437573405",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://outlookmoney.com/invest/jaipur-development-authority-to-launch-two-residential-plot-schemes-in-december-on-bjp-governments-anniversary",
+        "title-city:jaipur jda residential schemes 2026 locations plot rates and application process|jaipur",
+        "dedupe:07c4cb904e2d508daeb89ffccc9421cbf845a0421bfc8abd0696828853443d29",
+        "dedupe:8e9c0d8eda8e1a4b1d1ae70d3accdae5b94c47c9ed901fcba30bf9dc0e7ffe55",
+        "dedupe:a811a7c4d4a217653cedb8d73d3d6edeceef38eb4315f65e1eaeb362b250bdc3",
+        "dedupe:378060de62b5fd8220f759f3f6c967d086f6e6eb50c69130056868863b9cebea",
+        "dedupe:813f4e5d1b07b58bad2e5e1052d2f4f15e029231d90a4808ea9164828d221b0f",
+        "dedupe:9852a437264f77cac1e7464f7552f5f194a98fc1a628f8479cf152eb5f3a3158"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "jaipur",
+      "canonicalEventCity": "jaipur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "jaipur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T10:20:37.654Z",
+      "expiresAt": "2026-12-01T10:35:37.654Z"
     }
   ]
 }
