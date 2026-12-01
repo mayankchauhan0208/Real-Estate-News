@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T06:06:02.198Z",
+  "updatedAt": "2026-12-01T06:06:10.990Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17547,6 +17547,31 @@
       "claimedAt": "2026-12-01T06:06:00.352Z",
       "expiresAt": "2026-12-01T06:21:00.352Z",
       "finalizedAt": "2026-12-01T06:06:02.198Z"
+    },
+    {
+      "claimId": "af443e94-b437-4624-a4cf-51c1805ee745",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/mumbai-real-estate-market-reports-10-929-property-registrations-in-november-2026-down-11-yoy-101796102427317.html",
+        "title-city:mumbai real estate market reports 10 929 property registrations in november 2026 down 11 yoy|mumbai",
+        "dedupe:56c539a2976a01f70a7d26a39c0eceff85a83b758b3bfe796ef787e472623596",
+        "dedupe:b06f328fed4c189827c98962f02280a3ff342d275a7d8a8d8c449986a060d111",
+        "dedupe:340829baaaa5d82942049635b630f4a4c0c11ecb4f8ae540ca05ad4b9a857d20",
+        "dedupe:cb85016e3f2d40a43ddd73b2ab2a4728e8d46ba7e45102ea9e1183c471e558f1",
+        "dedupe:cca963a6b801fa8a54cd6d3eeeffa98fd5a1ade269ac8c721963c0d9e8ed3e38",
+        "dedupe:76627935bd3174674916617988325b6c7f26a5c4362f15519dc1fe7451566f9c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T06:06:10.990Z",
+      "expiresAt": "2026-12-01T06:21:10.990Z"
     }
   ]
 }
