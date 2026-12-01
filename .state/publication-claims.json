@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T13:47:44.159Z",
+  "updatedAt": "2026-12-01T13:47:47.162Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17729,7 +17729,7 @@
     },
     {
       "claimId": "63ddad77-cd98-4b96-9531-97a792e6ede6",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/omaxe-hosts-live-punjabi-music-concert",
         "title-city:omaxe hosts live punjabi music concert featuring sharry mann in new chandigarh|chandigarh",
@@ -17750,7 +17750,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-01T13:47:44.159Z",
-      "expiresAt": "2026-12-01T14:02:44.159Z"
+      "expiresAt": "2026-12-01T14:02:44.159Z",
+      "finalizedAt": "2026-12-01T13:47:47.162Z"
     }
   ]
 }
