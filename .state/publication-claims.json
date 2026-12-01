@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T06:06:00.352Z",
+  "updatedAt": "2026-12-01T06:06:02.198Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17524,7 +17524,7 @@
     },
     {
       "claimId": "06a1890b-6fc4-422b-baa6-695d7be7798d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/vaishnavi-group-launches-45-acre-plotted-development-in-mysuru/101208",
         "title-city:vaishnavi group launches 45 acre plotted development in mysuru|mysore",
@@ -17545,7 +17545,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-01T06:06:00.352Z",
-      "expiresAt": "2026-12-01T06:21:00.352Z"
+      "expiresAt": "2026-12-01T06:21:00.352Z",
+      "finalizedAt": "2026-12-01T06:06:02.198Z"
     }
   ]
 }
