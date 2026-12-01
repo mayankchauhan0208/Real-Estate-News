@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T08:10:27.959Z",
+  "updatedAt": "2026-12-01T09:34:08.829Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17599,6 +17599,30 @@
       "claimedAt": "2026-12-01T08:10:24.975Z",
       "expiresAt": "2026-12-01T08:25:24.975Z",
       "finalizedAt": "2026-12-01T08:10:27.959Z"
+    },
+    {
+      "claimId": "f16b0a85-2f3b-49d1-aeca-99f9f50998fb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/property-registrations-in-mumbai-fall-11-in-november-2026-knight-frank/136317289",
+        "title-city:property registrations in mumbai fall 11 in november 2026 knight frank|mumbai",
+        "dedupe:1bd7e47901086f10c4e67371c2b91839c7acf232b77a820c93d9a2db37aeee4b",
+        "dedupe:1ce8642c1fea0305b83041abc2d92276cba12cec3849b841d4afa823c22d2432",
+        "dedupe:ee1e7cf07f1688ca3417aba41ab13f6d07c6739611ad713f4a802c7f1ccb36ac",
+        "dedupe:dd91031d49486b399124bd1f10cd9bbae553aecc72a97210f471387bcf1bb8bc",
+        "dedupe:5ac008930d2fb41a2234cde03e8ba95ce8b766e117d8aee1585c0e5d6048967e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T09:34:08.829Z",
+      "expiresAt": "2026-12-01T09:49:08.829Z"
     }
   ]
 }
