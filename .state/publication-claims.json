@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T05:18:31.816Z",
+  "updatedAt": "2026-12-01T06:05:49.281Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17496,6 +17496,30 @@
       "claimedAt": "2026-12-01T05:18:29.038Z",
       "expiresAt": "2026-12-01T05:33:29.038Z",
       "finalizedAt": "2026-12-01T05:18:31.816Z"
+    },
+    {
+      "claimId": "b8acf344-be90-4e7c-b836-53e0625d5b10",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/ihcl-opens-136-key-gateway-hotel-in-udupi-manipal/101209",
+        "title-city:ihcl opens 136 key gateway hotel in udupi manipal|udupi",
+        "dedupe:9660f19aa9e256968bcee5edab18a5c8aa44a3a186aac63ed04f92108a6b44dd",
+        "dedupe:480662426b8ef8449d29b432ff6be8d4fb076ec7073f9187008ae1dc4813626f",
+        "dedupe:210437644736b0b635a372b5bef211737acad3f24457816f86e3e67a2e2958db",
+        "dedupe:54a34c888bcb3107936d47b0378f957fc2c8fe4c0489dc475f83140c2ed0781b",
+        "dedupe:df5d280fcc7753577c9ffd65e4f2fd2d646e0fd267d10a23fd9f8ae482ee4bc0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "udupi",
+      "canonicalEventCity": "udupi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "udupi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T06:05:49.281Z",
+      "expiresAt": "2026-12-01T06:20:49.281Z"
     }
   ]
 }
