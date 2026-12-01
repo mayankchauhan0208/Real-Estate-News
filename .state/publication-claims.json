@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T12:25:28.378Z",
+  "updatedAt": "2026-12-01T12:25:31.430Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17704,7 +17704,7 @@
     },
     {
       "claimId": "9a73f2ce-5f84-4611-91e7-19de18cfd824",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/what-data-centres-need-/101293",
         "title-city:what data centres need|bangalore",
@@ -17724,7 +17724,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-01T12:25:28.378Z",
-      "expiresAt": "2026-12-01T12:40:28.378Z"
+      "expiresAt": "2026-12-01T12:40:28.378Z",
+      "finalizedAt": "2026-12-01T12:25:31.430Z"
     }
   ]
 }
