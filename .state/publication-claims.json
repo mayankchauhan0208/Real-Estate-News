@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T10:20:50.507Z",
+  "updatedAt": "2026-12-01T10:20:53.021Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17679,7 +17679,7 @@
     },
     {
       "claimId": "3e436ac8-2b7c-4593-aa7f-aa3607c145b4",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://magicbricks.com/news/anand-vihar-namo-bharat-station-may-soon-have-shops-offices-and-hotels-above-it-vcmb/153162.html",
         "title-city:anand vihar namo bharat station may soon have shops offices and hotels above it|anand",
@@ -17699,7 +17699,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-01T10:20:50.507Z",
-      "expiresAt": "2026-12-01T10:35:50.507Z"
+      "expiresAt": "2026-12-01T10:35:50.507Z",
+      "finalizedAt": "2026-12-01T10:20:53.021Z"
     }
   ]
 }
