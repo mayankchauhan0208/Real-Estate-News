@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T14:56:08.605Z",
+  "updatedAt": "2026-12-01T05:18:29.038Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17470,6 +17470,31 @@
       "claimedAt": "2026-11-30T14:56:06.020Z",
       "expiresAt": "2026-11-30T15:11:06.020Z",
       "finalizedAt": "2026-11-30T14:56:08.605Z"
+    },
+    {
+      "claimId": "7ff34428-c07d-4779-8af7-48d3b4d3834c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/infrastructure/roads-first-plots-later-delhi-development-bodys-nod-to-538-crore-for-narela-landpooling-hub/136313139",
+        "title-city:roads first plots later delhi development body s nod to 538 crore for narela landpooling hub|new_delhi",
+        "dedupe:764305065f51d00713b4ecce26b90ebec433c9f38c719b005ade40c2dd573628",
+        "dedupe:a65e960461aa6ac0c191d99ffd66be7b2163abfb7f8829cf39cdf53f49b6b064",
+        "dedupe:eb8815720c06f129e1534e782906df1489af92d82c0fd5187330437cb930e521",
+        "dedupe:roads first plots later delhi development body s nod narela landpooling hub|amount:538-crore|new_delhi",
+        "dedupe:ed20e74c811fa10fb85ed9fc3e39341a500d0f3abce6b508b0a4a9f019ffc588",
+        "dedupe:69176ed49a7f398c2f59987f9f9d467a586dbc9f5892ae5f55b0e034141a0438"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T05:18:29.038Z",
+      "expiresAt": "2026-12-01T05:33:29.038Z"
     }
   ]
 }
