@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T14:36:04.206Z",
+  "updatedAt": "2026-12-01T16:45:18.848Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17777,6 +17777,30 @@
       "claimedAt": "2026-12-01T14:36:01.138Z",
       "expiresAt": "2026-12-01T14:51:01.138Z",
       "finalizedAt": "2026-12-01T14:36:04.206Z"
+    },
+    {
+      "claimId": "98c5a503-7692-431f-bb1b-ccf7c8abab2e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/nagpur-metro-phase-3---55-km-expansion-planned-across-4-new-corridors-kamb/153176.html",
+        "title-city:nagpur metro phase 3 55 km expansion planned across 4 new corridors|nagpur",
+        "dedupe:3cabaf15f23077d8d072d59981c9588567a430ec94adc791b632d8dfce016833",
+        "dedupe:17fee1d7bdf1ad9c9887cb753691e8e4c19e4935b708e7553eadc1229c1a4d8a",
+        "dedupe:0730258094b3c99dc7073301a7d62cdb9509bff0d7a6290652248f0717d25af5",
+        "dedupe:d43f0fced42ac4ac1b170b50e09a7a763ee22d48614cfda46bf2f20f8b1ff34b",
+        "dedupe:0b2e78cedd2664f97fc38db7a64462171754bb79ad1b024edc3a78006bc0179a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "nagpur",
+      "canonicalEventCity": "nagpur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "nagpur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T16:45:18.848Z",
+      "expiresAt": "2026-12-01T17:00:18.848Z"
     }
   ]
 }
