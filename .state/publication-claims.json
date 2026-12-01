@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T06:06:13.026Z",
+  "updatedAt": "2026-12-01T08:10:24.975Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17573,6 +17573,31 @@
       "claimedAt": "2026-12-01T06:06:10.990Z",
       "expiresAt": "2026-12-01T06:21:10.990Z",
       "finalizedAt": "2026-12-01T06:06:13.026Z"
+    },
+    {
+      "claimId": "12210575-aca1-4e41-8c5f-49784d77ea0e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/ghaziabad-plans-920-crore-e-tram-network-24-km-route-to-connect-metro--namo-bharat-pmmb/153154.html",
+        "title-city:ghaziabad plans 920 crore e tram network 24 km route to connect metro and namo bharat|ghaziabad",
+        "dedupe:a6ea3eb1d8509a500df6f07c20b043647556474f97c64e2f80f60b91a454e31b",
+        "dedupe:83f8ead35c9538ba31ce66e2101cd653c02e20fa7de0bc8668a9bbbb53a6b136",
+        "dedupe:8d11e0891c364cb1d3defed4f61138346ff06c27d13441ae12a895da40279ad9",
+        "dedupe:ghaziabad plans e tram network km route connect metro namo bharat|amount:920-crore|ghaziabad",
+        "dedupe:dd534c271d90e1d2b3faf57d27a28fc0372a047ece22fc085553e7713fd13e0c",
+        "dedupe:a9f0221167e3256a08b32790fa2f45aa7f2999f494e2d167bc9b91c81b3afe3f"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T08:10:24.975Z",
+      "expiresAt": "2026-12-01T08:25:24.975Z"
     }
   ]
 }
