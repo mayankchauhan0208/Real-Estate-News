@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T09:34:20.119Z",
+  "updatedAt": "2026-12-01T09:34:22.389Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17627,7 +17627,7 @@
     },
     {
       "claimId": "9f4938e4-283b-4374-963d-3bf0f6ae02f1",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/allied-industries/vantrock-acquires-38-acres-in-haryana-plans-300-crore-warehousing-investment/136317535",
         "title-city:vantrock acquires 38 acres in haryana plans 300 crore warehousing investment|palwal",
@@ -17648,7 +17648,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-01T09:34:20.119Z",
-      "expiresAt": "2026-12-01T09:49:20.119Z"
+      "expiresAt": "2026-12-01T09:49:20.119Z",
+      "finalizedAt": "2026-12-01T09:34:22.389Z"
     }
   ]
 }
