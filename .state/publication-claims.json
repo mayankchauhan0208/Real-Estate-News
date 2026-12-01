@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T13:47:47.162Z",
+  "updatedAt": "2026-12-01T14:36:01.138Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17752,6 +17752,30 @@
       "claimedAt": "2026-12-01T13:47:44.159Z",
       "expiresAt": "2026-12-01T14:02:44.159Z",
       "finalizedAt": "2026-12-01T13:47:47.162Z"
+    },
+    {
+      "claimId": "7f769dd5-aea7-4a44-8b9d-934232718763",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/sumadhura-capitol-towers--building-beyond-boundaries/101295",
+        "title-city:sumadhura capitol towers building beyond boundaries|bangalore",
+        "dedupe:afb6e212afe4fe11fe6e4246b27f4385c784c17222b0cec49859a20fc8497d1a",
+        "dedupe:a6155f4059c60b993ea1edb9f8f7b09a3f539d017da72746d838bce7d618aa12",
+        "dedupe:203c45c96e799f6a3c693862b87f431b0de4ee58c167500a7fb7a7f8b9140c63",
+        "dedupe:aed6806c1d669a9c075e0c5312c321d78b982ded24c8a16a0ab1b36faa8b8096",
+        "dedupe:4ec4d22c0a88ae9d7fcfb4c91c75e3c101434fe4af4d11deb3fb35c6deaebc40"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-01T14:36:01.138Z",
+      "expiresAt": "2026-12-01T14:51:01.138Z"
     }
   ]
 }
