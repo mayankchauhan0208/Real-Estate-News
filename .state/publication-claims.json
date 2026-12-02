@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T05:40:09.748Z",
+  "updatedAt": "2026-12-02T05:40:20.019Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17827,6 +17827,32 @@
       "claimedAt": "2026-12-02T05:40:07.002Z",
       "expiresAt": "2026-12-02T05:55:07.002Z",
       "finalizedAt": "2026-12-02T05:40:09.748Z"
+    },
+    {
+      "claimId": "944b3ff4-3df9-453d-9b1c-8697332d67ae",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/puravankara-acquires-3.68-acre-land-parcel-in-bengaluru---s-hebbal/101298",
+        "title-city:puravankara acquires 3 68 acre land parcel in bengaluru s hebbal|bangalore",
+        "dedupe:8ecdbbcf49ac9e87d95ec2349a26190d6116618337ad2a31d9673177e0e05440",
+        "dedupe:1fc2d603395d194280165bfffd2f8359e8e41e8e66eeac87e787f5e0609f26e0",
+        "dedupe:d1c3ae99870cd5d09cf5860ce3e64c6b4d94872d809df0943669f045a45dcf32",
+        "dedupe:puravankara acquires acre land parcel bengaluru s hebbal|scale:3.68-acre|bangalore",
+        "dedupe:3a86b7a063f88d09edf31073ea77c42bc0e048e077ae74941b4c441dc87173ea",
+        "dedupe:5ebef20e65ec9a660f684335de7e590a9efd41c6f13afdcbb3b4d059d520bb6f",
+        "dedupe:62f79173cd4856180740947bbf46762eb4759a465af06e4586412f4b37250a52"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T05:40:20.019Z",
+      "expiresAt": "2026-12-02T05:55:20.019Z"
     }
   ]
 }
