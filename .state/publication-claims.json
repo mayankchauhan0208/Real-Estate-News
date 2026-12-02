@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T13:33:51.753Z",
+  "updatedAt": "2026-12-02T13:33:54.003Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18040,7 +18040,7 @@
     },
     {
       "claimId": "864dca00-63b2-42cc-8438-8fc6e714580e",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/luxury-is-the-tulip-infratechs-siddharth-jain",
         "title-city:luxury is the only viable option with spr land over rs 60 crore an acre says tulip infratech s siddharth jain|gurugram",
@@ -18062,7 +18062,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-02T13:33:51.753Z",
-      "expiresAt": "2026-12-02T13:48:51.753Z"
+      "expiresAt": "2026-12-02T13:48:51.753Z",
+      "finalizedAt": "2026-12-02T13:33:54.003Z"
     }
   ]
 }
