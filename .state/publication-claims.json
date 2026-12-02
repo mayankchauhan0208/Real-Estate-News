@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T05:40:07.002Z",
+  "updatedAt": "2026-12-02T05:40:09.748Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17805,7 +17805,7 @@
     },
     {
       "claimId": "74a45d20-dd2c-4579-85f3-8b7211c4800b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/vraj-krupa-group-partners-with-atul-agnihotri-for-pali-hill-redevelopment/101301",
         "title-city:vraj krupa group partners with atul agnihotri for pali hill redevelopment|pali",
@@ -17825,7 +17825,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-02T05:40:07.002Z",
-      "expiresAt": "2026-12-02T05:55:07.002Z"
+      "expiresAt": "2026-12-02T05:55:07.002Z",
+      "finalizedAt": "2026-12-02T05:40:09.748Z"
     }
   ]
 }
