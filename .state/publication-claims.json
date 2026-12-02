@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T11:24:31.343Z",
+  "updatedAt": "2026-12-02T11:24:33.659Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17986,7 +17986,7 @@
     },
     {
       "claimId": "52d8c88e-9d21-4333-aa09-aa77d679953d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/manasum-senior-living-partners-with-surya-projects",
         "title-city:manasum senior living partners with surya projects for 117 unit bengaluru development|bangalore",
@@ -18007,7 +18007,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-02T11:24:31.343Z",
-      "expiresAt": "2026-12-02T11:39:31.343Z"
+      "expiresAt": "2026-12-02T11:39:31.343Z",
+      "finalizedAt": "2026-12-02T11:24:33.659Z"
     }
   ]
 }
