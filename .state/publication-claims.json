@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T07:50:43.508Z",
+  "updatedAt": "2026-12-02T10:00:09.314Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17882,6 +17882,30 @@
       "claimedAt": "2026-12-02T07:50:41.558Z",
       "expiresAt": "2026-12-02T08:05:41.558Z",
       "finalizedAt": "2026-12-02T07:50:43.508Z"
+    },
+    {
+      "claimId": "69709804-fc35-452a-b39e-a1fbf6ec2de3",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/mumbai-property-registrations-reach-10-929-in-november;-revenue-hits-13-year-high/101326",
+        "title-city:mumbai property registrations reach 10 929 in november revenue hits 13 year high|mumbai",
+        "dedupe:77f5902b2bf9908a56fef6974f6a033afe5f65af46a3dcc7c9be5dc6004c4ef0",
+        "dedupe:e77254fb47dacf04097860f41b4f3e12202556ff8963a289fbdf4ac4697ff53d",
+        "dedupe:a99e1905aa2b3ae84ae899df493a12a529fd766c0ba35190d47da8da25280526",
+        "dedupe:cf1902df72a18ccdb9f57cfeb1df96404785aa817f73b00cce5802daeabb248b",
+        "dedupe:d9277924c703cadf453e9b2d4eb889d06f2fab0bad4ec2f650de5cb7da95414c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T10:00:09.314Z",
+      "expiresAt": "2026-12-02T10:15:09.314Z"
     }
   ]
 }
