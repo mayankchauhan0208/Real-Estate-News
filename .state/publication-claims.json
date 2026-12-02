@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T10:00:31.721Z",
+  "updatedAt": "2026-12-02T10:00:33.744Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17935,7 +17935,7 @@
     },
     {
       "claimId": "19cd89ef-c489-4e6a-9268-397b6971950e",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://business-standard.com/industry/news/hero-homes-sells-over-700-flats-in-mohali-greater-noida-for-1-400-crore-126120200466_1.html",
         "title-city:hero homes sells over 700 flats in mohali greater noida for 1 400 crore|noida",
@@ -17956,7 +17956,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-02T10:00:31.721Z",
-      "expiresAt": "2026-12-02T10:15:31.721Z"
+      "expiresAt": "2026-12-02T10:15:31.721Z",
+      "finalizedAt": "2026-12-02T10:00:33.744Z"
     }
   ]
 }
