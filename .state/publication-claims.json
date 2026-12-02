@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T11:24:33.659Z",
+  "updatedAt": "2026-12-02T12:10:29.149Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18009,6 +18009,33 @@
       "claimedAt": "2026-12-02T11:24:31.343Z",
       "expiresAt": "2026-12-02T11:39:31.343Z",
       "finalizedAt": "2026-12-02T11:24:33.659Z"
+    },
+    {
+      "claimId": "5fdba263-7ada-4097-be7d-82a9c76577df",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/sonam-kapoor-s-father-in-law-and-brother-in-law-s-firms-buy-three-luxury-apartments-in-mumbai-s-mahalaxmi-for-193-crore-101796204022730.html",
+        "title-city:sonam kapoor s father in law and brother in law s firms buy three luxury apartments in mumbai s mahalaxmi for 193 crore|mumbai",
+        "dedupe:d9c624d11723aa11b09f5c57fdb39c04547972b4f75a6a89578b0ab03d88bcd7",
+        "dedupe:6661019407386b18b92ca23cf6fed54ccdc01c0469f7b581fd2c946c9934c43e",
+        "dedupe:006e2b4003a115b47b0105bd02c4aa001838330f5a755bf9af165843e7208e75",
+        "dedupe:18a196d14f5b2310ff8a8a91c02783879b25ddf5595de743e952a2b054cdf232",
+        "dedupe:sonam kapoor s father law brother law s firms buy three apartments mumbai s mahalaxmi|amount:193-crore|mumbai",
+        "dedupe:0e4ff59bb048657259541412b57e2f9ea3f495a3da386cd283e5918df7342213",
+        "dedupe:9ace20dd331bc786e12cb9c7ad1cd8e5f1fa8e7fb104807cda688ef9ba3a3db2",
+        "dedupe:d147f885da81109fec3f9e4dbb446274ec01084f5fce2b50b66cf174bb7deecf"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T12:10:29.149Z",
+      "expiresAt": "2026-12-02T12:25:29.149Z"
     }
   ]
 }
