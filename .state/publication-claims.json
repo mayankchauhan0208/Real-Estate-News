@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T05:40:22.737Z",
+  "updatedAt": "2026-12-02T07:50:41.558Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17854,6 +17854,33 @@
       "claimedAt": "2026-12-02T05:40:20.019Z",
       "expiresAt": "2026-12-02T05:55:20.019Z",
       "finalizedAt": "2026-12-02T05:40:22.737Z"
+    },
+    {
+      "claimId": "92596bc6-cd60-44ee-a89e-a08c890695af",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/puravankara-acquires-3-68-acres-of-land-parcel-in-bengalurus-hebbal-for-a-commercial-real-estate-project-101796191152938.html",
+        "title-city:puravankara acquires 3 68 acres of land parcel in bengaluru s hebbal for a commercial real estate project|bangalore",
+        "dedupe:9eedf89a22d54d5f38dae2ccb32ced3e9b36b00b1b5097d93f535c8c21ef1dff",
+        "dedupe:861c2a44e6eecf7beffb0bd9175567c0c1636f8f4f9841cd5fe9cfeec1d0c528",
+        "dedupe:389f83a972f1b4c22f96dcb859a7a97382de3d0b5293499c1c66218f01bccf18",
+        "dedupe:997f109b1d85d39775c9f30b91fbe8639c1809ccffeab916027419c05559cbcd",
+        "dedupe:puravankara acquires acres land parcel bengaluru s hebbal a commercial real estate|scale:3.68-acre|bangalore",
+        "dedupe:02506127acb8b5c944afdc3fabb42d785c6b624f5f89984341542970d3714881",
+        "dedupe:a7874e85e26852089b0b4eb2020dcef12e3c3d2c37910a5af9587d26f62e18c0",
+        "dedupe:410ad01e7b3409bafb507a303163c77d0b61875c46176192bebe3acc544b2991"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T07:50:41.558Z",
+      "expiresAt": "2026-12-02T08:05:41.558Z"
     }
   ]
 }
