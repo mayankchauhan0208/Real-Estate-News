@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T10:00:33.744Z",
+  "updatedAt": "2026-12-02T11:24:18.573Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17958,6 +17958,30 @@
       "claimedAt": "2026-12-02T10:00:31.721Z",
       "expiresAt": "2026-12-02T10:15:31.721Z",
       "finalizedAt": "2026-12-02T10:00:33.744Z"
+    },
+    {
+      "claimId": "17adcd9b-ca83-4a51-9ea3-0156a3198294",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://infra.economictimes.indiatimes.com/news/urban-transportation/ncrtc-offers-commercial-space-at-anand-vihar-namo-bharat-station/136364775",
+        "title-city:ncrtc offers commercial space at anand vihar namo bharat station|anand",
+        "dedupe:b864c17b3936b170f23c3b9aa1633af70f09248a1d11b0cde33ec06b9209ea5c",
+        "dedupe:a532bf6ba271c4f77cc52b3c69b5987d74a9ae1d122edc06a61c3a6081992eb7",
+        "dedupe:9aab1918931f5cbaa534fa9147b78cd592d40a880ce42669ee07216a0373c296",
+        "dedupe:47733568546d5c06aab26c6e098f3867fc3ad047b217da1fbc2fb066d89eed7e",
+        "dedupe:92c2ddf0595786b7019d5e6ad89be39e0b294c4402c949bd5bf3c8296645f385"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "anand",
+      "canonicalEventCity": "anand",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "anand"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T11:24:18.573Z",
+      "expiresAt": "2026-12-02T11:39:18.573Z"
     }
   ]
 }
