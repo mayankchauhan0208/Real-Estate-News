@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T15:44:25.816Z",
+  "updatedAt": "2026-12-02T15:44:28.878Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18067,7 +18067,7 @@
     },
     {
       "claimId": "d70d2a0a-9c63-40c8-8749-389925280e26",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/industry/brigade-group-ifc-to-invest-up-to-840-crore-in-mid-segment-housing-across-south-india/136378258",
         "title-city:brigade group ifc to invest up to 840 crore in mid segment housing across south india|hyderabad",
@@ -18088,7 +18088,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-02T15:44:25.816Z",
-      "expiresAt": "2026-12-02T15:59:25.816Z"
+      "expiresAt": "2026-12-02T15:59:25.816Z",
+      "finalizedAt": "2026-12-02T15:44:28.878Z"
     }
   ]
 }
