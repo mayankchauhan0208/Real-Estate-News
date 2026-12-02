@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T12:10:31.851Z",
+  "updatedAt": "2026-12-02T13:33:51.753Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18037,6 +18037,32 @@
       "claimedAt": "2026-12-02T12:10:29.149Z",
       "expiresAt": "2026-12-02T12:25:29.149Z",
       "finalizedAt": "2026-12-02T12:10:31.851Z"
+    },
+    {
+      "claimId": "864dca00-63b2-42cc-8438-8fc6e714580e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/luxury-is-the-tulip-infratechs-siddharth-jain",
+        "title-city:luxury is the only viable option with spr land over rs 60 crore an acre says tulip infratech s siddharth jain|gurugram",
+        "dedupe:40d58ff12b36614a3254f6ecc7bf11202154beafb020408f3add811dab0afdcd",
+        "dedupe:f7a318a6727774ac69fefa611d2398137a01b79ed8c6eb96715231fca21ab727",
+        "dedupe:c68d1e94d217367bd78e9a5a66d1c2e526b47dcd05a4d77820ed9031abc1ab81",
+        "dedupe:8d00f83eb309faddf9756e3f1fcef2c5e1a1ab5bc55da8cf3ba83a5422f55fa5",
+        "dedupe:is only viable option spr land an acre says tulip infratech s siddharth jain|amount:60-crore|gurugram",
+        "dedupe:c6bc54ac1c8f7cac779852dc79bf84246ed9843ac0129531213b7b89e002ecf3",
+        "dedupe:247e0b732763449c012441520dce00437f2be3452540a6b9570c0e92825707f7"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T13:33:51.753Z",
+      "expiresAt": "2026-12-02T13:48:51.753Z"
     }
   ]
 }
