@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T10:00:11.876Z",
+  "updatedAt": "2026-12-02T10:00:20.648Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -17907,6 +17907,30 @@
       "claimedAt": "2026-12-02T10:00:09.314Z",
       "expiresAt": "2026-12-02T10:15:09.314Z",
       "finalizedAt": "2026-12-02T10:00:11.876Z"
+    },
+    {
+      "claimId": "726e329a-15bc-4b3e-8eb3-cdf9f706270b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/bengaluru-metro-plans-four-new-corridors-spanning-88-km-including-two-more-airport-links-kamb/153185.html",
+        "title-city:bengaluru metro plans four new corridors spanning 88 km including two more airport links|bangalore",
+        "dedupe:f587684027fbbc304ebe18033fb1ade945487cc6290e061762ad841b6bc53195",
+        "dedupe:27379f24a30830cc02a4445105f835d7cb93c7fc54f68a80bc6e27e1006025d5",
+        "dedupe:bf94bf38d0dbd1a236de487fe96aed73f2a62db350118790cd8a719d5b684601",
+        "dedupe:83ec7741e64260282debf1fe4d4a557a0b2510b3389c728d4cb56af723947fb2",
+        "dedupe:7149a7734db4486986286db84c03d8b13fa6e0e9438902c787684f5f9aad19b5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-02T10:00:20.648Z",
+      "expiresAt": "2026-12-02T10:15:20.648Z"
     }
   ]
 }
