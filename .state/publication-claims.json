@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T09:39:17.152Z",
+  "updatedAt": "2026-12-03T11:48:06.665Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18170,6 +18170,31 @@
       "claimedAt": "2026-12-03T09:39:14.537Z",
       "expiresAt": "2026-12-03T09:54:14.537Z",
       "finalizedAt": "2026-12-03T09:39:17.152Z"
+    },
+    {
+      "claimId": "52376f50-c94c-417c-abbd-b3b7a5838006",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/massimo-dutti-ambience-mall-in-gurugram",
+        "title-city:massimo dutti unveils new store concept at ambience mall in gurugram|gurugram",
+        "dedupe:f7107fb92df1beed846e38b267c6e445945bd44b40ef71ca0402ad4a79967c92",
+        "dedupe:f1c036ee8d5bb697e3d524fb6c8eec10ade72be14b529b956b4d0cd0daeb9219",
+        "dedupe:c862514c6c0c86249c3dccacd96f3447b98d5a54df25c993d4634c45862045a2",
+        "dedupe:f5fbfd3d7ae735d6cfde530d0c8c558249b75ac046390bf81d24c2a726b4c0c8",
+        "dedupe:e32e35d042781c5ccdb66c23b96d10232f21f8fee032e9fd81335395d9bfa7e5",
+        "dedupe:c899563686b3e8f74fdacff4c030a72daced8592af55f0a2baf53cf6898f4662"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-03T11:48:06.665Z",
+      "expiresAt": "2026-12-03T12:03:06.665Z"
     }
   ]
 }
