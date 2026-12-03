@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T03:09:13.622Z",
+  "updatedAt": "2026-12-03T09:39:14.537Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18144,6 +18144,31 @@
       "claimedAt": "2026-12-03T03:09:11.656Z",
       "expiresAt": "2026-12-03T03:24:11.656Z",
       "finalizedAt": "2026-12-03T03:09:13.622Z"
+    },
+    {
+      "claimId": "63da3862-7a62-4a39-8faa-31ce896f0540",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/bhopal-news/mp-transco-to-triple-power-line-capacity-using-htls-technology-skips-new-corridors-101796286852079.html",
+        "title-city:mp transco to triple power line capacity using htls technology skips new corridors|bhopal",
+        "dedupe:d90f6f2792a8a35167e96b9c22038886986fe51eae6dba83a93f9e8a74bca651",
+        "dedupe:508c041d91447a4b6a2845ae366b9d531f507ff6572e39d581001ae49375619c",
+        "dedupe:2a97fe4f90a79f6ceaed6c92b9c3389f8f043a6495f895aec185b2ea24216271",
+        "dedupe:cc97d776f7339237f8e70926531933ab4b6b2bf0e1f687d0e7ff6d547695616c",
+        "dedupe:5e74d1f0d9dd3b7ac6fcd108fe7fab0fe512ad9a6b21a1b36d8c43a85352160b",
+        "dedupe:abcc7186dc37ca13370fdf74e854fc0e46c6f48b5e2f3a6910771a9c4e64c82b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bhopal",
+      "canonicalEventCity": "bhopal",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bhopal"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-03T09:39:14.537Z",
+      "expiresAt": "2026-12-03T09:54:14.537Z"
     }
   ]
 }
