@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T15:44:28.878Z",
+  "updatedAt": "2026-12-03T03:09:00.889Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18090,6 +18090,32 @@
       "claimedAt": "2026-12-02T15:44:25.816Z",
       "expiresAt": "2026-12-02T15:59:25.816Z",
       "finalizedAt": "2026-12-02T15:44:28.878Z"
+    },
+    {
+      "claimId": "ae19f18f-62e9-4e56-918e-cd50ae0b744b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/gurugram-news/haryana-notifies-406-hectare-global-city-in-gurugram-as-mixed-land-use-zone-101796235989567.html",
+        "title-city:haryana notifies 406 hectare global city in gurugram as mixed land use zone|gurugram",
+        "dedupe:b9d67335e87143fcc810f4208aba0ce45461d08ac28da0f95540ebe4fbb44766",
+        "dedupe:dd4afc738a11c409f912e593c2b623b020fb59484d3e3b9e54d493b555bdb2e2",
+        "dedupe:4f777d4c2a5bf59321795946301c1cdb2ad842439ab82aaec274a263c926aedf",
+        "dedupe:0d12e71338b61e13542347ca5572f331a4fcc6e7a2ba6066a8fd462daf721c2c",
+        "dedupe:haryana notifies hectare global city gurugram as mixed land use zone|scale:406-hectare|gurugram",
+        "dedupe:0ad12dafe245dfff46c9057311ec3df1d9531aa42eef7c3ecb180e79b4db02ed",
+        "dedupe:1283ddeed17545fe04cc53cce99c026aefe9e572f80be1db2d9f086a07938189"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-03T03:09:00.889Z",
+      "expiresAt": "2026-12-03T03:24:00.889Z"
     }
   ]
 }
