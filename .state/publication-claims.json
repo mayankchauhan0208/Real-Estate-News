@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T11:48:09.326Z",
+  "updatedAt": "2026-12-03T12:36:10.847Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18196,6 +18196,31 @@
       "claimedAt": "2026-12-03T11:48:06.665Z",
       "expiresAt": "2026-12-03T12:03:06.665Z",
       "finalizedAt": "2026-12-03T11:48:09.326Z"
+    },
+    {
+      "claimId": "e6337ec7-abe3-430e-8cbf-48690e3738fa",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://swarajyamag.com/news-brief/deloitte-india-and-bengaluru-airport-city-limited-sign-mou-to-unlock-gcc-opportunities-in-india",
+        "title-city:deloitte india and bengaluru airport city limited sign mou to unlock gcc opportunities in india|bangalore",
+        "dedupe:97c37f4a352f7967698a3823d3508ce4aa86684286b30d996300a2607b33cad9",
+        "dedupe:865e6b6785e3e8a208d2cb569a0d1bc3764988a599caf36641eaa80bddc408e0",
+        "dedupe:deea8033e0699ecfda83b8e38342ef7980e8593cd7c41caf091c3c2c9ef1da14",
+        "dedupe:dc1635e2a0cc799b0e286f64887bf1b7361189046b917624ffcec2004dfcb7ab",
+        "dedupe:c6cb4c95fbefcf6d6e7be228f330f38e1e8c2cfd4ae49af447192028d8bffa85",
+        "dedupe:577ff8c30db45a40f2f85ab386f9211eba4dfe24f04e8a99e2438dcbfa0eae71"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-03T12:36:10.847Z",
+      "expiresAt": "2026-12-03T12:51:10.847Z"
     }
   ]
 }
