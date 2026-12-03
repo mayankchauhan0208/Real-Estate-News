@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T12:36:13.014Z",
+  "updatedAt": "2026-12-03T14:45:37.086Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18222,6 +18222,31 @@
       "claimedAt": "2026-12-03T12:36:10.847Z",
       "expiresAt": "2026-12-03T12:51:10.847Z",
       "finalizedAt": "2026-12-03T12:36:13.014Z"
+    },
+    {
+      "claimId": "39460c59-8ffc-4471-a63e-4f1c2651c41d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/india-news/anthropic-to-set-up-india-lab-to-apply-ai-to-citizen-services-scientific-research-101796304431355.html",
+        "title-city:anthropic to set up india lab to apply ai to citizen services scientific research|bangalore",
+        "dedupe:3efd4b655f37ca0867a6afbb842a3764d6e6ed219327c479a4a7f255d42a09ff",
+        "dedupe:4125c4806a1aa81075bea12b049ed3b766c26f0c52be86cd04f33c176779d02d",
+        "dedupe:ae911b87c52f9631d61d88a03647d679812b4a86dc254d096f8911f3e8834a06",
+        "dedupe:b3058db1ab13a9cd5553802812f516fe1ae608eb84f9ce24dd08a5f22cd64f64",
+        "dedupe:9ec9f5d8da034c7e16f07b50a6a67631ee7eafef4329cfcafb4cf085a7422981",
+        "dedupe:99bfc0e14a0103fc8c84b9d7d7fd46f082c53ef089cd4308b65424a148fd8314"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-03T14:45:37.086Z",
+      "expiresAt": "2026-12-03T15:00:37.086Z"
     }
   ]
 }
