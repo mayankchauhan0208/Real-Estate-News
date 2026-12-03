@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T03:09:02.944Z",
+  "updatedAt": "2026-12-03T03:09:11.656Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18117,6 +18117,32 @@
       "claimedAt": "2026-12-03T03:09:00.889Z",
       "expiresAt": "2026-12-03T03:24:00.889Z",
       "finalizedAt": "2026-12-03T03:09:02.944Z"
+    },
+    {
+      "claimId": "0aaceda4-c219-46a3-a478-3233f2a8541c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/lucknow-news/up-releases-third-instalment-of-rs-900-crore-to-urban-bodies-101796238807632.html",
+        "title-city:up releases third instalment of 900 crore to urban bodies|lucknow",
+        "dedupe:33eab04117387f44f6504f2ada7b0db0671fadc502d868e06e30803d0d1b0a39",
+        "dedupe:48192531275bd2245f31e84303ffa55ac121afc89da7a6009a842a1d921b2ce0",
+        "dedupe:75dbc38760c62649b43b3ae4c5a8b521ca0a470ea2f50b2841cb02f814944ea7",
+        "dedupe:d7abbf3777ad7a22f1f96ae96a5d3a8f127d0a64cc181148e8d53b1594a28c81",
+        "dedupe:releases third instalment urban bodies|amount:900-crore|lucknow",
+        "dedupe:5a914b7dfdbfd5074ff562dd1986115a8f23e5dfcf3c189455313c1dbeb3e19e",
+        "dedupe:d196ff4e1c4f9522627369101e8e72dcc07fd44e61df784827758351949a5597"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "lucknow",
+      "canonicalEventCity": "lucknow",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "lucknow"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-03T03:09:11.656Z",
+      "expiresAt": "2026-12-03T03:24:11.656Z"
     }
   ]
 }
