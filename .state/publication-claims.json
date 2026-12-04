@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T09:20:20.695Z",
+  "updatedAt": "2026-12-04T09:20:23.394Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18356,7 +18356,7 @@
     },
     {
       "claimId": "2dcc4610-c058-4a39-9dec-61d9107c6db4",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/greater-noida-authority-allots-174-acres",
         "title-city:greater noida authority allots 174 acres to dp world for multimodal logistics park|noida",
@@ -18378,7 +18378,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-04T09:20:20.695Z",
-      "expiresAt": "2026-12-04T09:35:20.695Z"
+      "expiresAt": "2026-12-04T09:35:20.695Z",
+      "finalizedAt": "2026-12-04T09:20:23.394Z"
     }
   ]
 }
