@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T05:55:27.833Z",
+  "updatedAt": "2026-12-04T05:55:29.895Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18276,7 +18276,7 @@
     },
     {
       "claimId": "1b139301-45f0-4ec0-ab4a-940596bd2b0b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/elevate-homes-launches-rs-50-billion-residential-project-in-gurugram/101537",
         "title-city:elevate homes launches rs 50 billion residential project in gurugram|gurugram",
@@ -18298,7 +18298,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-04T05:55:27.833Z",
-      "expiresAt": "2026-12-04T06:10:27.833Z"
+      "expiresAt": "2026-12-04T06:10:27.833Z",
+      "finalizedAt": "2026-12-04T05:55:29.895Z"
     }
   ]
 }
