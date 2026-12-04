@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T09:20:34.994Z",
+  "updatedAt": "2026-12-04T10:06:01.979Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18406,6 +18406,31 @@
       "claimedAt": "2026-12-04T09:20:32.641Z",
       "expiresAt": "2026-12-04T09:35:32.641Z",
       "finalizedAt": "2026-12-04T09:20:34.994Z"
+    },
+    {
+      "claimId": "55d0a306-3916-4944-a5e1-941c6403b901",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/sattva-group-launches-rs-9-billion-villa-project/101553",
+        "title-city:sattva group launches rs 9 billion villa project|hyderabad",
+        "dedupe:5cb6098980caf7fd04abbed5ce930158b378efd668d88bde664a9d8a3b926520",
+        "dedupe:3118a4b4272399bdfe1aa574fb518f212a42c11d3a3f25c96c0558e2c0a1b94f",
+        "dedupe:be535dad5923bff298ec815c0a37dc68dbf5bcee4c119ad9c1b0b253cbe9d344",
+        "dedupe:sattva group launches villa|amount:9-billion|hyderabad",
+        "dedupe:d733015df281077944b502976be8e54940079df31dfb1c6c8fae1184753898d1",
+        "dedupe:8ff6b8a37f10b0353259737e7cd90a223b749898855fe49e6312bdf9a48d64f3"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T10:06:01.979Z",
+      "expiresAt": "2026-12-04T10:21:01.979Z"
     }
   ]
 }
