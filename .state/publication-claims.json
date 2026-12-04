@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T19:54:08.410Z",
+  "updatedAt": "2026-12-04T19:54:10.750Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18590,7 +18590,7 @@
     },
     {
       "claimId": "6ed1c7bd-1fdc-46a8-8c4d-06a0ea3dfc12",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://proppuls.in/construction-labour-shortage-rising-wages-hyderabad",
         "title-city:labour shortage raises construction costs in hyd|hyderabad",
@@ -18611,7 +18611,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-04T19:54:08.410Z",
-      "expiresAt": "2026-12-04T20:09:08.410Z"
+      "expiresAt": "2026-12-04T20:09:08.410Z",
+      "finalizedAt": "2026-12-04T19:54:10.750Z"
     }
   ]
 }
