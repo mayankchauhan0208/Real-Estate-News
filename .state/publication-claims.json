@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T14:45:39.206Z",
+  "updatedAt": "2026-12-04T05:09:06.529Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18248,6 +18248,30 @@
       "claimedAt": "2026-12-03T14:45:37.086Z",
       "expiresAt": "2026-12-03T15:00:37.086Z",
       "finalizedAt": "2026-12-03T14:45:39.206Z"
+    },
+    {
+      "claimId": "345fe411-798e-417b-a98c-3a06d76d71fe",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/gujarat-government-drops-proposal-mandating-two-meter-wide-staircases-in-all-commercial-buildings/136439710",
+        "title-city:gujarat government drops proposal mandating two meter wide staircases in all commercial buildings|gujarat",
+        "dedupe:34d5e9b841dbd4b0d69f28063fd59cdbb1deddb4fae21ac8583bc4df3f0c6e69",
+        "dedupe:5d286c3c774fd9d2a8902dc15d577a37ebc89ff19ddda8b03996c8efbfaf06dd",
+        "dedupe:1bc776ea7cdaa93a144c29d1e800399f1540af6a27f42f8d3fea08a9aa3a4863",
+        "dedupe:a0776f70e63bbda6575e3ad69a9cf284a6aa60c2dcff17a909ed16cdf5fc036b",
+        "dedupe:48e407302c853248afeb30e0f830de4832f5fd63c6a281f4067ef337c40cc58c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gujarat",
+      "canonicalEventCity": "gujarat",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gujarat"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T05:09:06.529Z",
+      "expiresAt": "2026-12-04T05:24:06.529Z"
     }
   ]
 }
