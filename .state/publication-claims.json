@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T07:17:50.295Z",
+  "updatedAt": "2026-12-04T07:18:00.532Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18327,6 +18327,31 @@
       "claimedAt": "2026-12-04T07:17:47.842Z",
       "expiresAt": "2026-12-04T07:32:47.842Z",
       "finalizedAt": "2026-12-04T07:17:50.295Z"
+    },
+    {
+      "claimId": "5a919822-2b0f-417c-ab70-24d368ec5bbe",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/elevate-homes-to-invest-rs-1000-crore-in-gurugram-project/articleshow/136443113.cms",
+        "title-city:elevate homes to invest rs 1 000 crore in gurugram project|gurugram",
+        "dedupe:6ad7a222991a5a9ff9c35c48a399c96a8d44d3be52d073373c825049402f735c",
+        "dedupe:84186a58f30e453944c4423d759959b4f6213383eeb98c78825bb17e413c3816",
+        "dedupe:ef184d3d258c5b45461dca11d8e68422b849d3ea58582dea313ea5046942798c",
+        "dedupe:088e623e8594e112565afb10dc22aeb88ef60427fbf8848c12f4b194cfcd8334",
+        "dedupe:b608adaf69c80cb1bac7751ff0383c5661e7a07e44f5bea4dd2cbeae0a44179f",
+        "dedupe:4a22250e695c312a8f64ba0b9d942b2e7c2262fd20370c4e455bc015381c664a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T07:18:00.532Z",
+      "expiresAt": "2026-12-04T07:33:00.532Z"
     }
   ]
 }
