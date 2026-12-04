@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T13:34:44.734Z",
+  "updatedAt": "2026-12-04T13:34:54.605Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18561,6 +18561,31 @@
       "claimedAt": "2026-12-04T13:34:42.246Z",
       "expiresAt": "2026-12-04T13:49:42.246Z",
       "finalizedAt": "2026-12-04T13:34:44.734Z"
+    },
+    {
+      "claimId": "176bb7a6-a45e-42e5-93f6-a04dfff2964b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/how-new-infrastructure-is-putting-ghaziabad-on-ncr",
+        "title-city:how new infrastructure is putting ghaziabad on ncr s luxury living map|ghaziabad",
+        "dedupe:2fa425277dba409882c60db50b713add465a963489338fa2a096e82e5f85dbe7",
+        "dedupe:e31927908091c6e46093d31240947e49f93fd23ef7c39d7a28884c0b6b053777",
+        "dedupe:5c635b182ea06060f24c364e5769ae3941d489b03e52a644a3f0d20c6d664252",
+        "dedupe:bfd0b2a4b11437d4c7ab0397110a00f4d30568f216d21d7c9c58590c6577a365",
+        "dedupe:650c7da55ef7ebc5439463367f4c2ab7f3d3667d539140380e4c8f8d4d3447ba",
+        "dedupe:1d1966b54cb369095eb9e0da6639d1f63f9ecd6292276b1c2a5e3fbee5d85d4a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T13:34:54.605Z",
+      "expiresAt": "2026-12-04T13:49:54.605Z"
     }
   ]
 }
