@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T09:20:23.394Z",
+  "updatedAt": "2026-12-04T09:20:32.641Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18380,6 +18380,31 @@
       "claimedAt": "2026-12-04T09:20:20.695Z",
       "expiresAt": "2026-12-04T09:35:20.695Z",
       "finalizedAt": "2026-12-04T09:20:23.394Z"
+    },
+    {
+      "claimId": "09fae613-2578-416a-8779-4b7b836fbd33",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/kolkata-residential-market-records-over-rs-81400",
+        "title-city:kolkata residential market records over rs 81 400 crore in sales and 37 3 price appreciation|kolkata",
+        "dedupe:8827c99a9f873cf8e1855b103e640ae0e1e591be5ae794dc990358a4ee6c7675",
+        "dedupe:280d76a72fa3a63cb9b39de589c291b8a8c2e5b6175192e298d7965b3199cda4",
+        "dedupe:2b5cf0bce2f7647b474b2548be291b95cd29659918acd0a7acab829b727aa17a",
+        "dedupe:8f4afb34e2bdbc8d6021843c15d5426fde220c07b66ebed063557b2d6be038a4",
+        "dedupe:c954333876a4adb4faaf75e9f2a772d63fd854e0dfa663b86b0747b51d5f92cb",
+        "dedupe:621eb29eec9e203fcaf8d0f5d8d6851d75c1bb428762bdf12dc0a353a440e999"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T09:20:32.641Z",
+      "expiresAt": "2026-12-04T09:35:32.641Z"
     }
   ]
 }
