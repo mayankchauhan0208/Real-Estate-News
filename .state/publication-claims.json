@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T13:34:32.739Z",
+  "updatedAt": "2026-12-04T13:34:42.246Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18536,6 +18536,30 @@
       "claimedAt": "2026-12-04T13:34:30.043Z",
       "expiresAt": "2026-12-04T13:49:30.043Z",
       "finalizedAt": "2026-12-04T13:34:32.739Z"
+    },
+    {
+      "claimId": "2cfc64f7-3760-4a50-a54d-44f529013c68",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/gift-city-expects-1000-crore-cash-inflows-in-fy27-from-past-development-right-allotments/136452983",
+        "title-city:gift city expects 1 000 crore cash inflows in fy27 from past development right allotments|gandhinagar",
+        "dedupe:51440024b17c574161e3391161adf86a752510a9edf6de89358690428ff5dda0",
+        "dedupe:6f52f7b7ccfa8dad1fdcb8cb2ed48c6c6ac1f4fd6fb53560e00d3fc5128f80f9",
+        "dedupe:881379bbfdac95173834e3bb7540146e23fea8f915ab6019f4554aac68d7c2be",
+        "dedupe:636869b0da7405d3bf62aed45629c0f29767c4ed6a1fcacbfc36e2329716f1df",
+        "dedupe:c118640fb82cafbf44c157df319074cf97e9fa59fdd14d24c2a07e2668341a59"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gandhinagar",
+      "canonicalEventCity": "gandhinagar",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gandhinagar"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T13:34:42.246Z",
+      "expiresAt": "2026-12-04T13:49:42.246Z"
     }
   ]
 }
