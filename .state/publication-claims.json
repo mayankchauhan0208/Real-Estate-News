@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T05:55:29.895Z",
+  "updatedAt": "2026-12-04T07:17:47.842Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18300,6 +18300,32 @@
       "claimedAt": "2026-12-04T05:55:27.833Z",
       "expiresAt": "2026-12-04T06:10:27.833Z",
       "finalizedAt": "2026-12-04T05:55:29.895Z"
+    },
+    {
+      "claimId": "a3dac0f7-5936-4f91-b3a4-ecd3cd36f2e4",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/puravankara-to-launch-three-acre-housing-project-in-bengaluru-acquires-3-68-acre-hebbal-land/136440803",
+        "title-city:puravankara to launch three acre housing project in bengaluru acquires 3 68 acre hebbal land|bangalore",
+        "dedupe:170fb51c0b6416d79c356b4cffe53ca7d4de4bee5cca8ad6862cff3b482a50a1",
+        "dedupe:346906a76f099f6f3454dbf0ccd8853fe487e870adb5d83cef00d54f431da459",
+        "dedupe:e93fb7321bdc03a7414f700c4588437e6bd6f52bb2adca4c9e8262976db85b13",
+        "dedupe:puravankara launch three acre housing bengaluru acquires acre hebbal land|scale:3.68-acre|bangalore",
+        "dedupe:29ed5753c0b2ac252dcbc0741da81babb7500887dd94a64dbd40fd4699ab1e4c",
+        "dedupe:56d7a82c1f568541b8b732d5e31678e725e39da414e4f756e0584ec2c9e26b34",
+        "dedupe:83290836121a70e9db994115c7243992cd81bbfee45351785cc1b6658c6aa562"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T07:17:47.842Z",
+      "expiresAt": "2026-12-04T07:32:47.842Z"
     }
   ]
 }
