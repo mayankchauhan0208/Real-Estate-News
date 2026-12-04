@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T13:34:30.043Z",
+  "updatedAt": "2026-12-04T13:34:32.739Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18513,7 +18513,7 @@
     },
     {
       "claimId": "bbc56879-d45c-4cdd-a9f8-76305e29ab50",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://infra.economictimes.indiatimes.com/news/logistics/dp-world-wins-174-acre-dadri-multimodal-logistics-park-project-from-gnida/136450881",
         "title-city:dp world wins 174 acre dadri multimodal logistics park project from gnida|noida",
@@ -18534,7 +18534,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-04T13:34:30.043Z",
-      "expiresAt": "2026-12-04T13:49:30.043Z"
+      "expiresAt": "2026-12-04T13:49:30.043Z",
+      "finalizedAt": "2026-12-04T13:34:32.739Z"
     }
   ]
 }
