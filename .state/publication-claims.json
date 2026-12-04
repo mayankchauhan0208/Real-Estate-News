@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T10:06:15.193Z",
+  "updatedAt": "2026-12-04T12:15:27.943Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18458,6 +18458,30 @@
       "claimedAt": "2026-12-04T10:06:12.831Z",
       "expiresAt": "2026-12-04T10:21:12.831Z",
       "finalizedAt": "2026-12-04T10:06:15.193Z"
+    },
+    {
+      "claimId": "7761ef99-d936-47c1-b395-dbc4415d29d6",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/bengaluru-tumakuru-metro-green-line-extension-madavara-nelamangala-ppp-jymb/153249.html",
+        "title-city:bengaluru namma metro green line to tumakuru cabinet backs rupees 19 000 crore ppp extension real estate boost|bangalore",
+        "dedupe:84982de66c8a9d54e522f3e21b54f0a38c00a3a853cdb30b4a3ad10aca80e6e7",
+        "dedupe:7724af39600ea6dd8aa173f7e54fab5841f2f5b0128aed8b8ea3f23e622f0680",
+        "dedupe:cbbaf7490476edbe2cba571807c4a8d2613595109f45834c13d2e458c39fe3d3",
+        "dedupe:aa80cb8f0c0ce77885a3f68400b8145d37c82eb920e5ae90b22bc972f05730ee",
+        "dedupe:3654cdc359bd09e3762371f1db7e30963bc58097789d16ddf67044e6cd41d035"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T12:15:27.943Z",
+      "expiresAt": "2026-12-04T12:30:27.943Z"
     }
   ]
 }
