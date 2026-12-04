@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T10:06:04.010Z",
+  "updatedAt": "2026-12-04T10:06:12.831Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18432,6 +18432,31 @@
       "claimedAt": "2026-12-04T10:06:01.979Z",
       "expiresAt": "2026-12-04T10:21:01.979Z",
       "finalizedAt": "2026-12-04T10:06:04.010Z"
+    },
+    {
+      "claimId": "f86817c4-84e4-4922-9cc7-d7c386c9c392",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/puravankara-to-develop-650-crore-luxury-housing-project-in-north-bengaluru-101796375469789.html",
+        "title-city:puravankara to develop 650 crore luxury housing project in north bengaluru|bangalore",
+        "dedupe:6f6f8a467ba44eeb8b4d7050c9a5a981952f33dc46150db57ab472fff7d66907",
+        "dedupe:fa6b6175cb189b577892c19aed2f29b02d2bce480e78ee0d5e052d6248faa5eb",
+        "dedupe:26a9c39553f05ec546806defb76795631517b77db876d3ee8ad2ae5a8652c604",
+        "dedupe:6d2d55d53b98fb30d0b8a85022181187e7747031bd62e287032b4e239314e8c9",
+        "dedupe:a36033091f525b4b555079cb000ca6dcabc73caad5c83036606325a989b4b0ed",
+        "dedupe:b055f761681d2d2ccf4e7dfeba4af6a1d2d0ff9e661fa4d91150f3dd185155fb"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T10:06:12.831Z",
+      "expiresAt": "2026-12-04T10:21:12.831Z"
     }
   ]
 }
