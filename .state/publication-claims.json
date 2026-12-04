@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T12:15:30.357Z",
+  "updatedAt": "2026-12-04T12:15:39.600Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18483,6 +18483,32 @@
       "claimedAt": "2026-12-04T12:15:27.943Z",
       "expiresAt": "2026-12-04T12:30:27.943Z",
       "finalizedAt": "2026-12-04T12:15:30.357Z"
+    },
+    {
+      "claimId": "0191183c-7d02-49cb-971e-5ebbf9dc2082",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/sattva-group-to-develop-42-villa-project-in-hyderabad-with-revenue-potential-of-900-crore-101796378493977.html",
+        "title-city:sattva group to develop 42 villa project in hyderabad with revenue potential of 900 crore|hyderabad",
+        "dedupe:8b4fe2e0dd699e068966467e4ab4b8fd4f33c473314aef931be28edcf7474921",
+        "dedupe:1cc41763bfa03645362b5b73ecd174112c2d0d609352a5e51d1c3700a6181d40",
+        "dedupe:0d4bfb188b39aa0c440238f653af891bf4e35b3351423b06a882009ddcd707c7",
+        "dedupe:f2fa9042edc917217fdc8b1d61efdb7619ac8eb925199c0ac0a2255689206904",
+        "dedupe:sattva group develop villa hyderabad revenue potential|amount:900-crore|hyderabad",
+        "dedupe:cce07678926dafe5ded726bac8e76846e49d5d75e8e364e509558339f21da98a",
+        "dedupe:06976200b1e5be9eff9e0fad842d55a7b62b40e0032c75b843169d73b7d79368"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-04T12:15:39.600Z",
+      "expiresAt": "2026-12-04T12:30:39.600Z"
     }
   ]
 }
