@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T17:33:38.799Z",
+  "updatedAt": "2026-12-05T17:33:49.214Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18795,6 +18795,31 @@
       "claimedAt": "2026-12-05T17:33:35.749Z",
       "expiresAt": "2026-12-05T17:48:35.749Z",
       "finalizedAt": "2026-12-05T17:33:38.799Z"
+    },
+    {
+      "claimId": "1c78e1a1-8b9e-44c5-9a39-b3c640e87cd5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tribuneindia.com/news/advertorial-disclaimer/noida-expressways-transformation-into-a-destination-for-luxury-and-lifestyle-led-living",
+        "title-city:noida expressway s transformation into a destination for luxury and lifestyle led living|noida",
+        "dedupe:90c32e40419a4242a581e115359b6b48d89b61773357fbe493a8b070efb29615",
+        "dedupe:f3f8030ad10825c01bb8ce3f44b0e8ce2034050d3461ba1c2667bdd1b978473a",
+        "dedupe:579f2b67756241ea059b5fc55f00153729ced96796b4d6bcce113f45f4354055",
+        "dedupe:6373e6b39696bc70d76b22780581bca2df352a1650d8c44fcd793ac58a8ca2d6",
+        "dedupe:fce4d9de34e96710abb4d8f0ff3e6fa03302ef79a2f9c19ce6c59badebec74e2",
+        "dedupe:e903cfb2d418e922189eb37ac72486e853c416c13db116d59f11c4fb7ed3e07d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T17:33:49.214Z",
+      "expiresAt": "2026-12-05T17:48:49.214Z"
     }
   ]
 }
