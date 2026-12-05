@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T11:50:35.377Z",
+  "updatedAt": "2026-12-05T11:50:44.983Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18718,6 +18718,31 @@
       "claimedAt": "2026-12-05T11:50:33.169Z",
       "expiresAt": "2026-12-05T12:05:33.169Z",
       "finalizedAt": "2026-12-05T11:50:35.377Z"
+    },
+    {
+      "claimId": "3c149c33-bd74-43df-af24-e9039079f583",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/companies/news/dra-enters-commercial-real-estate-chennai-downtown-egmore-ipo-plans-126120500468_1.html",
+        "title-city:dra forays into commercial real estate completes dra downtown project|chennai",
+        "dedupe:0e2a5afcfe43cba6b6d129ec5a616be63bb840d436d9d4579d4d63d30fd4503f",
+        "dedupe:7bb2ea3b0b41764b2064d3982f059c4a0aaaec6c86deea87bcb40133914607d5",
+        "dedupe:ffb44de4643be3a99f15d286e18912f46c64f88a9c6f4237d682282d761a36d0",
+        "dedupe:12458752e956ca2204393387a95582e5ccafc2f86545aae22ddcfa2b5ecaf2cf",
+        "dedupe:7e30e892f300a0a7a8325d58ae9937cda6a91859df868cc0fb2801437bb8f2e0",
+        "dedupe:2fce8a9aac37eb4d4bd29b1f099c571d1a1f69067edc6eb2192b3e195e9093ba"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T11:50:44.983Z",
+      "expiresAt": "2026-12-05T12:05:44.983Z"
     }
   ]
 }
