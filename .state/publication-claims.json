@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T19:54:10.750Z",
+  "updatedAt": "2026-12-05T02:24:27.513Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18613,6 +18613,31 @@
       "claimedAt": "2026-12-04T19:54:08.410Z",
       "expiresAt": "2026-12-04T20:09:08.410Z",
       "finalizedAt": "2026-12-04T19:54:10.750Z"
+    },
+    {
+      "claimId": "2ffba088-658a-4cd1-99a4-64a282889dd5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://timesofindia.indiatimes.com/city/ahmedabad/whats-up-amdavad/articleshow/136464154.cms",
+        "title-city:what s up amdavad|ahmedabad",
+        "dedupe:46810920ce6368e4e63acbf1ded998be3fd7cc52e5f8a699c10415da02d979ba",
+        "dedupe:2ad02e1e93fe76b7f54bfb7fd471541aa6ee777c7a8f8d7f887c8e9ef6ac1473",
+        "dedupe:3f02b157bdeed80b416d4f08d3d28cc317c0e933bf8ee4499b3dbf0d0f635c17",
+        "dedupe:d656585d3536f4c673d945a6c5c7e38ba36dab1869f0442758828c2dbce9dc59",
+        "dedupe:bb15ec52bb489ef2bdf292890e82301524974a80ca2f294a746ee68295d80555",
+        "dedupe:d0ef17e6427b6838e007e706861868057fdeaa9e58ef864a0dfae1bafb327fa5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ahmedabad",
+      "canonicalEventCity": "ahmedabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ahmedabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T02:24:27.513Z",
+      "expiresAt": "2026-12-05T02:39:27.513Z"
     }
   ]
 }
