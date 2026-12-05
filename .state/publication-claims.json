@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T13:13:18.784Z",
+  "updatedAt": "2026-12-05T17:33:35.749Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18769,6 +18769,31 @@
       "claimedAt": "2026-12-05T13:13:16.273Z",
       "expiresAt": "2026-12-05T13:28:16.273Z",
       "finalizedAt": "2026-12-05T13:13:18.784Z"
+    },
+    {
+      "claimId": "47e67d71-bfeb-49e8-b329-618c4c55e85d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://amarujala.com/delhi-ncr/faridabad/work-on-the-new-building-for-sarai-khwaja-school-has-not-yet-begun-even-after-five-years-faridabad-news-c-26-1-fbd1023-87135-2026-12-05",
+        "title-city:faridabad news प च स ल ब द भ श र नह ह आ सर य ख व ज स क ल क नए भवन क क र य|faridabad",
+        "dedupe:ec679a513331cccbf8cbe25ed9133d0c319f8f565b42ed4d8bddf4ed61bd26f5",
+        "dedupe:c2b49e30a7db6db4cba951355ac7785f9e9107c28a118828283adc17d08a960b",
+        "dedupe:d33695a3629693b903d1e2e277c7c0b99dcfdf79d4dcd473d9ef5a141025d716",
+        "dedupe:45115d135085eaa3ccdb8e0081417a7fcb11119743e4e8c118830e5cfe957fb3",
+        "dedupe:ea07853a52eb02359bf5e08fab8154a12075c7aa7f6130c8d1f046bffe3e53ed",
+        "dedupe:a5d371e11b4717c45144548f70f601d4a422f8b8ed1cc4c8782595f3cea10fab"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "faridabad",
+      "canonicalEventCity": "faridabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "faridabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T17:33:35.749Z",
+      "expiresAt": "2026-12-05T17:48:35.749Z"
     }
   ]
 }
