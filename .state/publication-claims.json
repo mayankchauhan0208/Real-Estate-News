@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T04:34:20.898Z",
+  "updatedAt": "2026-12-05T11:50:33.169Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18690,6 +18690,33 @@
       "claimedAt": "2026-12-05T04:34:18.564Z",
       "expiresAt": "2026-12-05T04:49:18.564Z",
       "finalizedAt": "2026-12-05T04:34:20.898Z"
+    },
+    {
+      "claimId": "50c1632c-0408-4f19-8d6e-4fc523c9be6c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/shahid-kapoors-wife-mira-leases-280-sq-ft-apartment-for-29-172-monthly-rent-in-mumbais-prabhadevi-101796463459786.html",
+        "title-city:shahid kapoor s wife mira leases 280 sq ft apartment for 29 172 monthly rent in mumbai s prabhadevi|mumbai",
+        "dedupe:3ad1bb88945b68a1b09549db8adb2b7d6a2d71f8ab69c81b786ab591ea0c0802",
+        "dedupe:39f2f30022f7d7fe486e3ad68d2d1dcf1051ee31f622ed051189931c2dd176ee",
+        "dedupe:24f98a9b69c2ed0d468c5f830c7a3fee6c819a21087146ab1f69782ece9eabba",
+        "dedupe:42cffcf1ea7849161bf555156506e4ec2ac769b151a668520b08123cff60f1dd",
+        "dedupe:shahid kapoor s wife mira leases apartment monthly rent mumbai s prabhadevi|scale:280-sqft|mumbai",
+        "dedupe:6e30edc5439025118434cb3e885da086130c2b27e66263fad76b7eeaa1b1ce48",
+        "dedupe:6d2a247236aaf71c93bc52498c5250762669e4a75d8ec195538496865a22a1b6",
+        "dedupe:b5ba2638e2abcc15c04fa60c4f421edc37840363cae8fe1fa962f2425963c4e5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T11:50:33.169Z",
+      "expiresAt": "2026-12-05T12:05:33.169Z"
     }
   ]
 }
