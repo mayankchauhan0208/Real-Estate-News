@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T11:50:47.045Z",
+  "updatedAt": "2026-12-05T13:13:16.273Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18744,6 +18744,30 @@
       "claimedAt": "2026-12-05T11:50:44.983Z",
       "expiresAt": "2026-12-05T12:05:44.983Z",
       "finalizedAt": "2026-12-05T11:50:47.045Z"
+    },
+    {
+      "claimId": "6e48383d-a060-4992-84d1-ab47c370d151",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/mysuru-civic-body-launches-special-drive-to-issue-building-completion-certificates/136475527",
+        "title-city:mysuru civic body launches special drive to issue building completion certificates|mysore",
+        "dedupe:4563fec53c24eca23ebb7f25feb58691bf2a47a398bb63b6e4edec05645d01e6",
+        "dedupe:8371b2ad90775c82223e92990279b65e889f6b3dcee83f15ac0c0b0984760fbc",
+        "dedupe:c58bbb3e9e9ae721a83afca36d5fbe920ea8454f27ac51ef2b8e75d767c6d0a3",
+        "dedupe:af5e913688da8cb5fcb51e40edd266d4dfd59a8052febe2d1aae8454c1642622",
+        "dedupe:1f20fdeeab4f74a27da6f7e2bec3dffc072704b91f3fff258f8968e9b3e24574"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mysore",
+      "canonicalEventCity": "mysore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mysore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T13:13:16.273Z",
+      "expiresAt": "2026-12-05T13:28:16.273Z"
     }
   ]
 }
