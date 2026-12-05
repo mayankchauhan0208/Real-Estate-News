@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T02:24:27.513Z",
+  "updatedAt": "2026-12-05T02:24:29.689Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18616,7 +18616,7 @@
     },
     {
       "claimId": "2ffba088-658a-4cd1-99a4-64a282889dd5",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://timesofindia.indiatimes.com/city/ahmedabad/whats-up-amdavad/articleshow/136464154.cms",
         "title-city:what s up amdavad|ahmedabad",
@@ -18637,7 +18637,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-05T02:24:27.513Z",
-      "expiresAt": "2026-12-05T02:39:27.513Z"
+      "expiresAt": "2026-12-05T02:39:27.513Z",
+      "finalizedAt": "2026-12-05T02:24:29.689Z"
     }
   ]
 }
