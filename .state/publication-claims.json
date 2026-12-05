@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T04:34:08.810Z",
+  "updatedAt": "2026-12-05T04:34:18.564Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18664,6 +18664,31 @@
       "claimedAt": "2026-12-05T04:34:06.051Z",
       "expiresAt": "2026-12-05T04:49:06.051Z",
       "finalizedAt": "2026-12-05T04:34:08.810Z"
+    },
+    {
+      "claimId": "ce5633d4-5450-4844-8c85-39378dc3d439",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/noida-news/greater-noida-finalises-developer-for-multimodal-logistics-park-101796408040965.html",
+        "title-city:greater noida finalises developer for multimodal logistics park|noida",
+        "dedupe:234c3ca494bae4a0f19194a8fca7065fe65e34fd58091a4946f68eda3b0a89c1",
+        "dedupe:ecd42eef47df3aa8c3501b4ff0a2c035b96dbf5bc6fd44023be6f1aa543fe3e8",
+        "dedupe:1a2d5d733b9eb3692fb5b2ac7b2c7988b244af06852d5453d0a58444027a4f0b",
+        "dedupe:19d5777d6a41054d41be6251c6d4a952ae06b8f8bd0548f3f4305c45182ea110",
+        "dedupe:ccd0d747bbbcf27ab60659a8159ec482ba852862985e5d1e196f78122a2e74a0",
+        "dedupe:f8dc3dd2cc08d565d2b6c16592885dd08f79958f0bf8411dcae771b42a12b71a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-05T04:34:18.564Z",
+      "expiresAt": "2026-12-05T04:49:18.564Z"
     }
   ]
 }
