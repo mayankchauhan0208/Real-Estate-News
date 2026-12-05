@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T04:34:06.051Z",
+  "updatedAt": "2026-12-05T04:34:08.810Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18642,7 +18642,7 @@
     },
     {
       "claimId": "c5b193c1-4e98-407c-8107-1154c6b3fab4",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://infra.economictimes.indiatimes.com/news/urban-infrastructure/dda-plans-six-more-libraries-in-delhi-parks-to-make-green-spaces-safer/136469372",
         "title-city:dda plans six more libraries in delhi parks to make green spaces safer|new_delhi",
@@ -18662,7 +18662,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-05T04:34:06.051Z",
-      "expiresAt": "2026-12-05T04:49:06.051Z"
+      "expiresAt": "2026-12-05T04:49:06.051Z",
+      "finalizedAt": "2026-12-05T04:34:08.810Z"
     }
   ]
 }
