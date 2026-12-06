@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T19:33:26.956Z",
+  "updatedAt": "2026-12-06T19:33:29.069Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18824,7 +18824,7 @@
     },
     {
       "claimId": "e20439e1-13fc-4692-99bf-1bf98db54408",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/sumitomo-realty-bets-big-on-mumbai-to-invest-another-50-billion-yen-by-march-2027/articleshow/136508117.cms",
         "title-city:sumitomo realty bets big on mumbai to invest another 50 billion yen by march 2027|mumbai",
@@ -18845,7 +18845,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-06T19:33:26.956Z",
-      "expiresAt": "2026-12-06T19:48:26.956Z"
+      "expiresAt": "2026-12-06T19:48:26.956Z",
+      "finalizedAt": "2026-12-06T19:33:29.069Z"
     }
   ]
 }
