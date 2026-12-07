@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T10:37:44.779Z",
+  "updatedAt": "2026-12-07T12:48:43.422Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18940,6 +18940,30 @@
       "claimedAt": "2026-12-07T10:37:39.584Z",
       "expiresAt": "2026-12-07T10:52:39.584Z",
       "finalizedAt": "2026-12-07T10:37:44.779Z"
+    },
+    {
+      "claimId": "c2b02bff-ba65-4867-bcf3-5219fc4961c3",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/brand-connect-initiative/kundan-spaces-announces-landmark-one-million-sq-ft-commercial-development-in-central-kharadi/136527790",
+        "title-city:kundan spaces announces landmark one million sq ft commercial development in central kharadi|pune",
+        "dedupe:2e26c75f7a79d98a478a46f4f07d816da1c89e3f5690185ffbd25184e7f8edce",
+        "dedupe:07b994e396205c0c8055165b4feabf2779f839b2cb9ade2c4e5a8a59bef34d10",
+        "dedupe:4f20998cbcb003ba56736bad9a8396a4d19b837b7b6a83ad74976a5da27de47b",
+        "dedupe:467c6c45bfeeaeaa9e5ce12cf3d7d12c320691089ddde4f4ec372631a3ba4427",
+        "dedupe:ad5f91edecf7e53ffd8a67a8790d38f4d0039caac2c0884f1dc18543e006018d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-07T12:48:43.422Z",
+      "expiresAt": "2026-12-07T13:03:43.422Z"
     }
   ]
 }
