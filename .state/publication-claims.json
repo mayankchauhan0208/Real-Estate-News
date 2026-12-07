@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T04:59:52.662Z",
+  "updatedAt": "2026-12-07T04:59:55.242Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18850,7 +18850,7 @@
     },
     {
       "claimId": "f9f6d252-1f2b-433c-84d1-ba7efe0845f1",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/real-estate/prestige-estates-plans-39-000-crore-worth-of-launches-across-mumbai-metropolitan-region-over-the-next-year-101796616609497.html",
         "title-city:prestige estates plans 39 000 crore worth of launches across mumbai metropolitan region over the next year|mumbai",
@@ -18911,7 +18911,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-07T04:59:52.662Z",
-      "expiresAt": "2026-12-07T05:14:52.662Z"
+      "expiresAt": "2026-12-07T05:14:52.662Z",
+      "finalizedAt": "2026-12-07T04:59:55.242Z"
     }
   ]
 }
