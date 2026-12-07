@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T13:36:19.593Z",
+  "updatedAt": "2026-12-07T17:08:43.209Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18991,6 +18991,31 @@
       "claimedAt": "2026-12-07T13:36:17.023Z",
       "expiresAt": "2026-12-07T13:51:17.023Z",
       "finalizedAt": "2026-12-07T13:36:19.593Z"
+    },
+    {
+      "claimId": "81602175-2567-4590-8b09-a9e0b14a9038",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/icici-prudential-fund-buys-tata-realty-it-park-in-mumbais-malad-for-rs-1370-crore/articleshow/136534586.cms",
+        "title-city:icici prudential fund buys tata realty it park in mumbai s malad for rs 1 370 crore|mumbai",
+        "dedupe:116bca490de72d8ca0d9caa83b25295ad3acf2f735e7aef6a678bf2e557d9a62",
+        "dedupe:e659f6751f2863696b2a913aabdd3b5d7fd46dc5f65787055c2ccb413d604bd7",
+        "dedupe:91424faa532e2a86c21dc56b9b2b3d6671e658f9e988c8927d39ede484b7e372",
+        "dedupe:4cb0d5247133f44fd06daaf10181ac1c5267e03365ac7ffea798e8d18277f537",
+        "dedupe:8d5eb7fe2d57c4ce3c7e04ddd811c51a05e8bf51914f32ca4a0fa829c3d3bd27",
+        "dedupe:fa38bd23db7980abbe9eefc5b7965ce5b00c7884f7292d2b127f82bf56b59bf7"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-07T17:08:43.209Z",
+      "expiresAt": "2026-12-07T17:23:43.209Z"
     }
   ]
 }
