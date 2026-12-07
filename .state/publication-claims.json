@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T04:59:55.242Z",
+  "updatedAt": "2026-12-07T10:37:39.584Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18913,6 +18913,32 @@
       "claimedAt": "2026-12-07T04:59:52.662Z",
       "expiresAt": "2026-12-07T05:14:52.662Z",
       "finalizedAt": "2026-12-07T04:59:55.242Z"
+    },
+    {
+      "claimId": "4777026a-150d-4192-908a-a7e083f4c01c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/news/company/corporate-trends/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centre-business-over-5-years/articleshow/136519947.cms",
+        "title-city:adani group plans rs 1 lakh crore investment in telangana data centre business over 5 years|hyderabad",
+        "dedupe:83e9cb397081f8334b4f8d8ef3c5fef06ef03846f046c80e6698478c9a717a8d",
+        "dedupe:8e0f380a64d346716f559b458749ec9fcd8a858d97ce21b5e76dea4788384157",
+        "dedupe:d6c15611fc738b2a18c783acf6396be8913ab42c9dc1523e20d89859180dccde",
+        "dedupe:0d17b8261870db3e715d8378ae0edd3f4d152a9c236c642a4d7596a6f7b9e60e",
+        "dedupe:adani group plans telangana data centre business years|amount:1-lakh|hyderabad",
+        "dedupe:25c7b49fdbd924455ec7956cc8f481310bbc1cf9fb637f55c6eb955913c57a92",
+        "dedupe:e94f1ad99e595cdb4516573ba1f8faf245330c6d00d720717ed843eeccedec32"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-07T10:37:39.584Z",
+      "expiresAt": "2026-12-07T10:52:39.584Z"
     }
   ]
 }
