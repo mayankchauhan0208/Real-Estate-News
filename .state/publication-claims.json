@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T13:36:17.023Z",
+  "updatedAt": "2026-12-07T13:36:19.593Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18968,7 +18968,7 @@
     },
     {
       "claimId": "42cb3677-a156-4f2e-be7d-3b854f7f5d39",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://magicbricks.com/news/mathura-housing-scheme-2026-999-plots-to-be-offered-in-chhata-prices-may-start-at-rs-2944-lakh-jkmb/153308.html",
         "title-city:mathura housing scheme 2026 999 plots to be offered in chhata prices may start at rs 29 44 lakh|mathura",
@@ -18989,7 +18989,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-07T13:36:17.023Z",
-      "expiresAt": "2026-12-07T13:51:17.023Z"
+      "expiresAt": "2026-12-07T13:51:17.023Z",
+      "finalizedAt": "2026-12-07T13:36:19.593Z"
     }
   ]
 }
