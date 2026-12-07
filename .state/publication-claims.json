@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T10:37:39.584Z",
+  "updatedAt": "2026-12-07T10:37:44.779Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18916,7 +18916,7 @@
     },
     {
       "claimId": "4777026a-150d-4192-908a-a7e083f4c01c",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/news/company/corporate-trends/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centre-business-over-5-years/articleshow/136519947.cms",
         "title-city:adani group plans rs 1 lakh crore investment in telangana data centre business over 5 years|hyderabad",
@@ -18938,7 +18938,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-07T10:37:39.584Z",
-      "expiresAt": "2026-12-07T10:52:39.584Z"
+      "expiresAt": "2026-12-07T10:52:39.584Z",
+      "finalizedAt": "2026-12-07T10:37:44.779Z"
     }
   ]
 }
