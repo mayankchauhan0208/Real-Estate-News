@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T19:33:29.069Z",
+  "updatedAt": "2026-12-07T04:59:52.662Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18847,6 +18847,71 @@
       "claimedAt": "2026-12-06T19:33:26.956Z",
       "expiresAt": "2026-12-06T19:48:26.956Z",
       "finalizedAt": "2026-12-06T19:33:29.069Z"
+    },
+    {
+      "claimId": "f9f6d252-1f2b-433c-84d1-ba7efe0845f1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/prestige-estates-plans-39-000-crore-worth-of-launches-across-mumbai-metropolitan-region-over-the-next-year-101796616609497.html",
+        "title-city:prestige estates plans 39 000 crore worth of launches across mumbai metropolitan region over the next year|mumbai",
+        "dedupe:3b094c38e190fe4dac83f4e5221992415cfd63f228f79b2faa9d96507b2ecf32",
+        "dedupe:4536e41d856cc0a8fafa2c71c4a66efa11e636b582a5141c40ed08dd346cebf8",
+        "dedupe:06faab419c383eea40b467fb428c764dc081aa3904ab265627d9df78bc889e0b",
+        "dedupe:767f9f96249bb1de0a81c1d673836473e586b3b3df6bfd227e926caccea2d1d1",
+        "dedupe:3ef0ac39db17bc60119cd2a783266f5c8b67846ce6cd5ae333cc330ff4e69fba",
+        "dedupe:3ab275d1a22dbc84817a1ca667c7eed9d9c5cfa7da0a8b62ba636e33f12b5237"
+      ],
+      "semanticIdentity": {
+        "city": "mumbai",
+        "canonicalEventCity": "mumbai",
+        "normalizedBuilder": "prestige",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "prestige",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "0.59:million sq ft",
+          "0.83:million sq ft",
+          "0.90:million sq ft",
+          "09:number",
+          "1.23:million sq ft",
+          "1.36:million sq ft",
+          "1.71:million sq ft",
+          "10.22:million sq ft",
+          "10000:crore",
+          "10232:crore",
+          "11:number",
+          "2026:number",
+          "2027:number",
+          "20:number",
+          "27:number",
+          "28:number",
+          "3.61:million sq ft",
+          "3048:crore",
+          "3081:crore",
+          "3249:crore",
+          "39000:crore",
+          "4151:crore",
+          "45000:crore",
+          "49:number",
+          "58:number",
+          "5940:crore",
+          "7:number"
+        ],
+        "canonicalEventFingerprint": "prestige|mumbai|residential-sale|0.59:million sq ft,0.83:million sq ft,0.90:million sq ft",
+        "semanticClusterId": "cluster:dbc38af4868d81fdf7065db6"
+      },
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "prestige|mumbai|residential-sale|0.59:million sq ft,0.83:million sq ft,0.90:million sq ft",
+      "semanticClusterId": "cluster:dbc38af4868d81fdf7065db6",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-07T04:59:52.662Z",
+      "expiresAt": "2026-12-07T05:14:52.662Z"
     }
   ]
 }
