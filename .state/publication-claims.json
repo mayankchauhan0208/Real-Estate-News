@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T12:48:43.422Z",
+  "updatedAt": "2026-12-07T12:48:46.105Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -18943,7 +18943,7 @@
     },
     {
       "claimId": "c2b02bff-ba65-4867-bcf3-5219fc4961c3",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/brand-connect-initiative/kundan-spaces-announces-landmark-one-million-sq-ft-commercial-development-in-central-kharadi/136527790",
         "title-city:kundan spaces announces landmark one million sq ft commercial development in central kharadi|pune",
@@ -18963,7 +18963,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-07T12:48:43.422Z",
-      "expiresAt": "2026-12-07T13:03:43.422Z"
+      "expiresAt": "2026-12-07T13:03:43.422Z",
+      "finalizedAt": "2026-12-07T12:48:46.105Z"
     }
   ]
 }
