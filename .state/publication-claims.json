@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T13:10:27.581Z",
+  "updatedAt": "2026-12-08T13:10:30.219Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19252,7 +19252,7 @@
     },
     {
       "claimId": "2ce5e3b0-3f85-4668-93b0-61342a6d3db5",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://magicbricks.com/news/construction-to-begin-in-april-2027-for-doloo-airport-near-silchar-new-greenfield-airport-by-2029-jkmb/153330.html",
         "title-city:construction to begin in april 2027 for doloo airport near silchar new greenfield airport by 2029|silchar",
@@ -19272,7 +19272,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-08T13:10:27.581Z",
-      "expiresAt": "2026-12-08T13:25:27.581Z"
+      "expiresAt": "2026-12-08T13:25:27.581Z",
+      "finalizedAt": "2026-12-08T13:10:30.219Z"
     }
   ]
 }
