@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T05:58:59.518Z",
+  "updatedAt": "2026-12-08T05:59:02.385Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19099,7 +19099,7 @@
     },
     {
       "claimId": "1f0d2bb5-6014-45cd-bec4-42033e79b095",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lt-secures-1000-to-2000-crore-orders-for-mumbai-residential-projects-enhancing-market-position/articleshow/136547910.cms",
         "title-city:l and t secures 1 000 to 2 000 crore orders for mumbai residential projects enhancing market position|mumbai",
@@ -19120,7 +19120,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-08T05:58:59.518Z",
-      "expiresAt": "2026-12-08T06:13:59.518Z"
+      "expiresAt": "2026-12-08T06:13:59.518Z",
+      "finalizedAt": "2026-12-08T05:59:02.385Z"
     }
   ]
 }
