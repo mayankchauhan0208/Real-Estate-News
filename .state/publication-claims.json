@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T17:08:46.092Z",
+  "updatedAt": "2026-12-08T02:25:34.130Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19017,6 +19017,32 @@
       "claimedAt": "2026-12-07T17:08:43.209Z",
       "expiresAt": "2026-12-07T17:23:43.209Z",
       "finalizedAt": "2026-12-07T17:08:46.092Z"
+    },
+    {
+      "claimId": "e5850d26-ee6e-4b40-91ac-01f77f8c4917",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/gurugram-news/gmda-plans-117-crore-upgrade-of-ageing-sewer-lines-across-gurugram-101796668924733.html",
+        "title-city:gmda plans 117 crore upgrade of ageing sewer lines across gurugram|gurugram",
+        "dedupe:78709818631415694f53a36a831b9b656271af07c137ce78b27c49b58e0538f4",
+        "dedupe:7d3fcb02e053063587552976898ef3539d2acf1ed1fd3f35b5e6118f247b979e",
+        "dedupe:c539c5ced0749410b569073c98eceeab91d22540caa8fbad0ecce12755c1fb18",
+        "dedupe:9360e540712c8526984c403f7e9cbfa962e0388fd7f9739e855499bf4dc9f3d2",
+        "dedupe:gmda plans upgrade ageing sewer lines across gurugram|amount:117-crore|gurugram",
+        "dedupe:acb6900bf7e77edd6767b4ee8eb5d0ef468f8aff976420e9b14d213318035ed7",
+        "dedupe:4ac51afe0766c6d83247b0001586ada8a1dd637063f6d1e184350d2a74ff75a0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T02:25:34.130Z",
+      "expiresAt": "2026-12-08T02:40:34.130Z"
     }
   ]
 }
