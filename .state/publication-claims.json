@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T08:55:19.051Z",
+  "updatedAt": "2026-12-08T12:24:43.674Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19201,6 +19201,28 @@
       "claimedAt": "2026-12-08T08:55:16.557Z",
       "expiresAt": "2026-12-08T09:10:16.557Z",
       "finalizedAt": "2026-12-08T08:55:19.051Z"
+    },
+    {
+      "claimId": "d1fe30dd-d370-478b-bfd7-c45d3e84dd99",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/puravankara-launches-2-65-acres-project-in-mumbai-assetz-signs-3-6-acre-jda-in-bengaluru/136560273",
+        "title-city:puravankara launches 2 65 acres project in mumbai assetz signs 3 6 acre jda in bengaluru|bangalore",
+        "dedupe:da440803617c6313bf733cf91f406a5c514b95e2b0ab59d450fda6b70eb8c593",
+        "dedupe:2ceada8dfd2c204f3c62f1b1cfc1094610ddf0cffb64067a095af32eb21f1523",
+        "dedupe:puravankara launches acres mumbai assetz signs acre jda bengaluru|scale:2.65-acre|bangalore"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T12:24:43.674Z",
+      "expiresAt": "2026-12-08T12:39:43.674Z"
     }
   ]
 }
