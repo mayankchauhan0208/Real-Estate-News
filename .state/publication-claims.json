@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T12:24:43.674Z",
+  "updatedAt": "2026-12-08T12:24:46.443Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19204,7 +19204,7 @@
     },
     {
       "claimId": "d1fe30dd-d370-478b-bfd7-c45d3e84dd99",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/residential/puravankara-launches-2-65-acres-project-in-mumbai-assetz-signs-3-6-acre-jda-in-bengaluru/136560273",
         "title-city:puravankara launches 2 65 acres project in mumbai assetz signs 3 6 acre jda in bengaluru|bangalore",
@@ -19222,7 +19222,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-08T12:24:43.674Z",
-      "expiresAt": "2026-12-08T12:39:43.674Z"
+      "expiresAt": "2026-12-08T12:39:43.674Z",
+      "finalizedAt": "2026-12-08T12:24:46.443Z"
     }
   ]
 }
