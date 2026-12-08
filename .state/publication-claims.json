@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T05:59:02.385Z",
+  "updatedAt": "2026-12-08T05:59:13.513Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19122,6 +19122,32 @@
       "claimedAt": "2026-12-08T05:58:59.518Z",
       "expiresAt": "2026-12-08T06:13:59.518Z",
       "finalizedAt": "2026-12-08T05:59:02.385Z"
+    },
+    {
+      "claimId": "435d7c00-54e0-4a10-bc4c-43d3be2fd013",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tribuneindia.com/news/advertorial-disclaimer/elead-shop-eyes-next-phase-of-ai-sales-automation-with-inr-50-crore-investment",
+        "title-city:elead shop eyes next phase of ai sales automation with inr 50 crore investment|hyderabad",
+        "dedupe:2f49ccc1cf1a43cefa9a866648e76aea01060e09ae906d0caff4549200101638",
+        "dedupe:86d7c1660170c1579242874ce3adc3936da9e6a49e40af97229dd0f597bb4753",
+        "dedupe:bc97db5c0fb9520b9ec4117754e612e89943b7bbdd3555b31ed788a15da72c25",
+        "dedupe:aad36418a73733e5ba1645ac55aedf37e0bfb26523675a1e6df48102a833aea7",
+        "dedupe:elead shop eyes next phase ai sales automation|amount:50-crore|hyderabad",
+        "dedupe:dbd9124639ad44bc0da0b3f7d30b2390bb152ea7acbcaed807c7d2caf8b18d45",
+        "dedupe:1ef1f7b41bb06b61cfed2af6e74ccc5d3a88da3dc1a464e3c626d55156f0be45"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T05:59:13.513Z",
+      "expiresAt": "2026-12-08T06:14:13.513Z"
     }
   ]
 }
