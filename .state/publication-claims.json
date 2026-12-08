@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T02:25:36.532Z",
+  "updatedAt": "2026-12-08T03:48:48.379Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19044,6 +19044,31 @@
       "claimedAt": "2026-12-08T02:25:34.130Z",
       "expiresAt": "2026-12-08T02:40:34.130Z",
       "finalizedAt": "2026-12-08T02:25:36.532Z"
+    },
+    {
+      "claimId": "860f4613-2030-4f0b-b15c-d12dea0d06de",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/noida-news/interchange-in-faridabad-for-jewar-airport-to-be-ready-by-january-101796671024298.html",
+        "title-city:interchange in faridabad for jewar airport to be ready by january|faridabad",
+        "dedupe:197a67d3a81b77c13651ccf74bf94985af01e1147c6480d9a63754955bac4749",
+        "dedupe:b04c8118d982362ae7f080e059fa7562afc4bf3afbb59a453d3f5bcb89ee707b",
+        "dedupe:ed81a84cec5fa182d56b41b56e90c6e5751b641c1e132dc0bde55378fef3080d",
+        "dedupe:ff2145d49e7ea3a1b0ee85122bd86b1602218560a826798a8a1afec765661f37",
+        "dedupe:632c48287417d83a9e89834b2eae18aeaa439bc4943565680250352b70eee063",
+        "dedupe:a02bc6accbdd6b6d9f14bc4816b193667774cfeb28daa0adecf090ec63e0a487"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "faridabad",
+      "canonicalEventCity": "faridabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "faridabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T03:48:48.379Z",
+      "expiresAt": "2026-12-08T04:03:48.379Z"
     }
   ]
 }
