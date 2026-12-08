@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T12:25:05.395Z",
+  "updatedAt": "2026-12-08T13:10:27.581Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19249,6 +19249,30 @@
       "claimedAt": "2026-12-08T12:25:02.718Z",
       "expiresAt": "2026-12-08T12:40:02.718Z",
       "finalizedAt": "2026-12-08T12:25:05.395Z"
+    },
+    {
+      "claimId": "2ce5e3b0-3f85-4668-93b0-61342a6d3db5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/construction-to-begin-in-april-2027-for-doloo-airport-near-silchar-new-greenfield-airport-by-2029-jkmb/153330.html",
+        "title-city:construction to begin in april 2027 for doloo airport near silchar new greenfield airport by 2029|silchar",
+        "dedupe:ba6cf2470a5d8359badc479bb56bc6e8618030d7b9c1684db7bd8df1115f9665",
+        "dedupe:4ea0f4ce5f7f0b69819f0f4a13252581eb9c3300e7a09480048e724092d84ef5",
+        "dedupe:091194a708bc3c1198608b80b2e6d524b9ed982f6a8fb15a23b70d59d959f11a",
+        "dedupe:f5557bcbd4c5f323755991eb5e004b13f26a65ec3e35e562d41538c1dd24a7ec",
+        "dedupe:bd19c225776d49d98e4c1ecba0874a6aa107c88bdbfc614106cd09a7b08753bd"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "silchar",
+      "canonicalEventCity": "silchar",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "silchar"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T13:10:27.581Z",
+      "expiresAt": "2026-12-08T13:25:27.581Z"
     }
   ]
 }
