@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T08:08:23.568Z",
+  "updatedAt": "2026-12-08T08:55:16.557Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19175,6 +19175,31 @@
       "claimedAt": "2026-12-08T08:08:20.967Z",
       "expiresAt": "2026-12-08T08:23:20.967Z",
       "finalizedAt": "2026-12-08T08:08:23.568Z"
+    },
+    {
+      "claimId": "9ef26255-2b6c-4a52-b9b7-957b2d07be5f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/mumbais-ultra-luxury-buyers-favour-larger-homes-mid-sized-communities-70-prefer-worliprabhadevi-101796711558757.html",
+        "title-city:mumbai s ultra luxury buyers favour larger homes mid sized communities 70 prefer worli prabhadevi|mumbai",
+        "dedupe:dd6098aa4297ae7d6df6b1f67a429b5b98aa3f22094bafbf4e77ee500f6c132b",
+        "dedupe:5f061fc89c41b0eabeb7fa0efab7c095e50f883e273e46187255ed7224bef591",
+        "dedupe:2f6240c13e2bd7d0d9a561f4485f944e289d82aac9342d6fd95d098a787cae82",
+        "dedupe:a13a0d1deb11c5e143d1a7f9f83e1f57478d5564c9b6c5c49f9151acd4d0545a",
+        "dedupe:f1743d064886317b38ff0930963b5fe60572e1848fe95e80723013adc472e59e",
+        "dedupe:003910a447d168fc1abfd83b3ed70c5f1383974f2d3797eedfdf504ec2cee31c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T08:55:16.557Z",
+      "expiresAt": "2026-12-08T09:10:16.557Z"
     }
   ]
 }
