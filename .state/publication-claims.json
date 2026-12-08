@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T03:48:50.863Z",
+  "updatedAt": "2026-12-08T03:49:00.785Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19070,6 +19070,31 @@
       "claimedAt": "2026-12-08T03:48:48.379Z",
       "expiresAt": "2026-12-08T04:03:48.379Z",
       "finalizedAt": "2026-12-08T03:48:50.863Z"
+    },
+    {
+      "claimId": "2c675152-2ad1-4f73-9dfc-01efa183f1a5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/chandigarh-news/manimajra-neglected-will-address-surveillance-parking-issues-tewari-101796674202869.html",
+        "title-city:manimajra neglected will address surveillance parking issues tewari|chandigarh",
+        "dedupe:5a70c27d605c3cf4e7feb39d68fb6ad92d8e103986e3d7364ddc2e689e053b54",
+        "dedupe:0903182d3a268801425dbca634f2d0e405716a2fda67b3533ce6dd477b472cfb",
+        "dedupe:9d6281a0c8d6589cda6d248c291fcf92fa9205f5d37887cfcdd1d2134539a70b",
+        "dedupe:20b2fcf08cc3829204f65a919ac114cc970cd8bd8c48046632be41079c8e2a48",
+        "dedupe:24a208793b8c3292707f61165758a1cb9e2241178b175da4cd8b7c9f9ec23765",
+        "dedupe:f52f4399d9094986a106bd5eb4ef7f50a8ca17192c6322b24a22bfca702b8654"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chandigarh",
+      "canonicalEventCity": "chandigarh",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chandigarh"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T03:49:00.785Z",
+      "expiresAt": "2026-12-08T04:04:00.785Z"
     }
   ]
 }
