@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T08:08:20.967Z",
+  "updatedAt": "2026-12-08T08:08:23.568Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19152,7 +19152,7 @@
     },
     {
       "claimId": "4f6c0b1b-e70f-4cc1-8d0f-636783618348",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/hyderabad-real-estate-in-2026-which-areas-grew-and-which-slowed-down",
         "title-city:hyderabad real estate in 2026 which areas grew and which slowed down|hyderabad",
@@ -19173,7 +19173,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-08T08:08:20.967Z",
-      "expiresAt": "2026-12-08T08:23:20.967Z"
+      "expiresAt": "2026-12-08T08:23:20.967Z",
+      "finalizedAt": "2026-12-08T08:08:23.568Z"
     }
   ]
 }
