@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T13:10:30.219Z",
+  "updatedAt": "2026-12-08T14:28:18.957Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19274,6 +19274,31 @@
       "claimedAt": "2026-12-08T13:10:27.581Z",
       "expiresAt": "2026-12-08T13:25:27.581Z",
       "finalizedAt": "2026-12-08T13:10:30.219Z"
+    },
+    {
+      "claimId": "bfd40976-08c3-4a57-8e71-0f9b14eaad53",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/vb-group-to-invest-500-crore-in-redevelopment-project-in-mumbais-dadar/136562697",
+        "title-city:vb group to invest 500 crore in redevelopment project in mumbai s dadar|mumbai",
+        "dedupe:ce0c034ab38ca466d34a1757e72e56b6c443a2a87657f550f1b93a34f1a371e5",
+        "dedupe:f05fdf32d373e5f48fcc3155f54e085de977040323ce09cae1d62e91a4501349",
+        "dedupe:bf3a5d92c90b2e58a219965d762cceb51debfdef8c9bb0763e8aa15c7042702c",
+        "dedupe:vb group redevelopment mumbai s dadar|amount:500-crore|mumbai",
+        "dedupe:c90aedd9eb288e9433790e4f61051ea88d6260e9d9d3ed520d6f1859291d31f6",
+        "dedupe:fc95e7013cd4fb59936632b94dfde477e33bd6fba926217eb173dabc13087967"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-08T14:28:18.957Z",
+      "expiresAt": "2026-12-08T14:43:18.957Z"
     }
   ]
 }
