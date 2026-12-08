@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T12:25:02.718Z",
+  "updatedAt": "2026-12-08T12:25:05.395Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19227,7 +19227,7 @@
     },
     {
       "claimId": "79d7bc4e-32bb-4b4b-b4ce-bf36316e8864",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/industry/nuvama-cushman-wakefield-jv-launches-second-real-estate-fund-eyes-5000-crore-corpus/136558555",
         "title-city:nuvama cushman and wakefield jv launches second real estate fund eyes 5 000 crore corpus|puri",
@@ -19247,7 +19247,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-08T12:25:02.718Z",
-      "expiresAt": "2026-12-08T12:40:02.718Z"
+      "expiresAt": "2026-12-08T12:40:02.718Z",
+      "finalizedAt": "2026-12-08T12:25:05.395Z"
     }
   ]
 }
