@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T03:28:08.920Z",
+  "updatedAt": "2026-12-09T03:28:11.420Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19328,7 +19328,7 @@
     },
     {
       "claimId": "f9e18a3a-0b96-44f1-bd06-43d2125d59e2",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/mumbai-news/stamp-duty-rule-change-may-unlock-redevelopment-of-old-properties-resolve-issues-related-to-premium-amount-101796756897766.html",
         "title-city:stamp duty rule change may unlock redevelopment of old properties resolve issues related to premium amount|mumbai",
@@ -19349,7 +19349,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-09T03:28:08.920Z",
-      "expiresAt": "2026-12-09T03:43:08.920Z"
+      "expiresAt": "2026-12-09T03:43:08.920Z",
+      "finalizedAt": "2026-12-09T03:28:11.420Z"
     }
   ]
 }
