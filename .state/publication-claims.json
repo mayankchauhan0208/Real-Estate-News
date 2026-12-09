@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T12:09:23.378Z",
+  "updatedAt": "2026-12-09T14:19:08.092Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19481,6 +19481,30 @@
       "claimedAt": "2026-12-09T12:09:20.786Z",
       "expiresAt": "2026-12-09T12:24:20.786Z",
       "finalizedAt": "2026-12-09T12:09:23.378Z"
+    },
+    {
+      "claimId": "9314bb47-cdd1-41a4-99bc-8ef50779f03f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/costlier-flats-find-more-takers-as-bhubaneswar-development-bodys-ekamra-residency-draws-640-applications/136595638",
+        "title-city:costlier flats find more takers as bhubaneswar development body s ekamra residency draws 640 applications|bhubaneswar",
+        "dedupe:b83a102de98f876ce3c808e6f464f3d0e9e56d7163ddfc11676d7be3ca1487de",
+        "dedupe:87f9d811a58174d43f991d525ccb373ad87d5897bfc0ef407f555536f92bea28",
+        "dedupe:4df845b08310fe6207ba280238aaa1f388f45a49225c8229b25500acf94e8138",
+        "dedupe:d437f4e9874481da990ebfdcf64cbd29277816fa8cd3a1f0cb5fcdab03907bdb",
+        "dedupe:81a20c6057a86bfc4b9a8b61eca0fefcb9ebdb50659b0f52419d509cf1cc4036"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bhubaneswar",
+      "canonicalEventCity": "bhubaneswar",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bhubaneswar"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-09T14:19:08.092Z",
+      "expiresAt": "2026-12-09T14:34:08.092Z"
     }
   ]
 }
