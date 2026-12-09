@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T09:58:37.850Z",
+  "updatedAt": "2026-12-09T09:58:41.006Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19433,7 +19433,7 @@
     },
     {
       "claimId": "1736a51c-9db2-405a-a89a-e76492b68426",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/embassy-developments-targets-rs-2000-crore-gross",
         "title-city:embassy developments targets rs 2 000 crore gross development value from new whitefield residential project|bangalore",
@@ -19454,7 +19454,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-09T09:58:37.850Z",
-      "expiresAt": "2026-12-09T10:13:37.850Z"
+      "expiresAt": "2026-12-09T10:13:37.850Z",
+      "finalizedAt": "2026-12-09T09:58:41.006Z"
     }
   ]
 }
