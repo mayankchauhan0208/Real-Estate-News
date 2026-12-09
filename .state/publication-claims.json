@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T14:28:22.268Z",
+  "updatedAt": "2026-12-09T03:27:55.580Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19300,6 +19300,30 @@
       "claimedAt": "2026-12-08T14:28:18.957Z",
       "expiresAt": "2026-12-08T14:43:18.957Z",
       "finalizedAt": "2026-12-08T14:28:22.268Z"
+    },
+    {
+      "claimId": "a37f4a9d-8f40-46c6-aa41-0d81778c4b01",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://infra.economictimes.indiatimes.com/news/ports-shipping/essar-ports-set-to-win-5881-crore-greenfield-multimodal-logistics-hub-at-dadri/136578557",
+        "title-city:essar ports set to win 5 881 crore greenfield multimodal logistics hub at dadri|noida",
+        "dedupe:cc7cf93dcbc5173895ce414202f4a30c46bbe0d80456ddd4815376ff797fd45d",
+        "dedupe:4967dda41d79f018daac896b4eb6f419b75df4aa17f7e82108de1ed42d230502",
+        "dedupe:5d6165d494aa951b1e04ca44d258258af165daa0a17605b819fc7604b354966e",
+        "dedupe:154d9d74fca402b75e77e455a46d07368a326b253101ed173f9fa48272ee4492",
+        "dedupe:4911c47d214432ef1acd75ab4cb78688f5c52de126d52a0362ad497e2aa798e5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-09T03:27:55.580Z",
+      "expiresAt": "2026-12-09T03:42:55.580Z"
     }
   ]
 }
