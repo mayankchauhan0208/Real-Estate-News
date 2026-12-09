@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T06:25:19.201Z",
+  "updatedAt": "2026-12-09T07:48:32.872Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19403,6 +19403,32 @@
       "claimedAt": "2026-12-09T06:25:16.477Z",
       "expiresAt": "2026-12-09T06:40:16.477Z",
       "finalizedAt": "2026-12-09T06:25:19.201Z"
+    },
+    {
+      "claimId": "ba98e009-7ed5-4c95-86e0-68f62c2a3706",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tribuneindia.com/news/business/assetz-strengthens-north-bengaluru-footprint-with-new-3-60-acre-luxury-residential-jda-2-2",
+        "title-city:assetz strengthens north bengaluru footprint with new 3 60 acre luxury residential jda|bangalore",
+        "dedupe:af5e8ef57778824c7148629d573dbd3e4516c96056a585b8b9085845124c722e",
+        "dedupe:8ec023f1350f0332fa77d06e2a84d8f5c8ecc3d65707815f509433e8e5b2b389",
+        "dedupe:4d0876eb6120caa7005556fadaccbab8ce2bc7507e09194ad527d06e0dbafc21",
+        "dedupe:88d686e4fbc07ffd47ad8d881a0b4b668bb7a0a6efc0e3737452be35aac59e8f",
+        "dedupe:assetz strengthens north bengaluru footprint new acre residential jda|scale:3.60-acre|bangalore",
+        "dedupe:926acf673007bc12dcfb9025bb3fa66ea69f7c1a913eee3555d3bfb908061d9b",
+        "dedupe:c4b7a6ac1a28916ce0aa860003d3ff808dc749165f8586a1d33b8465b7a589fa"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-09T07:48:32.872Z",
+      "expiresAt": "2026-12-09T08:03:32.872Z"
     }
   ]
 }
