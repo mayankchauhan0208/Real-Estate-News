@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T07:48:35.747Z",
+  "updatedAt": "2026-12-09T09:58:37.850Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19430,6 +19430,31 @@
       "claimedAt": "2026-12-09T07:48:32.872Z",
       "expiresAt": "2026-12-09T08:03:32.872Z",
       "finalizedAt": "2026-12-09T07:48:35.747Z"
+    },
+    {
+      "claimId": "1736a51c-9db2-405a-a89a-e76492b68426",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/embassy-developments-targets-rs-2000-crore-gross",
+        "title-city:embassy developments targets rs 2 000 crore gross development value from new whitefield residential project|bangalore",
+        "dedupe:05e48059b2f1e61f9c4209f2bc654cbb73c578da95e994883b75ee852f96ea7a",
+        "dedupe:bf32376381198feada1451772f6264430e4f2300b039d4e82f8a9379cd364451",
+        "dedupe:a4c82622015c2c9f66da06105fb0415e8585cec32d11eab71ade7a18fdb5e856",
+        "dedupe:daa2930f7372041658b6f6ab0ff81a0f438a93c6f1724b32dfb5b19a180adc7a",
+        "dedupe:20992e4a7a63083f9195291108f9e9760c25c6ca786714ce089bb17d9919f81a",
+        "dedupe:4ff2f1c58e42021addb84cea103b05c4bf743971c28e4f3ef7e0ff8e04ac305f"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-09T09:58:37.850Z",
+      "expiresAt": "2026-12-09T10:13:37.850Z"
     }
   ]
 }
