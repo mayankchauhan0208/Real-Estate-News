@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T06:25:16.477Z",
+  "updatedAt": "2026-12-09T06:25:19.201Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19379,7 +19379,7 @@
     },
     {
       "claimId": "94255b3d-00ee-44e4-84d1-1e3b47cb9e59",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/trending/four-indian-states-rush-to-woo-billionaire-nikhil-kamath-after-he-drops-2-000-acre-startup-city-plan-near-goa-101796792977513.html",
         "title-city:four indian states rush to woo billionaire nikhil kamath after he drops 2 000 acre startup city plan near goa|goa",
@@ -19401,7 +19401,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-09T06:25:16.477Z",
-      "expiresAt": "2026-12-09T06:40:16.477Z"
+      "expiresAt": "2026-12-09T06:40:16.477Z",
+      "finalizedAt": "2026-12-09T06:25:19.201Z"
     }
   ]
 }
