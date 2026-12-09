@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T03:28:11.420Z",
+  "updatedAt": "2026-12-09T05:38:43.274Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19351,6 +19351,30 @@
       "claimedAt": "2026-12-09T03:28:08.920Z",
       "expiresAt": "2026-12-09T03:43:08.920Z",
       "finalizedAt": "2026-12-09T03:28:11.420Z"
+    },
+    {
+      "claimId": "163636d6-dbdf-44c5-960a-f6ec2f71232a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/infrastructure/draft-bhopal-master-plan-2047-proposed-projects-land-acquisition-to-figure-in-new-collector-guidelines/136580131",
+        "title-city:draft bhopal master plan 2047 proposed projects land acquisition to figure in new collector guidelines|bhopal",
+        "dedupe:13f700ffd9e9936dca4fdb84a2dbc3fa39a8afa746cb76e6b1b1c7bf02e40eca",
+        "dedupe:09229d0df0249116fccdc107b37cb6d1335a8810964fc00e16db0332d589f6ca",
+        "dedupe:a305564e6becec040d6fef0b21e24da0fb238c2fa03e236cb6a9f1c99bd30d91",
+        "dedupe:22dfb7cde1f28698de6c6e2bedf96419d952956863c8886b1cc7eefae79b17fa",
+        "dedupe:24ab00e0b8be20c67d8feec4ee987df92c2af60122bbf9266510e9ca3dc0aca9"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bhopal",
+      "canonicalEventCity": "bhopal",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bhopal"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-09T05:38:43.274Z",
+      "expiresAt": "2026-12-09T05:53:43.274Z"
     }
   ]
 }
