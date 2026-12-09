@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T09:58:41.006Z",
+  "updatedAt": "2026-12-09T12:09:20.786Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19456,6 +19456,30 @@
       "claimedAt": "2026-12-09T09:58:37.850Z",
       "expiresAt": "2026-12-09T10:13:37.850Z",
       "finalizedAt": "2026-12-09T09:58:41.006Z"
+    },
+    {
+      "claimId": "42c59c9a-5f96-4aae-8be4-f73df2ccf709",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/brand-connect-initiative/gurugrams-western-edge-where-delhi-ncrs-next-chapter-of-urban-living-begins/136585224",
+        "title-city:gurugram s western edge where delhi ncr s next chapter of urban living begins|gurugram",
+        "dedupe:dfcea3679585b13fc3c4613fffe76341b73827ccd458d203dbe713bccd0ddfa2",
+        "dedupe:cadea4d39650e3436f3ec8c6d968bb39b1d2b565ab10e7d3260420bdfbaafd2b",
+        "dedupe:d259d468428b210d0566c0ec183863cb60bcf20b877ae7d355925e6a87ec57ec",
+        "dedupe:6bbfc1f153bbb8208f453b4604f1c51531a85b5fc23b92db41f6cf6a85d56e2b",
+        "dedupe:8db3146bb446fc726aef4e77e07b007324d75b77e7489c5d7dedc5f780e7dcfe"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-09T12:09:20.786Z",
+      "expiresAt": "2026-12-09T12:24:20.786Z"
     }
   ]
 }
