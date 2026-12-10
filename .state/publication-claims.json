@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T12:35:53.208Z",
+  "updatedAt": "2026-12-10T14:45:32.958Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19608,6 +19608,64 @@
       "claimedAt": "2026-12-10T12:35:50.889Z",
       "expiresAt": "2026-12-10T12:50:50.889Z",
       "finalizedAt": "2026-12-10T12:35:53.208Z"
+    },
+    {
+      "claimId": "66f853fd-e800-4bf2-8cb0-e5f7805ddcf5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/signature-global-wins-bid-for-190-acres-in-delhi-eyes-22-000-crore-gdv-126121001169_1.html",
+        "title-city:signature global wins bid for 190 acres in delhi eyes 22 000 crore gdv|new_delhi",
+        "dedupe:574ff0f37b8200cb6e28cae4208effb21b35e7e18bc43fd164c3ab3fd6acc7ee",
+        "dedupe:1ef50ab3f98e89c3a8402d48edca3e7ca1f51fa98a222235a6bd7b3169e1cc30",
+        "dedupe:859298e8ae0d984da1eb3470e99e7901c3a2c30fa323cefe93bba56615440a99",
+        "dedupe:f59be1ed0f470813ab30287c457aefb32b36fcb712664892e7462a0bc8d4505c",
+        "dedupe:signature global wins bid acres delhi eyes gdv|scale:190-acre|new_delhi",
+        "dedupe:e86fa0c53b3aa9e6c2e1d61d2b201dc4b6e42b7c9b090e7b68b5723dc81611c4",
+        "dedupe:02435ff0f62fc799c6f11f56334d7636a819facfea342ae18090856fc9c124f2"
+      ],
+      "semanticIdentity": {
+        "city": "new_delhi",
+        "canonicalEventCity": "new_delhi",
+        "normalizedBuilder": "signatureglobal",
+        "normalizedProject": "",
+        "canonicalEventType": "project-launch",
+        "builder": "signatureglobal",
+        "project": "",
+        "eventType": "project-launch",
+        "numericAnchors": [
+          "08:number",
+          "09:number",
+          "1.5:number",
+          "10:number",
+          "13:number",
+          "14:million sq ft",
+          "14:number",
+          "190:acre",
+          "19:number",
+          "20000:number",
+          "2026:number",
+          "20:number",
+          "22000:crore",
+          "2:crore",
+          "2:number",
+          "3:number",
+          "474.66:acre",
+          "4:number",
+          "7:number"
+        ],
+        "canonicalEventFingerprint": "signatureglobal|new_delhi|project-launch|08:number,09:number,1.5:number",
+        "semanticClusterId": "cluster:6f83bf918e66d20f7da5d256"
+      },
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "signatureglobal|new_delhi|project-launch|08:number,09:number,1.5:number",
+      "semanticClusterId": "cluster:6f83bf918e66d20f7da5d256",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T14:45:32.958Z",
+      "expiresAt": "2026-12-10T15:00:32.958Z"
     }
   ]
 }
