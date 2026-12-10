@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T07:33:08.907Z",
+  "updatedAt": "2026-12-10T11:48:52.043Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19557,6 +19557,31 @@
       "claimedAt": "2026-12-10T07:33:06.295Z",
       "expiresAt": "2026-12-10T07:48:06.295Z",
       "finalizedAt": "2026-12-10T07:33:08.907Z"
+    },
+    {
+      "claimId": "c8f8b270-9d7b-4bc2-b020-9de8e394e310",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/credai-chennai-launches-online-portal",
+        "title-city:credai chennai launches online portal to connect property buyers directly with developers|chennai",
+        "dedupe:e134dbb9f99502976263b6695f55e212a3b92a4b132b4b2347a752f6724bb043",
+        "dedupe:b96ab571ef6b22009489a8a028c136a8d3d82aa4d30de401950fd6c45f46275c",
+        "dedupe:bcd7dc37e9fdc317d0032572dee1043984293f239c3bfac1465c94c0991258aa",
+        "dedupe:ff495903107b3fd6ebae539286993dd02aa608a7023769728a98d83fbfb02250",
+        "dedupe:0eb19948d1c26a41a06c8706de56d63efc9526cc7845c048af25023d8b6e7220",
+        "dedupe:73ad644ded38b5086bef4d859b32b2dadc018b20b3dd0b78a7e3a3e52a2fc1c9"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T11:48:52.043Z",
+      "expiresAt": "2026-12-10T12:03:52.043Z"
     }
   ]
 }
