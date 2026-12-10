@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T05:28:34.485Z",
+  "updatedAt": "2026-12-10T07:33:06.295Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19532,6 +19532,30 @@
       "claimedAt": "2026-12-10T05:28:32.033Z",
       "expiresAt": "2026-12-10T05:43:32.033Z",
       "finalizedAt": "2026-12-10T05:28:34.485Z"
+    },
+    {
+      "claimId": "a664e973-d7b9-48a2-ae35-0e86758c5e3d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/brand-connect-initiative/central-wakad-pune-is-setting-the-stage-for-a-new-luxury-living-experience/136589161",
+        "title-city:central wakad pune is setting the stage for a new luxury living experience|pune",
+        "dedupe:86751f559c67a6973abf37adc30fd477cd0a3b37d11e1d1a1a2fec20d8781111",
+        "dedupe:583de8f4941f49a3cfa0ba696276cb42ef5d81e285ae1bc25dcdaefb16b584e7",
+        "dedupe:14e87cdd29dfa8648cae18eb00a708c1136874404c7cd54d723fd8fd0e27e4f2",
+        "dedupe:a8f80d67423bd3c44634e6f37be8c7b8558f70cf0b648452055c66b1712f0a66",
+        "dedupe:214853ab57b855afe5e4ed643cf69f16f16befceb38786c7054ec94efd425105"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T07:33:06.295Z",
+      "expiresAt": "2026-12-10T07:48:06.295Z"
     }
   ]
 }
