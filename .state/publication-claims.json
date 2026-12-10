@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T14:19:11.079Z",
+  "updatedAt": "2026-12-10T05:28:32.033Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19506,6 +19506,31 @@
       "claimedAt": "2026-12-09T14:19:08.092Z",
       "expiresAt": "2026-12-09T14:34:08.092Z",
       "finalizedAt": "2026-12-09T14:19:11.079Z"
+    },
+    {
+      "claimId": "dfa2ff17-3095-4f6d-87f2-4ebd65719975",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hilifebuilders.in/apartments-for-sale-in-thrissur",
+        "title-city:apartments for sale in thrissur a guide to 2 and 3 bhk homes|thrissur",
+        "dedupe:b5aaefcdb5e3fc274d9457e08bf80d18b2262bcd34d3b036a9db0210b5cc17df",
+        "dedupe:7f6a8b1554f2b71e79dd1a32ce8f6587477901aba04234e929370514ec8dcb04",
+        "dedupe:dc66b4ca60148c8473a31eb362d0e83270543c6d0c9348426ad96f04b77adc0d",
+        "dedupe:751e5bf93e764bb504976a981521e794ebcdac60429172aec0c347345318c339",
+        "dedupe:4bcaa725ac0d158ec98e2a3013c8c6c652d0a37c2c84d14cf97cb0868fc42d0f",
+        "dedupe:18afeebb44c9ab7bf76f7a46223990a1b28c971d7bf9eef2b3f369608a86ae99"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "thrissur",
+      "canonicalEventCity": "thrissur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "thrissur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T05:28:32.033Z",
+      "expiresAt": "2026-12-10T05:43:32.033Z"
     }
   ]
 }
