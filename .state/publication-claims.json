@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T14:45:36.215Z",
+  "updatedAt": "2026-12-10T16:08:26.685Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19667,6 +19667,30 @@
       "claimedAt": "2026-12-10T14:45:32.958Z",
       "expiresAt": "2026-12-10T15:00:32.958Z",
       "finalizedAt": "2026-12-10T14:45:36.215Z"
+    },
+    {
+      "claimId": "0deebaf9-727d-4c91-be1e-ed7e67129f0d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/cement/shree-cement-to-invest-10000-crore-in-rajasthan-over-next-three-years/136626628",
+        "title-city:shree cement to invest 10 000 crore in rajasthan over next three years|nagaur",
+        "dedupe:7fb3eb03ff86438957fd1ff18ad5d5762fc4813ae541cfb12733f108288bfc47",
+        "dedupe:b53b3b8c4b9222d213821c76f58720ff46ee2baa8192745fbdbf3ec76fb091d3",
+        "dedupe:7e89ae87cc1fc515783396f05d1eae71d9884a36dafd2e235bbbc77207ccf285",
+        "dedupe:62cabc7ac53f09aa6d540e5e619554db5c777d877df28f97a747af2fbf913af5",
+        "dedupe:3eff5a420c5d3c5e85be766406ef2598430cc6822b1dc84d05e49fb4df5192dc"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "nagaur",
+      "canonicalEventCity": "nagaur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "nagaur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T16:08:26.685Z",
+      "expiresAt": "2026-12-10T16:23:26.685Z"
     }
   ]
 }
