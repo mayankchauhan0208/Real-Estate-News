@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T11:48:54.965Z",
+  "updatedAt": "2026-12-10T12:35:50.889Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19583,6 +19583,30 @@
       "claimedAt": "2026-12-10T11:48:52.043Z",
       "expiresAt": "2026-12-10T12:03:52.043Z",
       "finalizedAt": "2026-12-10T11:48:54.965Z"
+    },
+    {
+      "claimId": "39e21c3d-f560-4003-a9ef-0c272976c821",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/mindspace-reit---s-pearl-club-achieves-igbc-nb-v4-platinum-rating/101842",
+        "title-city:mindspace reit s pearl club achieves igbc nb v4 platinum rating|hyderabad",
+        "dedupe:1227e1c0a15a8639d7f1393b16caa9e16906f1351f4944e825888879a90dabf1",
+        "dedupe:f8671a6501fe028b4f2590ad8ae49f972e7dbb711b9bc185cb7cc0048cb9faf4",
+        "dedupe:c9f1ba9fbdfac3af2d86ad28b5cce890d82976ca71cfe86e957e18a63ed9a4b0",
+        "dedupe:c7dcf188c87fd716b5edd678420a8006878d91bd80b18062eda233a378f0716c",
+        "dedupe:7dab1b8109fc3c75127759bc1dd9da7d01d41cd73b16dcc9475c0dbab2c41e96"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T12:35:50.889Z",
+      "expiresAt": "2026-12-10T12:50:50.889Z"
     }
   ]
 }
