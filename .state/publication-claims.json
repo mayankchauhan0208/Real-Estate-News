@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T16:08:26.685Z",
+  "updatedAt": "2026-12-10T16:08:29.292Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19670,7 +19670,7 @@
     },
     {
       "claimId": "0deebaf9-727d-4c91-be1e-ed7e67129f0d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/cement/shree-cement-to-invest-10000-crore-in-rajasthan-over-next-three-years/136626628",
         "title-city:shree cement to invest 10 000 crore in rajasthan over next three years|nagaur",
@@ -19690,7 +19690,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-10T16:08:26.685Z",
-      "expiresAt": "2026-12-10T16:23:26.685Z"
+      "expiresAt": "2026-12-10T16:23:26.685Z",
+      "finalizedAt": "2026-12-10T16:08:29.292Z"
     }
   ]
 }
