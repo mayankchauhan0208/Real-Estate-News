@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T12:35:50.889Z",
+  "updatedAt": "2026-12-10T12:35:53.208Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19586,7 +19586,7 @@
     },
     {
       "claimId": "39e21c3d-f560-4003-a9ef-0c272976c821",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/mindspace-reit---s-pearl-club-achieves-igbc-nb-v4-platinum-rating/101842",
         "title-city:mindspace reit s pearl club achieves igbc nb v4 platinum rating|hyderabad",
@@ -19606,7 +19606,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-10T12:35:50.889Z",
-      "expiresAt": "2026-12-10T12:50:50.889Z"
+      "expiresAt": "2026-12-10T12:50:50.889Z",
+      "finalizedAt": "2026-12-10T12:35:53.208Z"
     }
   ]
 }
