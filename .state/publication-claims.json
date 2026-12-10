@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T16:08:29.292Z",
+  "updatedAt": "2026-12-10T16:08:39.700Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19692,6 +19692,31 @@
       "claimedAt": "2026-12-10T16:08:26.685Z",
       "expiresAt": "2026-12-10T16:23:26.685Z",
       "finalizedAt": "2026-12-10T16:08:29.292Z"
+    },
+    {
+      "claimId": "6f037e35-183d-4470-9600-c526be63a54c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/simpliwork-offices-leases-3-4-lakh-sq-ft-in-bengaluru-for-10-years/articleshow/136626729.cms",
+        "title-city:simpliwork offices leases 3 4 lakh sq ft in bengaluru for 10 years|bangalore",
+        "dedupe:bc1cb7a54dab3e158d8fd313185fcd3f2b8c5b31480a9574ba658d3a9f6ec703",
+        "dedupe:3d4f9237e26828c829b1d771cda30f8dd7f961a338e1d46beb3da883715bced7",
+        "dedupe:92c7b83234fe9bffa78a89d8a11af2f1afc5640061f456ded084ad063d65650b",
+        "dedupe:517c14f626855bb0ca2b070b98ad8d8888fca7b31ab5321333f919e36c82f51a",
+        "dedupe:c12b12734fe2727569968936255081b07aff9d5c3836f2d9fc0491a982e03bb5",
+        "dedupe:0a45e96c68183cefa2f03f95b4cd2c44061f0fa0821f62fa9c495d33344bbd3c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-10T16:08:39.700Z",
+      "expiresAt": "2026-12-10T16:23:39.700Z"
     }
   ]
 }
