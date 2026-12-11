@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T11:29:27.184Z",
+  "updatedAt": "2026-12-11T11:29:36.463Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19843,6 +19843,33 @@
       "claimedAt": "2026-12-11T11:29:24.064Z",
       "expiresAt": "2026-12-11T11:44:24.064Z",
       "finalizedAt": "2026-12-11T11:29:27.184Z"
+    },
+    {
+      "claimId": "b848676a-ab8b-4d02-9d88-82bf9758a56b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/yashasvi-jaiswal-purchase-commercial-in-mumbai",
+        "title-city:yashasvi jaiswal and mother kanchan jaiswal purchase commercial unit in mumbai for rs 23 09 crore|mumbai",
+        "dedupe:4bf437b67f93fb8f4cb8ac024414def408aaf0318e84325619ccdb5ca8447a33",
+        "dedupe:048f5884fbf012a110dfaa0fcc3eca30ee92922702144db18a0e918abf47fd3b",
+        "dedupe:ce7fec12cfecd61393e3b2d35a0e222c1df223947a53fb4d7f595e6d20ac4b25",
+        "dedupe:14bddcdf9bb20c5f3194bac28686b5235fd0ae25152c7317ab04a2cb02d224d7",
+        "dedupe:yashasvi jaiswal mother kanchan jaiswal purchase commercial unit mumbai|amount:23.09-crore|mumbai",
+        "dedupe:022ffb1cda5e87eb273f27bce191879bd24f0e9ee02b099ca571d70506e345fa",
+        "dedupe:969f9a3eb87e77d80d45e83ae060336864fbb1552d688f544127d600be4b6cb2",
+        "dedupe:0bee086a839d0dd04d5cd3493a8e340dd08c3df91dbad1297db499163cd44c84"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T11:29:36.463Z",
+      "expiresAt": "2026-12-11T11:44:36.463Z"
     }
   ]
 }
