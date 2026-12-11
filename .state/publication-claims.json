@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T11:29:39.242Z",
+  "updatedAt": "2026-12-11T11:29:48.773Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19871,6 +19871,32 @@
       "claimedAt": "2026-12-11T11:29:36.463Z",
       "expiresAt": "2026-12-11T11:44:36.463Z",
       "finalizedAt": "2026-12-11T11:29:39.242Z"
+    },
+    {
+      "claimId": "07dc006e-a731-4fe8-b827-3b64628c77d1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/sector-150-152-residential-along-noida-expressway",
+        "title-city:sector 150 152 how a new luxury residential cluster is taking shape along noida expressway|noida",
+        "dedupe:f2d386af74d747384756edb11767c035469a41071e808490651d4153f2a3f1bd",
+        "dedupe:44675a486c6d271877ff1098ed78f822378950deabfb25456050c3cb82734465",
+        "dedupe:5679083d83fdf383ac28ba420f625b5324dc0cc7ed22c12ab88ebbd903ca9916",
+        "dedupe:efc57d28611a01df64c6a65ed6392347ba2a1d9cdb61bd2df251fb6241a9cbae",
+        "dedupe:sector150 how a new residential cluster is taking shape along noida expressway|sector:150|noida",
+        "dedupe:70194602b260e4c5863bf575a771609a90c0431257bf4732b19a3c8dd9f50964",
+        "dedupe:4e29c331ce2317ae3a616b514c1d32c85247c729e19df44b601ee1e3705bf4f5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T11:29:48.773Z",
+      "expiresAt": "2026-12-11T11:44:48.773Z"
     }
   ]
 }
