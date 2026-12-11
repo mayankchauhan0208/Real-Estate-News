@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T07:13:39.789Z",
+  "updatedAt": "2026-12-11T09:18:10.517Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19769,6 +19769,30 @@
       "claimedAt": "2026-12-11T07:13:37.503Z",
       "expiresAt": "2026-12-11T07:28:37.503Z",
       "finalizedAt": "2026-12-11T07:13:39.789Z"
+    },
+    {
+      "claimId": "f99ac277-72e6-429b-a820-07d5a5acce0d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/infrastructure/rajasthan-to-redraw-urban-landscape-with-100-new-master-plans/136642070",
+        "title-city:rajasthan to redraw urban landscape with 100 new master plans|jaipur",
+        "dedupe:2fa5389956966e4083a75dc94bbf9f96e030e4835e537d1d32bb7eccb6ab037e",
+        "dedupe:150488c467869a467012615ba90757b7ea87088a1fa1d26aee68a5680ce2a7d3",
+        "dedupe:5c9605b60f99d3f83ef0ea90decc67349c19d6e7de6a7d84e4e0a47d4743dc10",
+        "dedupe:561059526d5f3868973b03b8fb06302290612bdfd44dad2addb60e4cb8140116",
+        "dedupe:9a3ab01ee921152639684a0e3ed538b866529cdd99bc488bd5ab2e1a5eea91fb"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "jaipur",
+      "canonicalEventCity": "jaipur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "jaipur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T09:18:10.517Z",
+      "expiresAt": "2026-12-11T09:33:10.517Z"
     }
   ]
 }
