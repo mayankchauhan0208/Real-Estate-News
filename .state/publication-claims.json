@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:15:54.473Z",
+  "updatedAt": "2026-12-11T14:25:40.827Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19947,6 +19947,31 @@
       "claimedAt": "2026-12-11T12:15:51.583Z",
       "expiresAt": "2026-12-11T12:30:51.583Z",
       "finalizedAt": "2026-12-11T12:15:54.473Z"
+    },
+    {
+      "claimId": "63571185-ab98-46f1-bc06-0e3c686409bc",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/l-t-realty-enters-gurugram-with-20-acre-luxury-project/101894",
+        "title-city:l and t realty enters gurugram with 20 acre luxury project|gurugram",
+        "dedupe:ace8464e1c7a4405a810dab569bbde6250706d0b5df0780ecd7c21705e2bf753",
+        "dedupe:6910d4865bbd6f982b5445a43c5200b1b0c6c0ebd1f19a6166bc813ffd99e48f",
+        "dedupe:1b6f82110d125b9e74055a11027d0eff261ba0ac39e9bf209562009816c631ae",
+        "dedupe:l t enters gurugram acre|scale:20-acre|gurugram",
+        "dedupe:236a1e203f33eff2db43ee04ae3db20000cbaae2a583a4926e7b596ba1895f33",
+        "dedupe:b959623a4ccfa2002add1c4c06c7eb2cb7778220c7116f6ada87692582692808"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T14:25:40.827Z",
+      "expiresAt": "2026-12-11T14:40:40.827Z"
     }
   ]
 }
