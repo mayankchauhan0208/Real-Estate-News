@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:15:37.299Z",
+  "updatedAt": "2026-12-11T12:15:40.120Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19901,7 +19901,7 @@
     },
     {
       "claimId": "bca9a5b5-b806-44df-9897-afd480d99ff1",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://magicbricks.com/news/delhi-yamuna-riverfront-palla-wazirabad-400-acres-north-delhi-real-estate-investors-homebuyers-jymb/153436.html",
         "title-city:delhi s yamuna riverfront takes shape 400 acres from palla to wazirabad what it means for north delhi investors|new_delhi",
@@ -19919,7 +19919,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-11T12:15:37.299Z",
-      "expiresAt": "2026-12-11T12:30:37.299Z"
+      "expiresAt": "2026-12-11T12:30:37.299Z",
+      "finalizedAt": "2026-12-11T12:15:40.120Z"
     }
   ]
 }
