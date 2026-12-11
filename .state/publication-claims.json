@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T09:18:13.289Z",
+  "updatedAt": "2026-12-11T10:06:11.835Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19794,6 +19794,28 @@
       "claimedAt": "2026-12-11T09:18:10.517Z",
       "expiresAt": "2026-12-11T09:33:10.517Z",
       "finalizedAt": "2026-12-11T09:18:13.289Z"
+    },
+    {
+      "claimId": "6aeb1f5b-b67f-4998-ab23-f53e8d64633b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://outlookmoney.com/personal-finance/ghaziabad-jewar-namo-bharat-corridor-how-a-new-rail-link-could-change-the-citys-real-estate-story",
+        "title-city:ghaziabad jewar namo bharat corridor how a new rail link could change the city s real estate story|ghaziabad",
+        "dedupe:1bcba64ce84cf69eab0cc911a49aaebd1d584572a0932eeb65e29e7533b072f1",
+        "dedupe:4358798faf7c0a3ca892d10f1c0c5f55a4c6728e4e1c528f4a6eb43ddae2b7f3",
+        "dedupe:b92c850143dd5bb39c5b1bd611258717845988c5ff16a626530f1b3150c93e3a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T10:06:11.835Z",
+      "expiresAt": "2026-12-11T10:21:11.835Z"
     }
   ]
 }
