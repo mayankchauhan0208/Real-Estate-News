@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:15:40.120Z",
+  "updatedAt": "2026-12-11T12:15:51.583Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19921,6 +19921,31 @@
       "claimedAt": "2026-12-11T12:15:37.299Z",
       "expiresAt": "2026-12-11T12:30:37.299Z",
       "finalizedAt": "2026-12-11T12:15:40.120Z"
+    },
+    {
+      "claimId": "b3af0eca-dc40-4af2-95e3-2a8fabbab8cb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/lt-realty-enters-gurugram-housing-market-with-5-9-crore-luxury-apartments-101796969333847.html",
+        "title-city:l and t realty enters gurugram housing market with 5 9 crore luxury apartments|gurugram",
+        "dedupe:51f820594c3bf722d20e80a3f25c5b9b65b2f96f08512ee6a033be4641604f95",
+        "dedupe:1607c1b1bb8bb8ac6129f0bb5d62696d91889465c020ce1a0cb339faa8f13ecc",
+        "dedupe:66d6ca41931bf8c30ff9208ff1f7d845660d95a1a8db5579c6b7fc61c185a92e",
+        "dedupe:45fe24b9870ff95478e5c56532ec41665bbb2ffe2d249abc8fe828bd9212e9f8",
+        "dedupe:e84fabb60a371e61c367004e7eb7a7b0f648824c6fc67629133116cafac9cd4d",
+        "dedupe:df84b54b8f6c42d6baffb87906b483f68683c3df4d1eb5ce4c13e68f21bb1cee"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T12:15:51.583Z",
+      "expiresAt": "2026-12-11T12:30:51.583Z"
     }
   ]
 }
