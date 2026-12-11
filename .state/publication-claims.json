@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T22:18:31.499Z",
+  "updatedAt": "2026-12-11T22:18:34.628Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20002,7 +20002,7 @@
     },
     {
       "claimId": "b78be066-7ae5-42de-b40b-ba8c6f882897",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://indianexpress.com/article/business/companies/tata-sons-ipo-listing-rbi-shareholders-approval-11000662",
         "title-city:tata sons writes to rbi says listing plan subject to shareholders approval|mumbai",
@@ -20023,7 +20023,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-11T22:18:31.499Z",
-      "expiresAt": "2026-12-11T22:33:31.499Z"
+      "expiresAt": "2026-12-11T22:33:31.499Z",
+      "finalizedAt": "2026-12-11T22:18:34.628Z"
     }
   ]
 }
