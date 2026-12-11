@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T16:08:42.618Z",
+  "updatedAt": "2026-12-11T05:50:25.706Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19718,6 +19718,31 @@
       "claimedAt": "2026-12-10T16:08:39.700Z",
       "expiresAt": "2026-12-10T16:23:39.700Z",
       "finalizedAt": "2026-12-10T16:08:42.618Z"
+    },
+    {
+      "claimId": "157cfc50-b91b-4e1d-800e-8dcf853f5e72",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/yearender-2026-japanese-investors-deepen-india-real-estate-bet-mumbai-emerges-as-key-destination-101796962377970.html",
+        "title-city:year ender 2026 japanese investors deepen india real estate bet mumbai emerges as key destination|mumbai",
+        "dedupe:bad10ab5d67b23cf89e7f595e063b1361d05bfc4577393d831ed7ef3ed774201",
+        "dedupe:f69979ad07cf8417cb4ff59812b5419799fae5506683e6d51e874ae740d6084a",
+        "dedupe:2d35c0e52fa5112454945f92c9dd2c97e8c7e7f50e775f38b3ba5bbef9ee53d1",
+        "dedupe:c4675b67927f220e87d5e36150b2d21eb259ba0fc1fc29a0cd1161aa99bc0702",
+        "dedupe:d4bb355328df2fe822ffe02c18aec420d521f5b36726c41c5ff08df4562534b1",
+        "dedupe:406d971f3424673d7f750b7662f63c282799474c9ac4a5acbcc4293ac8e94a6e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T05:50:25.706Z",
+      "expiresAt": "2026-12-11T06:05:25.706Z"
     }
   ]
 }
