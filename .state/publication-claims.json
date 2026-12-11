@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T14:25:43.819Z",
+  "updatedAt": "2026-12-11T16:35:51.579Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19973,6 +19973,31 @@
       "claimedAt": "2026-12-11T14:25:40.827Z",
       "expiresAt": "2026-12-11T14:40:40.827Z",
       "finalizedAt": "2026-12-11T14:25:43.819Z"
+    },
+    {
+      "claimId": "75f15357-f40f-471c-af59-92c52d1f5e9f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/l-t-realty-enters-gurugram-with-luxury-project-eyes-delhi-ncr-expansion-126121101240_1.html",
+        "title-city:l and t realty enters gurugram with luxury project eyes delhi ncr expansion|gurugram",
+        "dedupe:ed5758874f0de285c9590c690586839acabf572f952786bf8011b5e11600a408",
+        "dedupe:34af9c609545f4a8dcbf8e0646e29013dc5612b1cc5de1410d0edc9011268e14",
+        "dedupe:8d5b49842c70b597879ce81747e0e5c311037906eb6339921601281f4252861f",
+        "dedupe:de1cb969855bcb34e5d8f5f1911e053e35f9531f61fc93c908c4d55af6ad02a4",
+        "dedupe:a800a02492c1fc0f42c934c9bc09172301e616db48690fc8b3e59a090c75aeef",
+        "dedupe:219283c44c95ff080dc696c69adcffafcdd9a3850e5f35a7bd5cbe0f783961b2"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T16:35:51.579Z",
+      "expiresAt": "2026-12-11T16:50:51.579Z"
     }
   ]
 }
