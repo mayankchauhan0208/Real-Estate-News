@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T05:50:28.219Z",
+  "updatedAt": "2026-12-11T07:13:37.503Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19744,6 +19744,30 @@
       "claimedAt": "2026-12-11T05:50:25.706Z",
       "expiresAt": "2026-12-11T06:05:25.706Z",
       "finalizedAt": "2026-12-11T05:50:28.219Z"
+    },
+    {
+      "claimId": "f75adac5-353f-484f-9bce-e485710d08e2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/over-one-lakh-poor-families-in-dakshina-kannada-and-udupi-denied-title-deeds/136642027",
+        "title-city:over one lakh poor families in dakshina kannada and udupi denied title deeds|udupi",
+        "dedupe:a5cd4dc0ae695b9bcb4121b737d70d849b0b0afc8f76bc85d3ce743e0cfb0d04",
+        "dedupe:c000b90e8c25cdcedaf8df1bdcc7879f7db6d398e711a310a5aa1d1d8d14894c",
+        "dedupe:9265ce826db88293b9b70fd83b49443f707b263d3279e45698995d0eff0e1338",
+        "dedupe:58cd2f7f70448cee60b11e24991d8febc23f8299c370b41d5e8f07d92d58cd64",
+        "dedupe:b8fc471d073b5c9b3b65d598981b347223b97d852d6de48eec0d29873aa7ef7e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "udupi",
+      "canonicalEventCity": "udupi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "udupi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-11T07:13:37.503Z",
+      "expiresAt": "2026-12-11T07:28:37.503Z"
     }
   ]
 }
