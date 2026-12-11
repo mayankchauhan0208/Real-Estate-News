@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T11:29:24.064Z",
+  "updatedAt": "2026-12-11T11:29:27.184Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -19820,7 +19820,7 @@
     },
     {
       "claimId": "0de8cb15-aca7-4939-b054-a06487506e34",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://infra.economictimes.indiatimes.com/news/construction/shalimar-paints-arm-bags-138-crore-daman-ganga-barrage-epc-contract/136650623",
         "title-city:shalimar paints arm bags 138 crore daman ganga barrage epc contract|daman_and_diu",
@@ -19841,7 +19841,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-11T11:29:24.064Z",
-      "expiresAt": "2026-12-11T11:44:24.064Z"
+      "expiresAt": "2026-12-11T11:44:24.064Z",
+      "finalizedAt": "2026-12-11T11:29:27.184Z"
     }
   ]
 }
