@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T09:50:31.680Z",
+  "updatedAt": "2026-12-12T12:00:13.365Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20180,6 +20180,30 @@
       "claimedAt": "2026-12-12T09:50:28.922Z",
       "expiresAt": "2026-12-12T10:05:28.922Z",
       "finalizedAt": "2026-12-12T09:50:31.680Z"
+    },
+    {
+      "claimId": "f1f8cab4-fa71-441b-9cf2-a7a5c5f7f697",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/entertainment/bollywood/ahaan-panday-father-buy-two-apartments-in-mumbai-s-pali-hill-for-7-5-crore-101797063963512.html",
+        "title-city:ahaan panday father buy two apartments in mumbai s pali hill for 7 5 crore|mumbai",
+        "dedupe:647c6a3532900e4611b1c1b39826a986e35997b71539043173ef0b645c97184d",
+        "dedupe:f2d38deb913d98c525079ebd68c01ac72e4dea666b3ac13c01def8956281cbd9",
+        "dedupe:c615b42ce5758271fba8d0863fdcbd7d36e1357817fae79f169af20ef70ff952",
+        "dedupe:ahaan panday father buy two apartments mumbai s pali hill|amount:7.5-crore|mumbai",
+        "dedupe:958f68cc1fdbb0be7632473f570c4965c873bd40a90ea3b8ad326ecb2863fe5b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T12:00:13.365Z",
+      "expiresAt": "2026-12-12T12:15:13.365Z"
     }
   ]
 }
