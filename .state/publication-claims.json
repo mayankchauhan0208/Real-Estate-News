@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T09:04:49.147Z",
+  "updatedAt": "2026-12-12T09:04:51.693Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20105,7 +20105,7 @@
     },
     {
       "claimId": "3948dcff-3347-4c3d-bd01-c5e3255e84bd",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/prestige-estates-launches-thane-housing-project-with-rs-2500-crore-sales-potential/articleshow/136674919.cms",
         "title-city:prestige estates launches thane housing project with rs 2 500 crore sales potential|thane",
@@ -20151,7 +20151,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-12T09:04:49.147Z",
-      "expiresAt": "2026-12-12T09:19:49.147Z"
+      "expiresAt": "2026-12-12T09:19:49.147Z",
+      "finalizedAt": "2026-12-12T09:04:51.693Z"
     }
   ]
 }
