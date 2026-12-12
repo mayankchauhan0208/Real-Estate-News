@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T06:54:56.849Z",
+  "updatedAt": "2026-12-12T09:04:35.593Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20077,6 +20077,30 @@
       "claimedAt": "2026-12-12T06:54:54.459Z",
       "expiresAt": "2026-12-12T07:09:54.459Z",
       "finalizedAt": "2026-12-12T06:54:56.849Z"
+    },
+    {
+      "claimId": "2be11d6d-1ab8-42f6-b188-925b6e3d5f81",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/nagpur-only-161-of-360-mihan-affected-families-allotted-developed-plots/136674764",
+        "title-city:nagpur only 161 of 360 mihan affected families allotted developed plots|nagpur",
+        "dedupe:5a2174f7c50adc40b4b7d51b83696ab8bc2946c020412050d729db284a6b522d",
+        "dedupe:6bf0639e8e6b14d8760b79ccf643b0c36caab19287bb0ec099d83287346a6f4b",
+        "dedupe:7bc189b92836d5a760a544d252d880ca8f7dc2f7456b1cd2f8a5fc33ff677af9",
+        "dedupe:7cddc6d8a1e9a0dcd39fbc241a2bc123833c23c0ec5a19b1e238e892d613feaa",
+        "dedupe:93db5b2743e43aca9d4c19d9b6e35d9bb02b97bcd031713774c914b8f8d7fea0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "nagpur",
+      "canonicalEventCity": "nagpur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "nagpur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T09:04:35.593Z",
+      "expiresAt": "2026-12-12T09:19:35.593Z"
     }
   ]
 }
