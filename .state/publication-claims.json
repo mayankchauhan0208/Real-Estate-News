@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T22:18:34.628Z",
+  "updatedAt": "2026-12-12T02:39:12.028Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20025,6 +20025,31 @@
       "claimedAt": "2026-12-11T22:18:31.499Z",
       "expiresAt": "2026-12-11T22:33:31.499Z",
       "finalizedAt": "2026-12-11T22:18:34.628Z"
+    },
+    {
+      "claimId": "1f704cb9-46b0-45b3-a18f-8a4520a71bd1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/chandigarh-news/misgovernance-failed-poll-promises-jai-ram-presents-himachal-congress-four-year-report-card-101797015618520.html",
+        "title-city:misgovernance failed poll promises jai ram presents himachal congress four year report card|chandigarh",
+        "dedupe:43a3b7b274782f9a28a17bc867ec96f1c9600f1ac76a61fc3298a8a1e17d2330",
+        "dedupe:5ac1490a17c928b8ece19cfd08fd07378587c9cbc473b0714a53658c855e6c48",
+        "dedupe:533f7b5ef1ec825f55c58cefe2c6a4b0372f2266cde9a30313124683fcdd2665",
+        "dedupe:501920ebb3c10cd5835206622c79ba195b1a7fee655b294a339c4267108543ba",
+        "dedupe:451c5e06def74b68a3156b3fe696d66f553ab4f64aee0d3d9c266d05b3ee1a7f",
+        "dedupe:d5d1939872ee7a4d2df7dddbef303689fedfe830d9b129c6368695e26c5bac2d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chandigarh",
+      "canonicalEventCity": "chandigarh",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chandigarh"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T02:39:12.028Z",
+      "expiresAt": "2026-12-12T02:54:12.028Z"
     }
   ]
 }
