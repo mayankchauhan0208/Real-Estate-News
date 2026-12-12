@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T02:39:14.340Z",
+  "updatedAt": "2026-12-12T06:54:54.459Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20051,6 +20051,31 @@
       "claimedAt": "2026-12-12T02:39:12.028Z",
       "expiresAt": "2026-12-12T02:54:12.028Z",
       "finalizedAt": "2026-12-12T02:39:14.340Z"
+    },
+    {
+      "claimId": "814621d7-f927-4558-ba02-d7fbfb4fa1f1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hilifebuilders.in/hi-life-luxus-vs-inspire",
+        "title-city:hi life luxus vs hi life inspire two ongoing projects compared|thrissur",
+        "dedupe:2df6c51c45d02ec8d56f1534dd1004a8fa369399930e14420dbc8d4cbdb8b6ad",
+        "dedupe:306981e5c0440f3b34173d18dd701833c9b95dd7c57a4e37e47140af5e599a36",
+        "dedupe:6b148af02557254d82e03952dc4e5cb360de176d9783d650f810eff1bfb805e0",
+        "dedupe:7fa59abd781bae1a1beef6aa2bfe999dd552676f4cdf9455689fd474919d7c96",
+        "dedupe:a2fb2a17fb3847d09265192938ecb9943526754cae614473e312d90b3f1d9c9d",
+        "dedupe:0d767bf21ed66f81da2cea50673879691fe8ff814241a5197ecf6ca558c1757e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "thrissur",
+      "canonicalEventCity": "thrissur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "thrissur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T06:54:54.459Z",
+      "expiresAt": "2026-12-12T07:09:54.459Z"
     }
   ]
 }
