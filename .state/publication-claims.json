@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T09:04:51.693Z",
+  "updatedAt": "2026-12-12T09:50:28.922Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20153,6 +20153,32 @@
       "claimedAt": "2026-12-12T09:04:49.147Z",
       "expiresAt": "2026-12-12T09:19:49.147Z",
       "finalizedAt": "2026-12-12T09:04:51.693Z"
+    },
+    {
+      "claimId": "e16fb479-c344-4ace-be2e-6d89c7d49b2d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/companies/news/hubtown-raises-600-cr-via-qip-issue-to-reduce-debt-fund-realty-project-126121200407_1.html",
+        "title-city:hubtown raises 600 cr via qip issue to reduce debt fund realty project|mumbai",
+        "dedupe:4ffeca7cd4a44aac278e75875677671360c06fb03db8ee816b5ad61de82b488d",
+        "dedupe:e4b764ae7e59782f6d1a1e860faa58adad092e6aeae6bf208b74de5b8983fbb0",
+        "dedupe:eef7829ef391fea70e5d54981010617348a9911c165066d500660f2b15cae46c",
+        "dedupe:2c35335eb519927792a90c57d9911f037cd01e8b153f2f7379b75eeb29bb068c",
+        "dedupe:hubtown raises via qip issue reduce debt|amount:600-crore|mumbai",
+        "dedupe:35ffc0fd657042938f13278754b6b8e10e86eefb6ce8d61cc9922266235f4962",
+        "dedupe:eb4f6e5c90acbc343ccfceb83bbcd86942101a1cdb533ed6324465e3385e8e0b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T09:50:28.922Z",
+      "expiresAt": "2026-12-12T10:05:28.922Z"
     }
   ]
 }
