@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T09:04:38.898Z",
+  "updatedAt": "2026-12-12T09:04:49.147Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20102,6 +20102,56 @@
       "claimedAt": "2026-12-12T09:04:35.593Z",
       "expiresAt": "2026-12-12T09:19:35.593Z",
       "finalizedAt": "2026-12-12T09:04:38.898Z"
+    },
+    {
+      "claimId": "3948dcff-3347-4c3d-bd01-c5e3255e84bd",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/prestige-estates-launches-thane-housing-project-with-rs-2500-crore-sales-potential/articleshow/136674919.cms",
+        "title-city:prestige estates launches thane housing project with rs 2 500 crore sales potential|thane",
+        "dedupe:9ca6952d8a20ca947c62b2d1a5d0172c0d74c224153ab9218d8ffebd249b9f61",
+        "dedupe:7131cb4f7229a9522c4d5d69933af0cdb989e1b052fc10c8a05e35f9ccc6072f",
+        "dedupe:b57db3e203eacc051461b1c005d8e97526b1ca9573d8520c7ba9986ca7cb10b5",
+        "dedupe:77a0f9c2ce8d7026a3780d3c8125946183c904cf10e0a105cad191e2bc307410",
+        "dedupe:1d68b907ef9d3cc6b035df7e882534a585890bec6934c45523049048702a96e1",
+        "dedupe:18e6e53e67cf2ea0f78e40b20193341cf020d41aba9f418522f356c4cab2e4e4"
+      ],
+      "semanticIdentity": {
+        "city": "thane",
+        "canonicalEventCity": "thane",
+        "normalizedBuilder": "prestige",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "prestige",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "1.62:crore",
+          "1229:apartments",
+          "12:number",
+          "140:number",
+          "14:acre",
+          "2026:number",
+          "221:number",
+          "240:number",
+          "2500:crore",
+          "323:number",
+          "44:number",
+          "47:number"
+        ],
+        "canonicalEventFingerprint": "prestige|thane|residential-sale|1.62:crore,1229:apartments,12:number",
+        "semanticClusterId": "cluster:dcad70962844975b9e0a66a5"
+      },
+      "publishedCity": "thane",
+      "canonicalEventCity": "thane",
+      "canonicalEventFingerprint": "prestige|thane|residential-sale|1.62:crore,1229:apartments,12:number",
+      "semanticClusterId": "cluster:dcad70962844975b9e0a66a5",
+      "city": [
+        "thane"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T09:04:49.147Z",
+      "expiresAt": "2026-12-12T09:19:49.147Z"
     }
   ]
 }
