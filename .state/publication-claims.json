@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T15:34:34.412Z",
+  "updatedAt": "2026-12-12T15:34:44.164Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20231,6 +20231,31 @@
       "claimedAt": "2026-12-12T15:34:31.784Z",
       "expiresAt": "2026-12-12T15:49:31.784Z",
       "finalizedAt": "2026-12-12T15:34:34.412Z"
+    },
+    {
+      "claimId": "ee7d69bb-aaf5-4dc7-a5be-6772e4429a02",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://livehindustan.com/ncr/jewar-airport-renamed-narendra-modi-international-airport-up-cabinet-approval-201797086493308.html",
+        "title-city:न एड एयरप र ट क न म ह ग नर द र म द अ तर र ष ट र य हव ई अड ड प रस त व क up क ब न ट स म ल म ज र|noida",
+        "dedupe:7367b4bc5e9fb260ce033501fd4960ccf26cc1e1a9d8d6e3f4b8306c25be2b62",
+        "dedupe:884d32c0f9e66d2db859a3bda4050aca6f9f12b303537c11bdfd1eab10b64253",
+        "dedupe:847594235772ce5c723c1e3611a70ce013cb0ea9ab22455f96b5445a9ae7fb3a",
+        "dedupe:2615ee5f6c063ffb044ce0ceffd4e33f091da812fb1d558503eb3c13c6380008",
+        "dedupe:fa0c27e552365ef0338692bda96dffaddf78774861c098d4608bfb64f04807e6",
+        "dedupe:168fc8fd1731a36aecc3e5f3aed58d083f5ae389d5272e1dd7e21cc7168737f3"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T15:34:44.164Z",
+      "expiresAt": "2026-12-12T15:49:44.164Z"
     }
   ]
 }
