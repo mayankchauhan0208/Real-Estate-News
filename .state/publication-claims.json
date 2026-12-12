@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T12:00:15.688Z",
+  "updatedAt": "2026-12-12T15:34:31.784Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20205,6 +20205,31 @@
       "claimedAt": "2026-12-12T12:00:13.365Z",
       "expiresAt": "2026-12-12T12:15:13.365Z",
       "finalizedAt": "2026-12-12T12:00:15.688Z"
+    },
+    {
+      "claimId": "6128edfa-d92e-4b13-ba15-6efb51174d4d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://livehindustan.com/ncr/gurugram-metro-project-germany-kfw-200-million-euro-loan-201797083088518.html",
+        "title-city:ग र ग र म म ट र प र ज क ट क म ल ग 1992 कर ड क कर ज 28 km ल ब गल य र 27 स ट शन सम त क य क य ह ग|gurugram",
+        "dedupe:4ade1b44bafad20428180713e7f342dc54ca03b761f2699bbb6a0dae68347444",
+        "dedupe:4049ae76dd776126ebdb09e0fa5a5b5049352b3bd78e2184e61c8735e0d157bb",
+        "dedupe:6540f49d2b6a5eb12829fae436b821158b37fb8d442178cb765255af0f35c69a",
+        "dedupe:197f0d1fe2ec7a43161a11a9990077948767e43f7d2848ce9b3a4e9325f34603",
+        "dedupe:9e3eeb420379185b3f2e49254f37d288970cdaf650a8f36cb585f79cf5ab44f4",
+        "dedupe:653d2fdd7000e78f9aededed3ef8956c2ccf613a873c4eb743aa960adf843e21"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T15:34:31.784Z",
+      "expiresAt": "2026-12-12T15:49:31.784Z"
     }
   ]
 }
