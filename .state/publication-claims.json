@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T15:34:46.709Z",
+  "updatedAt": "2026-12-12T17:44:17.964Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20257,6 +20257,31 @@
       "claimedAt": "2026-12-12T15:34:44.164Z",
       "expiresAt": "2026-12-12T15:49:44.164Z",
       "finalizedAt": "2026-12-12T15:34:46.709Z"
+    },
+    {
+      "claimId": "f07f9eac-1b57-4308-b615-3b9eb06b0441",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/hyderabad-rental-market-rents-20k-to-3-lakh-luxury-villas",
+        "title-city:hyd rentals span full spectrum from 20k to 3l|hyderabad",
+        "dedupe:b876e5fd3fea6c6f57039a701c5315b259e841255307d4cd2b90d6f373725583",
+        "dedupe:5778047935c3add4d105f5e18b3b2b53fc5fb92cc90071ccd8a746af8e8d8876",
+        "dedupe:f3c1f5814c78b6c4cd4043c3403534eb756cbae4195a133488a74cb87ee484ff",
+        "dedupe:292c5d297ea5aa348189b58e49c389f7a1b0ae7c524f6f84214f7e19f43a11b8",
+        "dedupe:aaf49bab7d450b74353245ad861c0424c55f80cb2aea06233b2cfb52fb428354",
+        "dedupe:95275782a016e582b1adac4cb1de5f54dfd420bc50fd80f3e3f15f1d878817e4"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-12T17:44:17.964Z",
+      "expiresAt": "2026-12-12T17:59:17.964Z"
     }
   ]
 }
