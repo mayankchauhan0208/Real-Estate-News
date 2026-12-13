@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T04:34:43.631Z",
+  "updatedAt": "2026-12-13T06:43:25.611Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20309,6 +20309,31 @@
       "claimedAt": "2026-12-13T04:34:41.352Z",
       "expiresAt": "2026-12-13T04:49:41.352Z",
       "finalizedAt": "2026-12-13T04:34:43.631Z"
+    },
+    {
+      "claimId": "8b8186a6-c93c-437e-94bf-4495c0e38a01",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://indianexpress.com/article/cities/delhi/mini-secretariat-building-saket-february-2019-11003481",
+        "title-city:mini secretariat building to come up in saket by february 2029|new_delhi",
+        "dedupe:f734db0e292f7a72311e8c48f94f4c71335b974457dd40f5f5d6dde1b32be191",
+        "dedupe:61d90f1e1be6bb602edf989f59501c70c34a8e629c64f5a0b577a17da723507e",
+        "dedupe:4f56fd30a4a5ea9ea872ce3c976ede044c3bd3d0cd55594ff8e7dbf5d8946b3e",
+        "dedupe:ce1a840ca89f3ea325e68c339cb8b094be7919e7a12e56eaae6aa367d62f965c",
+        "dedupe:303b945750b975e23424ff3e024918e3d25f28064540d6045c6d9d2c40b29195",
+        "dedupe:1517ddcd0c390cde8909434d43b28b5d5e1afbc0650f59d8667da8416569d2c0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-13T06:43:25.611Z",
+      "expiresAt": "2026-12-13T06:58:25.611Z"
     }
   ]
 }
