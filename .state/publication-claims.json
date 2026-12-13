@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T08:53:24.539Z",
+  "updatedAt": "2026-12-13T21:53:25.427Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20361,6 +20361,31 @@
       "claimedAt": "2026-12-13T08:53:21.955Z",
       "expiresAt": "2026-12-13T09:08:21.955Z",
       "finalizedAt": "2026-12-13T08:53:24.539Z"
+    },
+    {
+      "claimId": "8e9a6768-1e88-4048-976c-8608f2d3bb4a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/pocharam-it-led-growth-affordable-housing-east-hyderabad",
+        "title-city:pocharam attracts homebuyers with it led growth|hyderabad",
+        "dedupe:87fdef6bc35c69c0ab1bdebca75b5502993949571853e678eb9f713530774f18",
+        "dedupe:6b6df7981b4aee4d5501f9cd6df4cbeec3a4c4c7931d52b2e99b6f28b2bab47a",
+        "dedupe:464774d22f17ba47564c480936cc8c2701c9b75cdcbec08e1904368180eeb02e",
+        "dedupe:58fc4b01810de2822af8bc626a354a6d6a9840a2eeeb78c64ab6260443c4eb31",
+        "dedupe:4f13cd753739cf89303573e21af05eda07314c39cf505fe9a38843ad3d9a10c3",
+        "dedupe:9c6808c9df8b31c8516c564e1ff14f5849363d13944d507812f6fe47224dfc07"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-13T21:53:25.427Z",
+      "expiresAt": "2026-12-13T22:08:25.427Z"
     }
   ]
 }
