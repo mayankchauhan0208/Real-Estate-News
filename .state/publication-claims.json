@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T06:43:27.876Z",
+  "updatedAt": "2026-12-13T08:53:21.955Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20335,6 +20335,31 @@
       "claimedAt": "2026-12-13T06:43:25.611Z",
       "expiresAt": "2026-12-13T06:58:25.611Z",
       "finalizedAt": "2026-12-13T06:43:27.876Z"
+    },
+    {
+      "claimId": "25493056-4d2a-4ded-a7e4-ab2947832517",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tribuneindia.com/news/business/got-the-keys-fixed-the-gruhapravesam-date-my-interior-designers-helps-hyderabad-families-find-interior-designers-by-locality-and-home-type-2-2",
+        "title-city:got the keys fixed the gruhapravesam date my interior designers helps hyderabad families find interior designers|hyderabad",
+        "dedupe:b8e53f824b76c693287725e324fd6ed43f08231c4ef8d5baf421bd0f4c257504",
+        "dedupe:85834449c9b20b0404c4777bcafae2026b6d7f78277b0058be6442b6504834ce",
+        "dedupe:660ec77a0000ba7a1e95b04169b4bc452825be2bcfab4ba4c9c94f152cffed4c",
+        "dedupe:fba1d74211ad024461ff1309e52f1245ee7c0dfff95f99885d7d83ebae7b7b6e",
+        "dedupe:1a48052056fe8115af2df6877ec522ed9ed256103ba6df2f32b88d0f463c2bc5",
+        "dedupe:8fe49ad61887430164acf3ea81b46d1634f2eb878c03ac0d982e55b778466ec8"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-13T08:53:21.955Z",
+      "expiresAt": "2026-12-13T09:08:21.955Z"
     }
   ]
 }
