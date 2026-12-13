@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T04:34:41.352Z",
+  "updatedAt": "2026-12-13T04:34:43.631Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20286,7 +20286,7 @@
     },
     {
       "claimId": "4f35f115-f9c8-4561-90bc-f4c1532de2c6",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/mumbai-news/msrdc-open-to-nepean-sea-road-coastal-road-exit-seeks-compensation-from-bmc-101797103479968.html",
         "title-city:msrdc open to nepean sea road coastal road exit seeks compensation from bmc|mumbai",
@@ -20307,7 +20307,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-13T04:34:41.352Z",
-      "expiresAt": "2026-12-13T04:49:41.352Z"
+      "expiresAt": "2026-12-13T04:49:41.352Z",
+      "finalizedAt": "2026-12-13T04:34:43.631Z"
     }
   ]
 }
