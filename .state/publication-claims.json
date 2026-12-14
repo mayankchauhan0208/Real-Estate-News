@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:43:36.639Z",
+  "updatedAt": "2026-12-14T11:30:22.232Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20518,6 +20518,30 @@
       "claimedAt": "2026-12-14T10:43:33.892Z",
       "expiresAt": "2026-12-14T10:58:33.892Z",
       "finalizedAt": "2026-12-14T10:43:36.639Z"
+    },
+    {
+      "claimId": "90bfb624-9b4c-4092-ac07-3b2af2c1a6d5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/sheth-realty-introduces--livability-quotient--for-mulund-development/101965",
+        "title-city:sheth realty introduces livability quotient for mulund development|moradabad",
+        "dedupe:b302f3ba6e5f817ee16096842bce74f51bc136a2743824d5db79282776ff5944",
+        "dedupe:8dbcd400e1a3256a19032bdd104d83d333efceb6af1526f08a3c96c8c84352c0",
+        "dedupe:3cb3149be6d9f3e89cdf5feea91ba41f9347164b5d34884bc6d5448fce57bb0f",
+        "dedupe:3c8b726c583736bd8cf498e04d7f89031ebe5f5014b07052f56d0592122948e3",
+        "dedupe:a8c7f93624253f6bb615809efeb5bf9ac37a6b50b6e581c8cc266d3a71c60ba1"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "moradabad",
+      "canonicalEventCity": "moradabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "moradabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T11:30:22.232Z",
+      "expiresAt": "2026-12-14T11:45:22.232Z"
     }
   ]
 }
