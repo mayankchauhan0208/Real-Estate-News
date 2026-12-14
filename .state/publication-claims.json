@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T04:18:50.622Z",
+  "updatedAt": "2026-12-14T04:19:00.610Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20413,6 +20413,31 @@
       "claimedAt": "2026-12-14T04:18:47.923Z",
       "expiresAt": "2026-12-14T04:33:47.923Z",
       "finalizedAt": "2026-12-14T04:18:50.622Z"
+    },
+    {
+      "claimId": "7d919d85-b97e-4b7d-992a-f67193e4ed77",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lt-realty-plans-to-double-portfolio-in-4-5-years-ncr-to-drive-growth/articleshow/136714772.cms",
+        "title-city:l and t realty plans to double portfolio in 4 5 years ncr to drive growth|bangalore",
+        "dedupe:a37001dfc758a9a6e9768529104db0e42eeb98b1b19b598b6a680b949af41465",
+        "dedupe:dcd5a00448959bc65f2b7ca76e4da62a2de0f5d08b7c36e2895786ecc72fd211",
+        "dedupe:2d7d2fb4c26fc571c9b45968ef6b5dc06b30aa7bdcbf4796e19d836f76e6227c",
+        "dedupe:8c16f5873c756d348432e87a19e639cfad8b292ef187f9fc001f13c4bf4e0b17",
+        "dedupe:a339943691fcbe75f0a9fa940c84e9b21b7d5ea3e4dc7f5dfbf8f27401425fc8",
+        "dedupe:44341a769707c476889572666392e7d707bb53f8292dca94f2586fb87d412524"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T04:19:00.610Z",
+      "expiresAt": "2026-12-14T04:34:00.610Z"
     }
   ]
 }
