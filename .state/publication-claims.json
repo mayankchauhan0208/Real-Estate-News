@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T08:39:12.166Z",
+  "updatedAt": "2026-12-14T08:39:14.883Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20442,7 +20442,7 @@
     },
     {
       "claimId": "a68ea01d-d191-48ee-8bbf-0601ee284580",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/residential/shreya-ghoshal-parents-sell-two-apartments-in-mumbai-for-15-50-crore/136719735",
         "title-city:shreya ghoshal parents sell two apartments in mumbai for 15 50 crore|mumbai",
@@ -20463,7 +20463,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-14T08:39:12.166Z",
-      "expiresAt": "2026-12-14T08:54:12.166Z"
+      "expiresAt": "2026-12-14T08:54:12.166Z",
+      "finalizedAt": "2026-12-14T08:39:14.883Z"
     }
   ]
 }
