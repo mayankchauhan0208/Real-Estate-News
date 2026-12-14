@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T11:30:24.910Z",
+  "updatedAt": "2026-12-14T13:40:12.617Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20543,6 +20543,30 @@
       "claimedAt": "2026-12-14T11:30:22.232Z",
       "expiresAt": "2026-12-14T11:45:22.232Z",
       "finalizedAt": "2026-12-14T11:30:24.910Z"
+    },
+    {
+      "claimId": "045c9d15-6d57-4e4f-810b-6422bfd83b45",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/jewar-international-airport-name-change-approved-set-to-become-narendra-modi-international-airport-rgmb/153498.html",
+        "title-city:jewar international airport name change approved set to become narendra modi international airport|noida",
+        "dedupe:2c6496c6fa21d3b7134e6d451f9212b719a461d8881353998b99acf595f9d6d2",
+        "dedupe:f79176cd87fcde8befb8e5fc424daf7ba9b5e1a0728ea894dc970ae110b58cf4",
+        "dedupe:c48e1cba9794cce999d67e013217044da8e03f8344553f2563ed281e36b30ab5",
+        "dedupe:e1fde63b828ff147de91075b5176a4ebf85c9666d291b014a72db7ed0d46ba6e",
+        "dedupe:5b651c825a8c6d1491145eb96c9d481c4845ad8b1bb3154af3f40585c5ff3829"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T13:40:12.617Z",
+      "expiresAt": "2026-12-14T13:55:12.617Z"
     }
   ]
 }
