@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T08:39:14.883Z",
+  "updatedAt": "2026-12-14T10:43:22.180Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20465,6 +20465,32 @@
       "claimedAt": "2026-12-14T08:39:12.166Z",
       "expiresAt": "2026-12-14T08:54:12.166Z",
       "finalizedAt": "2026-12-14T08:39:14.883Z"
+    },
+    {
+      "claimId": "790df9a0-0129-4cbc-adf2-47a3c370e0f2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/ska-group-record-ghaziabad-residential-project",
+        "title-city:ska group records rs 660 crore sales in four months for ghaziabad residential project|ghaziabad",
+        "dedupe:f38752444517a56f5213c2230788780480b83f0116e4dd2ec237eab850ff1b53",
+        "dedupe:319c3f7aa4dad2fc6bd19d4d3b895c0f36272a73b3d048ea33c0d78e367272c5",
+        "dedupe:2bdaa5fd56e2292377e834742b1bfa22793278ce0ef6bfad73bd89c7f4bd8139",
+        "dedupe:fecc8676f6db19d32a8ed8299185ad45c9fd0846da2fd780de8d03c4984a62d9",
+        "dedupe:ska group records sales four months ghaziabad residential|amount:660-crore|ghaziabad",
+        "dedupe:eef5f917a8a3325fe5305b1a261171ded5807f88740c397deda705d37d2c7bcc",
+        "dedupe:7845da6146a6d45f6b17c9ffe4c3ba15c799bca207c15585dbd8b0a56a8639e0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T10:43:22.180Z",
+      "expiresAt": "2026-12-14T10:58:22.180Z"
     }
   ]
 }
