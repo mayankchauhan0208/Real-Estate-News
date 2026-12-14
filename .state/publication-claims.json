@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T15:04:37.579Z",
+  "updatedAt": "2026-12-14T15:50:24.283Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20594,6 +20594,31 @@
       "claimedAt": "2026-12-14T15:04:35.122Z",
       "expiresAt": "2026-12-14T15:19:35.122Z",
       "finalizedAt": "2026-12-14T15:04:37.579Z"
+    },
+    {
+      "claimId": "73b91f95-29f8-443a-9385-9b0e6587eb66",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://outlookmoney.com/personal-finance/end-user-demand-vs-investment-led-buying-whats-driving-ncrs-realty-market",
+        "title-city:end user demand vs investment led buying what s driving ncr s realty market|gurugram",
+        "dedupe:4e70e306be934300620f9ef960f5e9181266d0b29d2073762617f155c49a333b",
+        "dedupe:ce52e14660a6fb47a704300ca83a58c21f42c9dd45b1b16b93537bfd8ddb6094",
+        "dedupe:917af37dbaea3f9b0d044258bfecad2dda40fbbf72c7a8f79a7fec86265ffef9",
+        "dedupe:7437a2ed0fa00de3a19a49a4c317d2ad30f72fdc375f46a17716640a477d61e2",
+        "dedupe:4bafeecae05bd9fd50923541c3052b2227c253610267be9bee36e1625db7ce42",
+        "dedupe:df22f3035992ac8c714e6235973a54df6d5185ca8f8644889bdcd3dfc873a57b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T15:50:24.283Z",
+      "expiresAt": "2026-12-14T16:05:24.283Z"
     }
   ]
 }
