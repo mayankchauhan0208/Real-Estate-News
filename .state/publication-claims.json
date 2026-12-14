@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T21:53:28.163Z",
+  "updatedAt": "2026-12-14T04:18:47.923Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20387,6 +20387,31 @@
       "claimedAt": "2026-12-13T21:53:25.427Z",
       "expiresAt": "2026-12-13T22:08:25.427Z",
       "finalizedAt": "2026-12-13T21:53:28.163Z"
+    },
+    {
+      "claimId": "5f706807-3a9c-4978-bcfb-72d616c93fcd",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/gurugram-news/gmrl-to-take-acquisition-route-to-get-land-in-islampur-for-project-construction-101797188337830.html",
+        "title-city:gmrl to take acquisition route to get land in islampur for project construction|gurugram",
+        "dedupe:5b8350b8178d2df042731461a6399275d9c3aa92eab43883abdd05eceb672850",
+        "dedupe:a9a3c16f88edbf72e6c950572f20684acbd173bec1b47c3bb40775621c112a8b",
+        "dedupe:732b05d433117366fe77ca01044f6dca6c42e17a3ef5fe58e86d5cd4578bf8e9",
+        "dedupe:642db99f28bca5b87ab280acf174963e4f46cee7f3e6486e3a3596d7385f7065",
+        "dedupe:c28e4277126adf8e20196921ae3e1d6409d64d27ffb0905b1ef0662246527cb9",
+        "dedupe:6e0ee430f51e0b3171760c0a6a1060a0bb051acc9c2009fee7b5f0a2b17ebfa8"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T04:18:47.923Z",
+      "expiresAt": "2026-12-14T04:33:47.923Z"
     }
   ]
 }
