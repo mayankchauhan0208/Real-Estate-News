@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T15:04:35.122Z",
+  "updatedAt": "2026-12-14T15:04:37.579Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20571,7 +20571,7 @@
     },
     {
       "claimId": "9862f9a1-3e44-417d-83d2-eb1cd5c48a2d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://proppuls.in/shadnagar-data-centre-investment-real-estate-growth-south-hyderabad",
         "title-city:shadnagar attracts data centres|hyderabad",
@@ -20592,7 +20592,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-14T15:04:35.122Z",
-      "expiresAt": "2026-12-14T15:19:35.122Z"
+      "expiresAt": "2026-12-14T15:19:35.122Z",
+      "finalizedAt": "2026-12-14T15:04:37.579Z"
     }
   ]
 }
