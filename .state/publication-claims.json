@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:43:24.867Z",
+  "updatedAt": "2026-12-14T10:43:33.892Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20492,6 +20492,31 @@
       "claimedAt": "2026-12-14T10:43:22.180Z",
       "expiresAt": "2026-12-14T10:58:22.180Z",
       "finalizedAt": "2026-12-14T10:43:24.867Z"
+    },
+    {
+      "claimId": "c06bca58-3b7d-4a99-b0a4-8ca06cdc2fa5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/vertex-group-launches-noida-announces-1500-new-job",
+        "title-city:vertex group launches 3 000 seat experience campus in noida announces 1 500 new jobs|noida",
+        "dedupe:fb40d94898321219f78e27678d384ed3999ca445772637fe003b28e207ebf300",
+        "dedupe:6b218ebd2d218d5dfd28ce97cfc0a83e758c67b42116c83c7ad65285fe1749b1",
+        "dedupe:10cd79f79bfe9f2ae49dfbc04e565305b67e9f7f8a599f67b425ec589cda5413",
+        "dedupe:8fbab11944025cd23d5b043341523fc0cf1b60705283ae7e1e8fb938e7a30def",
+        "dedupe:807f7dc7865ec153a22daba48a492e1368937c7e19c1d92dd1cb4ba0c82c6605",
+        "dedupe:97851970fa3db3d0f881a4bd193ca74e624024eedf5b3d5c87e2535245c3de2a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-14T10:43:33.892Z",
+      "expiresAt": "2026-12-14T10:58:33.892Z"
     }
   ]
 }
