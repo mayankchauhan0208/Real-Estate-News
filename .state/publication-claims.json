@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T14:44:57.321Z",
+  "updatedAt": "2026-12-15T15:31:01.325Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20854,6 +20854,31 @@
       "claimedAt": "2026-12-15T14:44:55.109Z",
       "expiresAt": "2026-12-15T14:59:55.109Z",
       "finalizedAt": "2026-12-15T14:44:57.321Z"
+    },
+    {
+      "claimId": "49d4df32-fd7a-4b16-a866-aa613a54ff33",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/gurugram-metro-gets-depot-sector-33-work-begins-cyber-city-line-phase-1-2028-property-rates-jymb/153540.html",
+        "title-city:gurugram metro update sector 33 depot work begins millennium city centre sector 9 stretch targets 2028|gurugram",
+        "dedupe:06a51a92170919ebb752a858f9f2e5ea412f17d6810f61d283c986ba6e691b13",
+        "dedupe:dc6040292945077323fe25b6124ffac2d49c4c1933440aabc1c58d162a340816",
+        "dedupe:2e141f40054fa5066b86cad9f5e1b6810d86f5c6e599a5439ca01a78d2ae6565",
+        "dedupe:gurugram metro update sector33 depot work begins millennium city centre sector9 stretch targets|sector:33|gurugram",
+        "dedupe:11d260f12eab1e66c7dc75afcf20854ac641d2e17124adafdc221dd5163f06a3",
+        "dedupe:d8e6f4b0b055b8c8886d40687735df46152bdd593bdf341c1ba14a8e6ef9d0bc"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T15:31:01.325Z",
+      "expiresAt": "2026-12-15T15:46:01.325Z"
     }
   ]
 }
