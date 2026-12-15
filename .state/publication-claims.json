@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T06:55:25.132Z",
+  "updatedAt": "2026-12-15T10:28:56.288Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20725,6 +20725,28 @@
       "claimedAt": "2026-12-15T06:55:22.351Z",
       "expiresAt": "2026-12-15T07:10:22.351Z",
       "finalizedAt": "2026-12-15T06:55:25.132Z"
+    },
+    {
+      "claimId": "a15914a0-1c2a-4810-9cac-ae54f358915f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/wework-india-to-invest-80-crore-in-bengaluru-expansion-awfis-plans-10-crore-investment-in-visakhapatnam/136753541",
+        "title-city:wework india to invest 80 crore in bengaluru expansion awfis plans 10 crore investment in visakhapatnam|visakhapatnam",
+        "dedupe:0cde035a792a7ccb01865a85ca92e8d26cad986ee5b101eff2580d2aad508310",
+        "dedupe:2c581a46719318707a20276af3e2f9c15fb6fd549b6e9c0363aaa853761d6453",
+        "dedupe:wework india bengaluru expansion awfis plans visakhapatnam|amount:80-crore|visakhapatnam"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "visakhapatnam",
+      "canonicalEventCity": "visakhapatnam",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "visakhapatnam"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T10:28:56.288Z",
+      "expiresAt": "2026-12-15T10:43:56.288Z"
     }
   ]
 }
