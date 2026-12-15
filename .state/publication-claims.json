@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T06:09:09.640Z",
+  "updatedAt": "2026-12-15T06:55:22.351Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20699,6 +20699,31 @@
       "claimedAt": "2026-12-15T06:09:07.414Z",
       "expiresAt": "2026-12-15T06:24:07.414Z",
       "finalizedAt": "2026-12-15T06:09:09.640Z"
+    },
+    {
+      "claimId": "9fec5835-18a2-45d7-8763-18c569b2f20a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/ashar-group-records-rs-13-billion-in-bookings-across-thane-projects/102050",
+        "title-city:ashar group records rs 13 billion in bookings across thane projects|thane",
+        "dedupe:1f0cf714f479a5d208208682cefef52bfb60cde393bebd0ae7148fd18f8c30b2",
+        "dedupe:95a64082d48edba929f93103ac91a1dff4ce35ce99186ca62cd7ca13b22e6aa7",
+        "dedupe:635daeb9c74176c32c46d97f945dd0c18fb0006b67a7ddc0e613a314d7801524",
+        "dedupe:ashar group records bookings across thane|amount:13-billion|thane",
+        "dedupe:72efd495d005ee914532ffbeea94cabb6fc41375f9ff11087ed083a286cfdd11",
+        "dedupe:7d9fc1ac839bca06c15a80acbcd0da1454f144aa9c75539430a545ec75f33f2a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "thane",
+      "canonicalEventCity": "thane",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "thane"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T06:55:22.351Z",
+      "expiresAt": "2026-12-15T07:10:22.351Z"
     }
   ]
 }
