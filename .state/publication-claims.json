@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T14:44:45.159Z",
+  "updatedAt": "2026-12-15T14:44:55.109Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20827,6 +20827,32 @@
       "claimedAt": "2026-12-15T14:44:42.545Z",
       "expiresAt": "2026-12-15T14:59:42.545Z",
       "finalizedAt": "2026-12-15T14:44:45.159Z"
+    },
+    {
+      "claimId": "cf58f543-2632-483a-80f5-fe66f62e6ab9",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-hikes-circle-rates-by-20-farmland-rates-jump-to-rs-2-crore-per-acre/articleshow/136761472.cms",
+        "title-city:delhi hikes circle rates by 20 farmland rates jump to rs 2 crore per acre|new_delhi",
+        "dedupe:a515a3104b1eec31cdd71d7f1db1b183d4a482694c8c196166a5c06e69138c27",
+        "dedupe:96154b36349a1132ce1c5a84c9a506d25633edb71508f5cc0eb597af5f62630d",
+        "dedupe:4020c5996da82005f3e3f7ac27f09a17f370a0885127e17418961ff0fdd4d62f",
+        "dedupe:9eec808b294b029a2927970ec47c3ac345e7060ac61ead621bb44ec08cb9c408",
+        "dedupe:delhi hikes circle rates farmland rates jump per acre|amount:2-crore|new_delhi",
+        "dedupe:70229285c9e38867bfb996f899ac8dfebb409efc82ea5627f883fce7bd548a3a",
+        "dedupe:d1889aa8cd3503ab5b98dedc637568cbfe9ee30fb3394060dbad7d7c05b4637d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T14:44:55.109Z",
+      "expiresAt": "2026-12-15T14:59:55.109Z"
     }
   ]
 }
