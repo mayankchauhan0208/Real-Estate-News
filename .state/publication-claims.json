@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T10:28:58.882Z",
+  "updatedAt": "2026-12-15T11:10:28.322Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20748,6 +20748,31 @@
       "claimedAt": "2026-12-15T10:28:56.288Z",
       "expiresAt": "2026-12-15T10:43:56.288Z",
       "finalizedAt": "2026-12-15T10:28:58.882Z"
+    },
+    {
+      "claimId": "70870429-2df0-4826-b416-1664279dad4c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/india-news/delhi-circle-rates-explained-how-they-work-why-they-are-being-revised-after-12-years-101797329907934.html",
+        "title-city:delhi circle rates explained how they work why they are being revised after 12 years|new_delhi",
+        "dedupe:47d1eb6e2f9a49b154a71bfc610f594ec87408b4dd7443172c27b8b61a6868f8",
+        "dedupe:ff925088cc41b2969c291df728dc5b71c756d9279c5d733191518f3d205b252c",
+        "dedupe:1e1a5d29e05dced35327f0abd2ef6664fcbae20b7b81fa1d656d7c019d71b713",
+        "dedupe:81f5717401d0cb1ba413fbcde97d43486138cc80665ef3777e5a02a55ef25488",
+        "dedupe:dac06e9456fba89c82e90f120a975d715354f7af01dc9841e142efbdc962d549",
+        "dedupe:45a1a69eb0a870af2dbbd912d5ebfe8807d7727b3f2414bd2034f053575cb19e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T11:10:28.322Z",
+      "expiresAt": "2026-12-15T11:25:28.322Z"
     }
   ]
 }
