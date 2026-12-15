@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T06:55:22.351Z",
+  "updatedAt": "2026-12-15T06:55:25.132Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20702,7 +20702,7 @@
     },
     {
       "claimId": "9fec5835-18a2-45d7-8763-18c569b2f20a",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/ashar-group-records-rs-13-billion-in-bookings-across-thane-projects/102050",
         "title-city:ashar group records rs 13 billion in bookings across thane projects|thane",
@@ -20723,7 +20723,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-15T06:55:22.351Z",
-      "expiresAt": "2026-12-15T07:10:22.351Z"
+      "expiresAt": "2026-12-15T07:10:22.351Z",
+      "finalizedAt": "2026-12-15T06:55:25.132Z"
     }
   ]
 }
