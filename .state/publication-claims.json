@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T02:36:35.562Z",
+  "updatedAt": "2026-12-15T02:36:38.582Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20623,7 +20623,7 @@
     },
     {
       "claimId": "750f99b3-317a-48aa-84b3-52389724f13d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/noida-news/noida-authority-opens-office-in-bulandshahr-for-dngir-project-101797276315733.html",
         "title-city:noida authority opens office in bulandshahr for dngir project|noida",
@@ -20644,7 +20644,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-15T02:36:35.562Z",
-      "expiresAt": "2026-12-15T02:51:35.562Z"
+      "expiresAt": "2026-12-15T02:51:35.562Z",
+      "finalizedAt": "2026-12-15T02:36:38.582Z"
     }
   ]
 }
