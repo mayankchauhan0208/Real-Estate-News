@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T15:31:17.660Z",
+  "updatedAt": "2026-12-15T15:31:26.657Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20905,6 +20905,32 @@
       "claimedAt": "2026-12-15T15:31:14.834Z",
       "expiresAt": "2026-12-15T15:46:14.834Z",
       "finalizedAt": "2026-12-15T15:31:17.660Z"
+    },
+    {
+      "claimId": "f9211cd9-c045-40e8-b7da-60f49f55513f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/nexus-select-trust-to-acquire-city-centre-mall-in-patna-for-rs-975-cr-101797345980638.html",
+        "title-city:nexus select trust to acquire city centre mall in patna for 975 cr|patna",
+        "dedupe:1489013f1c061ab52de600b9f57306ec26215d51e8830c363daacb9df3be6ec2",
+        "dedupe:32b7d203e9272a774fccb34b9b6e39a5092909ff144fc8af249fa0a65cec5b80",
+        "dedupe:73df5f7aeab66d7a0445a1342b07eb92c5e2f0bdb40789de495c3756e75cce45",
+        "dedupe:74208d595e36b31091fcc3c84b7e50ef2912b1ab84c724c23d710a9adf02a466",
+        "dedupe:nexus select trust acquire city centre mall patna|amount:975-crore|patna",
+        "dedupe:d5857d10cd87f50e50d7b7670e4918df9b182b11d61ac0fc52c9566914b21de6",
+        "dedupe:a2cedb0a1521f7c97dfdb8382a088ac5ac8a41940256050acbcd22e75461b9a5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "patna",
+      "canonicalEventCity": "patna",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "patna"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T15:31:26.657Z",
+      "expiresAt": "2026-12-15T15:46:26.657Z"
     }
   ]
 }
