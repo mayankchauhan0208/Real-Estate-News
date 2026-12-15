@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T02:36:38.582Z",
+  "updatedAt": "2026-12-15T04:00:06.746Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20646,6 +20646,32 @@
       "claimedAt": "2026-12-15T02:36:35.562Z",
       "expiresAt": "2026-12-15T02:51:35.562Z",
       "finalizedAt": "2026-12-15T02:36:38.582Z"
+    },
+    {
+      "claimId": "b085b682-7194-4eab-b4ae-9fedea8d8b7b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/tcs-leases-3-91-lakh-sq-ft-office-space-in-pune-for-586-crore-over-15-years/136745232",
+        "title-city:tcs leases 3 91 lakh sq ft office space in pune for 586 crore over 15 years|pune",
+        "dedupe:96b122505e9d279b2431995dd4860152d53a6d1e632d7b7a45183ba0a68b2c88",
+        "dedupe:c921e31ace4eb4de0608e0fb3efbb40bfe1ce6ce19522f3f06e0983ec337d0ab",
+        "dedupe:38fa5723ff976ebe3558de1ca6205d1d9794aaf64628627b53f3e1934d446854",
+        "dedupe:tcs leases office space pune years|amount:586-crore|pune",
+        "dedupe:42baad75c5ba367f7b89f29d5528e9e92e6796dc997841fbda2c1ec14c8c24dc",
+        "dedupe:50d686305911833e2bad5599554f4e2ce2de263f326ba7fffc1b1d5ea923b009",
+        "dedupe:ca4075fbd0d39471370a60f16bb3aab4f95599287a7d12187fe7a2495126868c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T04:00:06.746Z",
+      "expiresAt": "2026-12-15T04:15:06.746Z"
     }
   ]
 }
