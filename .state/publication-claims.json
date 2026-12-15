@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T15:31:14.834Z",
+  "updatedAt": "2026-12-15T15:31:17.660Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20883,7 +20883,7 @@
     },
     {
       "claimId": "faee2738-b87f-4ad1-9ac5-1cbb0d510c95",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://magicbricks.com/news/delhi-circle-rates-hiked-by-up-to-20-percent-after-12-years-check-new-property-rates-across-all-categories-jkmb/153548.html",
         "title-city:delhi circle rates hiked by up to 20 percent after 12 years check new property rates across all categories|new_delhi",
@@ -20903,7 +20903,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-15T15:31:14.834Z",
-      "expiresAt": "2026-12-15T15:46:14.834Z"
+      "expiresAt": "2026-12-15T15:46:14.834Z",
+      "finalizedAt": "2026-12-15T15:31:17.660Z"
     }
   ]
 }
