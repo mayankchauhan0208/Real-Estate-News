@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T11:10:30.553Z",
+  "updatedAt": "2026-12-15T12:33:04.438Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20774,6 +20774,31 @@
       "claimedAt": "2026-12-15T11:10:28.322Z",
       "expiresAt": "2026-12-15T11:25:28.322Z",
       "finalizedAt": "2026-12-15T11:10:30.553Z"
+    },
+    {
+      "claimId": "8a4b70da-3a03-4cf3-8eaf-3ab4840df5fb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-government-raises-circle-rates-by-up-to-20-per-cent-for-a-g-colonies-agricultural-land-rates-jump-to-rs-2-crore-per-acre/articleshow/136757808.cms",
+        "title-city:delhi government raises circle rates by up to 20 per cent for a g colonies agricultural land rates jump to rs 2|new_delhi",
+        "dedupe:aaae0dc11522b12c17215b1b9ee22cd4098200ae79c26eb1b1c3b9c2000e5e8e",
+        "dedupe:e2e9f180ea091cf4313a67d1512a18c54033f076217ec54a0d36394a616e8e8f",
+        "dedupe:95e17604b715edbe4cad182306f94c2446e661574fdffe0ea7323d5f64df5c2c",
+        "dedupe:d995a2f85839b8de06dc4beea3c9c72bc603589ee661380965ded7ad2c7a6fde",
+        "dedupe:d02121d1456c0df9c7853d409efcc3b2e1e5e0208627fd8f9f22d7c869ad68e3",
+        "dedupe:b8acf3bad3e6d783e00b595bfe76f010721088a5394ddd0f65427644869dbd43"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T12:33:04.438Z",
+      "expiresAt": "2026-12-15T12:48:04.438Z"
     }
   ]
 }
