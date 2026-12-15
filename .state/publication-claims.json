@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T12:33:06.873Z",
+  "updatedAt": "2026-12-15T14:44:42.545Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20800,6 +20800,32 @@
       "claimedAt": "2026-12-15T12:33:04.438Z",
       "expiresAt": "2026-12-15T12:48:04.438Z",
       "finalizedAt": "2026-12-15T12:33:06.873Z"
+    },
+    {
+      "claimId": "b969567a-f1f4-4dd0-95d3-325ef2909325",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/nexus-select-to-acquire-ambuja-neotias-patna-mall-for-rs-975-cr-partners-for-2-more/articleshow/136759688.cms",
+        "title-city:nexus select to acquire ambuja neotia s patna mall for rs 975 cr partners for 2 more|patna",
+        "dedupe:05f1b8ae22886d867cb1e9640ddab2724da259f407234e2512d6812ba7bc7244",
+        "dedupe:fce589a5821eba684d6cc5b66aa9eee4b8811a35362888fc622b9916164d35e3",
+        "dedupe:c579988e2111c3f0a5520fe380fcdb2d8b0e70cacca3548357ffaa4dfb38553c",
+        "dedupe:9a26667f8c39b9cfa2136413d242e2b6a8e3c321f59e3c719f1d415c2717c945",
+        "dedupe:nexus select acquire ambuja neotia s patna mall partners more|amount:975-crore|patna",
+        "dedupe:67c00179c1b2f0fd2433c3edfa3940fbc9a18d90dcdaf589abb1dceb57077fde",
+        "dedupe:3d73d27ddfdb0cfaf4387cb10bcb4977fdfe8c443da86e62cd78a1a098dbb240"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "patna",
+      "canonicalEventCity": "patna",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "patna"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T14:44:42.545Z",
+      "expiresAt": "2026-12-15T14:59:42.545Z"
     }
   ]
 }
