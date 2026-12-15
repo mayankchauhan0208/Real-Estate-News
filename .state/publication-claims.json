@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T04:00:09.624Z",
+  "updatedAt": "2026-12-15T06:09:07.414Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20673,6 +20673,31 @@
       "claimedAt": "2026-12-15T04:00:06.746Z",
       "expiresAt": "2026-12-15T04:15:06.746Z",
       "finalizedAt": "2026-12-15T04:00:09.624Z"
+    },
+    {
+      "claimId": "0696e019-4c7e-4157-88d3-0f3893575571",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://livehindustan.com/ncr/new-noida-will-span-209-11-sq-km-and-be-developed-in-4-phases-80-villages-land-be-acquired-201797303832905.html",
+        "title-city:नय न एड 209 11 वर ग km म बस ग 4 चरण म ह ग क म 80 ग व क ज एग जम न 6 ल ख ल ग क र जग र|noida",
+        "dedupe:1d325a553514558b3bd96580f8808633a2192ccc5e0f1176d9101479a404b2a7",
+        "dedupe:68d990b0add89c7150b2ed6ca0a951bf2aa77bae9b042309d7cee567c51dc8cd",
+        "dedupe:a99699beec20d139f8524341ff202fe528eefbf4aa59b6aa2d8891aba15cc306",
+        "dedupe:404aa8ca45f9eb3d320eb41a9656ea716d4a8a54f5e1ae4075955066b2df8691",
+        "dedupe:388a0d3ff54de465372a202964b663507e5cc8d4ed76f3ff319dbe166de46621",
+        "dedupe:6bedb87e0c2428779ac0a7fc38686b4cdee6a0b0e00890fe792e3284d2edf485"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-15T06:09:07.414Z",
+      "expiresAt": "2026-12-15T06:24:07.414Z"
     }
   ]
 }
