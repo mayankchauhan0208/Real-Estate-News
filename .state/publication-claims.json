@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T12:25:04.816Z",
+  "updatedAt": "2026-12-20T13:43:46.076Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21025,6 +21025,31 @@
       "claimedAt": "2026-12-20T12:25:01.991Z",
       "expiresAt": "2026-12-20T12:40:01.991Z",
       "finalizedAt": "2026-12-20T12:25:04.816Z"
+    },
+    {
+      "claimId": "7dc4cd82-c6d4-4551-b83b-a2d90afd7c20",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/retail/nexus-select-trust-to-acquire-patna-mall-for-975-crore-partners-with-ambuja-neotia-for-two-retail-projects/136760733",
+        "title-city:nexus select trust to acquire patna mall for 975 crore partners with ambuja neotia for two retail projects|patna",
+        "dedupe:fbbda5d3c506644283b1a80996e2284df93ca6cabb1f37e1aa73f7b9fcce7a82",
+        "dedupe:685aa2f613d26dda1356a0dd3466f8835fc03395ed72f9707a41cc79f85680bc",
+        "dedupe:ded90f672d4f1f026a22e3f6e80fcce4a07b785e2dc6edb8d3eb0808b067775e",
+        "dedupe:nexus select trust acquire patna mall partners ambuja neotia two retail|amount:975-crore|patna",
+        "dedupe:9d909ed94f56abb60ccb6a7abb831bee7705c881cb46d2970febe62c09fbb2d7",
+        "dedupe:4a8fbaf27b7032dabebdbf9d84942c6ed3e5ab84fbf7a9c41cf69e570679f65c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "patna",
+      "canonicalEventCity": "patna",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "patna"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:43:46.076Z",
+      "expiresAt": "2026-12-20T13:58:46.076Z"
     }
   ]
 }
