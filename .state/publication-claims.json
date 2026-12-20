@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T12:24:37.734Z",
+  "updatedAt": "2026-12-20T12:24:48.489Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20931,6 +20931,31 @@
       "claimedAt": "2026-12-20T12:24:35.213Z",
       "expiresAt": "2026-12-20T12:39:35.213Z",
       "finalizedAt": "2026-12-20T12:24:37.734Z"
+    },
+    {
+      "claimId": "2475c8fc-06bb-4025-9844-88ccadef4053",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/real-estate-leads-aif-investments-in-2026-as-domestic-foreign-bets-rise-126121700896_1.html",
+        "title-city:real estate leads aif investments in 2026 as domestic foreign bets rise|puri",
+        "dedupe:b44b5ea71acbc15d085d1c1910c3dad0b9d812c8a380a3ccf819261af3ea02a8",
+        "dedupe:be038afe9a675d868cc147b6f5dd67b3ed34f441b2267eadb54a63546d29e5ed",
+        "dedupe:293c0b059fb0148e90a754107d97d30aac515609afef05060a9c15f059e378cc",
+        "dedupe:8519a4995f893271bd6de095cefd3e27e5c28c6ffa5428a8d34486fe9c199f63",
+        "dedupe:496508f90ade2380e878f38c20eafdd0f04b9f27bc6cdd892d9475745fbd9cca",
+        "dedupe:03a64982eaa4039f97bc9798ae5a26a08a4e89085ee02b2ff7e00ad74115ea9c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "puri",
+      "canonicalEventCity": "puri",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "puri"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T12:24:48.489Z",
+      "expiresAt": "2026-12-20T12:39:48.489Z"
     }
   ]
 }
