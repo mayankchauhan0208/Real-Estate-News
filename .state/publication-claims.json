@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:45:34.298Z",
+  "updatedAt": "2026-12-20T13:45:36.544Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21285,7 +21285,7 @@
     },
     {
       "claimId": "3f88cff4-25a1-4d7e-92ed-5853c15fd849",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/infrastructure/no-solid-waste-rules-flouted-while-approving-residential-layouts-chennai-development-body/136894630",
         "title-city:no solid waste rules flouted while approving residential layouts chennai development body|chennai",
@@ -21305,7 +21305,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T13:45:34.298Z",
-      "expiresAt": "2026-12-20T14:00:34.298Z"
+      "expiresAt": "2026-12-20T14:00:34.298Z",
+      "finalizedAt": "2026-12-20T13:45:36.544Z"
     }
   ]
 }
