@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T15:54:51.896Z",
+  "updatedAt": "2026-12-20T15:55:08.097Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21430,6 +21430,31 @@
       "claimedAt": "2026-12-20T15:54:49.423Z",
       "expiresAt": "2026-12-20T16:09:49.423Z",
       "finalizedAt": "2026-12-20T15:54:51.896Z"
+    },
+    {
+      "claimId": "f08e82b9-aef7-4273-a63f-1caeba5804dd",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/noida-news/essar-ports-to-build-8-000-crore-logistics-hub-in-dadri-101797703065432.html",
+        "title-city:essar ports to build 8 000 crore logistics hub in dadri|noida",
+        "dedupe:49c07b92f60dcc912a05f89cc791c27a1ded5e109130449c57cc7d1be3b0f9ec",
+        "dedupe:94fd968128b218082be9eb9f606048b431db4057aec6dedc4db3e85991d67c55",
+        "dedupe:4d4e56268206378bb4b053f2c30d42e3d3a8924f741fd6e19271950adc70f3bd",
+        "dedupe:836a7b025b75e1cb62bf5c1c4c6fa9d323172c47f955fc527f965068983200b2",
+        "dedupe:2f7dd1d9e42b59b7e1c68a17d0f7baa7df669f77f99ca3c2da1d427b5d316659",
+        "dedupe:7cd075b3299575f3deb7f5cb7f21abd95c6b07554ca26a8613b234c185d9036e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T15:55:08.097Z",
+      "expiresAt": "2026-12-20T16:10:08.097Z"
     }
   ]
 }
