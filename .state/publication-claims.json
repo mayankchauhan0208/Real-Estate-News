@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:45:12.960Z",
+  "updatedAt": "2026-12-20T13:45:22.414Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21256,6 +21256,31 @@
       "claimedAt": "2026-12-20T13:45:10.764Z",
       "expiresAt": "2026-12-20T14:00:10.764Z",
       "finalizedAt": "2026-12-20T13:45:12.960Z"
+    },
+    {
+      "claimId": "4dc8df9c-f27d-4516-a63b-29dae2a7e2bb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/delhi-circle-rates-likely-to-increase-by-20-percent-10289",
+        "title-city:delhi likely to raise residential circle rates by up to 20 anarock|new_delhi",
+        "dedupe:aebbd5d613703d8c8656ce146ed5ca319dc7b384644ba44f115c05a74c581da6",
+        "dedupe:e18df5ee5b9f8be9574ef47e3fccd8ac24927e44c12a100dc93db97d691b9759",
+        "dedupe:31d12a3a4f7b80bc79ef70199f91695e478ded7784d0120e434e5c8e4b15ea9c",
+        "dedupe:5d767c7d1d87d1e9fd36bfeec2aac4b4f251652cca2185f22805e8a43e50625c",
+        "dedupe:e48d00cd341ff0caa9d195c07874171b1584b46920e5dcf6236bbc2f5473c3f9",
+        "dedupe:b7604ae2f3ce671aee2b26e58f5373e9a7e2b335c6fc46a9122c064677dbddcb"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:45:22.414Z",
+      "expiresAt": "2026-12-20T14:00:22.414Z"
     }
   ]
 }
