@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T18:04:44.720Z",
+  "updatedAt": "2026-12-20T18:04:47.338Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21485,7 +21485,7 @@
     },
     {
       "claimId": "f0c24022-f4d5-41a3-906b-9f4900feba05",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://birlaestatesltd.com/updates/birla-estates-enters-central-noida-with-10-17-acre-sector-43-land-partnership",
         "title-city:birla estates sector 43 noida land deal and homes|noida",
@@ -21507,7 +21507,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T18:04:44.720Z",
-      "expiresAt": "2026-12-20T18:19:44.720Z"
+      "expiresAt": "2026-12-20T18:19:44.720Z",
+      "finalizedAt": "2026-12-20T18:04:47.338Z"
     }
   ]
 }
