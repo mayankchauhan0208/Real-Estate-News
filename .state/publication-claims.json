@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:45:36.544Z",
+  "updatedAt": "2026-12-20T14:30:30.634Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21307,6 +21307,31 @@
       "claimedAt": "2026-12-20T13:45:34.298Z",
       "expiresAt": "2026-12-20T14:00:34.298Z",
       "finalizedAt": "2026-12-20T13:45:36.544Z"
+    },
+    {
+      "claimId": "3a9eb202-5b38-45f7-a1b1-5248353bd0ce",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/pe-investment-in-realty-data-centre-up-11-to-7-bn-in-jan-nov-anarock-126121700429_1.html",
+        "title-city:pe investment in realty data centre up 11 to 7 bn in jan nov anarock|puri",
+        "dedupe:7071ede7e3959f6539c9943bf57004a72993df897ba358e0703a68bfe1b18c1d",
+        "dedupe:f0da59b18cecf7e421254eda3160d14a1afab05272a8c9676a87cdcf980bc2c5",
+        "dedupe:49e68f0863bc8505f05bac134f5a9980dc32cff369972a7f9be54fb866847397",
+        "dedupe:8957d20e543e7434c51c3aca91698edf6786579851178997fe71413c0d0a02f8",
+        "dedupe:a89cc74d6a7d0e70c697ba88a34f848b245c476f819010868fb2b93bc49f3ca1",
+        "dedupe:0a98ec312e42197b2e8495eaef791b3088187f6e5113e4992710019c90da2984"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "puri",
+      "canonicalEventCity": "puri",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "puri"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T14:30:30.634Z",
+      "expiresAt": "2026-12-20T14:45:30.634Z"
     }
   ]
 }
