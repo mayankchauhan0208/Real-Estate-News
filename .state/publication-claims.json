@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:43:48.416Z",
+  "updatedAt": "2026-12-20T13:43:58.166Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21051,6 +21051,32 @@
       "claimedAt": "2026-12-20T13:43:46.076Z",
       "expiresAt": "2026-12-20T13:58:46.076Z",
       "finalizedAt": "2026-12-20T13:43:48.416Z"
+    },
+    {
+      "claimId": "10b592a1-87d3-45be-9731-258dfb041753",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/hmrtc-to-lease-13-commercial-spaces-across-rapid-metro-network-eyes-24-crore-in-10-years/136783066",
+        "title-city:hmrtc to lease 13 commercial spaces across rapid metro network eyes 24 crore in 10 years|gurugram",
+        "dedupe:a18edc75d384a48609063c104526d43f20374ede6be0fc09865d09e3fc971dbb",
+        "dedupe:d2383dc7d67f687cfc6d9e4ce92eacfd953474728a3f2c3843110589056d6e0d",
+        "dedupe:280e25e50eadebf5d0acb29b82ce23b4a2123e2fdc3f30641f123da28d330d62",
+        "dedupe:hmrtc lease commercial spaces across rapid metro network eyes years|amount:24-crore|gurugram",
+        "dedupe:e06babc9fbf01b02b0910d5e89cfec42dae5f8a3d3dd1ca0c2899f7061aa035b",
+        "dedupe:d043c2b527b6de21eb40d58b0f2b25f863202d40958372a0ebc64074f224fcd4",
+        "dedupe:39e2a1e06aec6e3388b26bfbafa0e3babe3cefdf372d18b617d5fcc55dff8a17"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:43:58.166Z",
+      "expiresAt": "2026-12-20T13:58:58.166Z"
     }
   ]
 }
