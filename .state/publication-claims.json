@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:45:22.414Z",
+  "updatedAt": "2026-12-20T13:45:24.730Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21259,7 +21259,7 @@
     },
     {
       "claimId": "4dc8df9c-f27d-4516-a63b-29dae2a7e2bb",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://proppuls.in/delhi-circle-rates-likely-to-increase-by-20-percent-10289",
         "title-city:delhi likely to raise residential circle rates by up to 20 anarock|new_delhi",
@@ -21280,7 +21280,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T13:45:22.414Z",
-      "expiresAt": "2026-12-20T14:00:22.414Z"
+      "expiresAt": "2026-12-20T14:00:22.414Z",
+      "finalizedAt": "2026-12-20T13:45:24.730Z"
     }
   ]
 }
