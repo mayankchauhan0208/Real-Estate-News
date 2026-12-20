@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T12:24:51.154Z",
+  "updatedAt": "2026-12-20T12:25:01.991Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20957,6 +20957,73 @@
       "claimedAt": "2026-12-20T12:24:48.489Z",
       "expiresAt": "2026-12-20T12:39:48.489Z",
       "finalizedAt": "2026-12-20T12:24:51.154Z"
+    },
+    {
+      "claimId": "f9524e04-f02e-4fc4-abea-a925f28fbc8b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/virat-kohli-shubman-gill-among-cricketers-who-invested-in-mumbai-real-estate-in-2026-101797748866254.html",
+        "title-city:virat kohli shubman gill among cricketers who invested in mumbai real estate in 2026|mumbai",
+        "dedupe:c2a301bf44533fc9de480b21a58d985288fcf399730680ce1c34c9611e188d70",
+        "dedupe:83419a3a69868a6c667944ac84ee7701280f0fdd1a6e62a8befc2326b8a4bc34",
+        "dedupe:2661ad3b01b4b5bcf9cdbfd88037155449dc565e965dda9fc667644f63e259ff",
+        "dedupe:27e023151ca0c5e7fbf5e8302ba516f7b676f594ba39c14ae06511df96d7dbf2",
+        "dedupe:4bb7576569d9d55de9fe7bb0555660a40cabfe4a1de33f55f58d4728fc62d986",
+        "dedupe:62b2c646d759fdac88b003ff9d72d0866117500fc53c73510d4b99ded7549a86"
+      ],
+      "semanticIdentity": {
+        "city": "mumbai",
+        "canonicalEventCity": "mumbai",
+        "normalizedBuilder": "godrej-properties",
+        "normalizedProject": "",
+        "canonicalEventType": "commercial-lease",
+        "builder": "godrej-properties",
+        "project": "",
+        "eventType": "commercial-lease",
+        "numericAnchors": [
+          "0.627:number",
+          "1.474:number",
+          "11:number",
+          "12:number",
+          "13:number",
+          "1500:number",
+          "2.46:crore",
+          "20.7:crore",
+          "2022:number",
+          "2025:number",
+          "2026.1:number",
+          "2026:number",
+          "20:crore",
+          "20:number",
+          "21.1:crore",
+          "21010:number",
+          "23.09:crore",
+          "2620:number",
+          "26:number",
+          "2:number",
+          "31:number",
+          "3369:number",
+          "37.86:crore",
+          "3875:number",
+          "3:number",
+          "48:number",
+          "4:number",
+          "7.14:crore",
+          "7.18:crore"
+        ],
+        "canonicalEventFingerprint": "godrej-properties|mumbai|commercial-lease|0.627:number,1.474:number,11:number",
+        "semanticClusterId": "cluster:acecc342c02ec667c81656d7"
+      },
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "godrej-properties|mumbai|commercial-lease|0.627:number,1.474:number,11:number",
+      "semanticClusterId": "cluster:acecc342c02ec667c81656d7",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T12:25:01.991Z",
+      "expiresAt": "2026-12-20T12:40:01.991Z"
     }
   ]
 }
