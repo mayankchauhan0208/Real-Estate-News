@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T12:24:48.489Z",
+  "updatedAt": "2026-12-20T12:24:51.154Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20934,7 +20934,7 @@
     },
     {
       "claimId": "2475c8fc-06bb-4025-9844-88ccadef4053",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://business-standard.com/industry/news/real-estate-leads-aif-investments-in-2026-as-domestic-foreign-bets-rise-126121700896_1.html",
         "title-city:real estate leads aif investments in 2026 as domestic foreign bets rise|puri",
@@ -20955,7 +20955,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T12:24:48.489Z",
-      "expiresAt": "2026-12-20T12:39:48.489Z"
+      "expiresAt": "2026-12-20T12:39:48.489Z",
+      "finalizedAt": "2026-12-20T12:24:51.154Z"
     }
   ]
 }
