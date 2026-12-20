@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:44:36.830Z",
+  "updatedAt": "2026-12-20T13:44:46.687Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21179,6 +21179,30 @@
       "claimedAt": "2026-12-20T13:44:34.568Z",
       "expiresAt": "2026-12-20T13:59:34.568Z",
       "finalizedAt": "2026-12-20T13:44:36.830Z"
+    },
+    {
+      "claimId": "77a1ac1a-2ed1-4e15-8495-e131f40a89c9",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/technology/over-8000-cooperative-societies-to-be-geo-tagged-in-nashik-district/136869825",
+        "title-city:over 8 000 cooperative societies to be geo tagged in nashik district|nashik",
+        "dedupe:a55609ee1682cbcc1207d701cf51910cb8c59e8711a8b7c2e4f687872cdc6212",
+        "dedupe:e4c311c5185a525c64d4684e8d03033bcae0162927ffc5226abf043faf30aadf",
+        "dedupe:3c9b459f94ffac80260e3bb4dc629cbed220f06a85854707b8ecbd0c020d401a",
+        "dedupe:831f00d3816004fc053d39a4e20e4efa64c30676b7424c8bcc5a14fe79f8f1b0",
+        "dedupe:587fe1ddec1b9964478cfd4f2cb8c1f7f8d8772692c18080e2f18f7b547bbd3d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "nashik",
+      "canonicalEventCity": "nashik",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "nashik"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:44:46.687Z",
+      "expiresAt": "2026-12-20T13:59:46.687Z"
     }
   ]
 }
