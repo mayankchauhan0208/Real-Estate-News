@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T16:40:23.863Z",
+  "updatedAt": "2026-12-20T16:40:26.795Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21459,7 +21459,7 @@
     },
     {
       "claimId": "f2d978df-dfce-4796-a41a-ddc40b32b862",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://business-standard.com/companies/news/arkade-makes-commercial-real-estate-debut-with-1-000-crore-office-project-126121700593_1.html",
         "title-city:arkade makes commercial real estate debut with 1 000 crore office project|mumbai",
@@ -21480,7 +21480,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T16:40:23.863Z",
-      "expiresAt": "2026-12-20T16:55:23.863Z"
+      "expiresAt": "2026-12-20T16:55:23.863Z",
+      "finalizedAt": "2026-12-20T16:40:26.795Z"
     }
   ]
 }
