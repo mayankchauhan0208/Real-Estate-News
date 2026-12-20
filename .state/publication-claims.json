@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T12:25:01.991Z",
+  "updatedAt": "2026-12-20T12:25:04.816Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20960,7 +20960,7 @@
     },
     {
       "claimId": "f9524e04-f02e-4fc4-abea-a925f28fbc8b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/real-estate/virat-kohli-shubman-gill-among-cricketers-who-invested-in-mumbai-real-estate-in-2026-101797748866254.html",
         "title-city:virat kohli shubman gill among cricketers who invested in mumbai real estate in 2026|mumbai",
@@ -21023,7 +21023,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T12:25:01.991Z",
-      "expiresAt": "2026-12-20T12:40:01.991Z"
+      "expiresAt": "2026-12-20T12:40:01.991Z",
+      "finalizedAt": "2026-12-20T12:25:04.816Z"
     }
   ]
 }
