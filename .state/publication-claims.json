@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T14:30:42.208Z",
+  "updatedAt": "2026-12-20T14:30:44.515Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21336,7 +21336,7 @@
     },
     {
       "claimId": "fadf0b47-dcb8-4cdf-9946-fccd3450e2ba",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://outlookmoney.com/invest/redevelopment-could-make-juhu-neighbourhoods-mumbais-next-premium-residential-corridor-by-2030",
         "title-city:mumbai real estate 2030 can this neighbourhood become the next premium housing hub|mumbai",
@@ -21357,7 +21357,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T14:30:42.208Z",
-      "expiresAt": "2026-12-20T14:45:42.208Z"
+      "expiresAt": "2026-12-20T14:45:42.208Z",
+      "finalizedAt": "2026-12-20T14:30:44.515Z"
     }
   ]
 }
