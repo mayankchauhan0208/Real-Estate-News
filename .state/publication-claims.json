@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:45:10.764Z",
+  "updatedAt": "2026-12-20T13:45:12.960Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21233,7 +21233,7 @@
     },
     {
       "claimId": "ee7e8a2b-eaff-4114-b8ce-c31db459332f",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://proppuls.in/roads-water-and-power-take-priority-at-hmdas-mokila-neopolis-layouts",
         "title-city:roads water and power take priority at hmda s mokila neopolis layouts|hyderabad",
@@ -21254,7 +21254,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T13:45:10.764Z",
-      "expiresAt": "2026-12-20T14:00:10.764Z"
+      "expiresAt": "2026-12-20T14:00:10.764Z",
+      "finalizedAt": "2026-12-20T13:45:12.960Z"
     }
   ]
 }
