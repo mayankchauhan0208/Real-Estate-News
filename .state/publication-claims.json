@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T14:30:44.515Z",
+  "updatedAt": "2026-12-20T15:54:36.603Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21359,6 +21359,31 @@
       "claimedAt": "2026-12-20T14:30:42.208Z",
       "expiresAt": "2026-12-20T14:45:42.208Z",
       "finalizedAt": "2026-12-20T14:30:44.515Z"
+    },
+    {
+      "claimId": "12f6b4f1-5cf4-4fa3-b0a8-6bdd60fd5d98",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://sumadhuragroup.com/blogs/big-name-or-better-home-bangalore-buyers",
+        "title-city:big name or better home how bangalore buyers judge a project|bangalore",
+        "dedupe:8c1dd359faa852b98c801f5ffd064d669f49bb89d830ebab96f7c0df38df7b63",
+        "dedupe:7b61d4292106031f31277fe13c4009554a5f1bca3befb5eabbb4e5658843bd96",
+        "dedupe:44f8708b7257e0a346531798c203bed9df00a8c02ed3040c6229a16b424e0882",
+        "dedupe:8a0427a8a4a9fa33f05c361de0cc98342803776ee1a5f76737a49ebfe0706386",
+        "dedupe:a1180568b65a16e73d97a1bbff7496d739090dd8aa96404ecf17b16f45e612bc",
+        "dedupe:63475bcd6ba693eb11aaf128dce74ad2627c80c5c5355e071fb36f9e42355a25"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T15:54:36.603Z",
+      "expiresAt": "2026-12-20T16:09:36.603Z"
     }
   ]
 }
