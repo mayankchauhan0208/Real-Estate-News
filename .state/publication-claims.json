@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T15:31:26.657Z",
+  "updatedAt": "2026-12-20T12:24:35.213Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -20907,30 +20907,29 @@
       "finalizedAt": "2026-12-15T15:31:17.660Z"
     },
     {
-      "claimId": "f9211cd9-c045-40e8-b7da-60f49f55513f",
+      "claimId": "13bbfe35-296c-4f83-85f9-16013fe98de5",
       "status": "CLAIMED",
       "identityKeys": [
-        "url:https://hindustantimes.com/real-estate/nexus-select-trust-to-acquire-city-centre-mall-in-patna-for-rs-975-cr-101797345980638.html",
-        "title-city:nexus select trust to acquire city centre mall in patna for 975 cr|patna",
-        "dedupe:1489013f1c061ab52de600b9f57306ec26215d51e8830c363daacb9df3be6ec2",
-        "dedupe:32b7d203e9272a774fccb34b9b6e39a5092909ff144fc8af249fa0a65cec5b80",
-        "dedupe:73df5f7aeab66d7a0445a1342b07eb92c5e2f0bdb40789de495c3756e75cce45",
-        "dedupe:74208d595e36b31091fcc3c84b7e50ef2912b1ab84c724c23d710a9adf02a466",
-        "dedupe:nexus select trust acquire city centre mall patna|amount:975-crore|patna",
-        "dedupe:d5857d10cd87f50e50d7b7670e4918df9b182b11d61ac0fc52c9566914b21de6",
-        "dedupe:a2cedb0a1521f7c97dfdb8382a088ac5ac8a41940256050acbcd22e75461b9a5"
+        "url:https://outlookmoney.com/invest/delhi-circle-rate-revision-2026-what-changes-for-homebuyers-property-owners-and-sellers",
+        "title-city:delhi circle rate hike 2026 new rates and impact on homebuyers|new_delhi",
+        "dedupe:534f4ad5f8b1eba83def90d58525ed4b0fba52e41ac3d8df493498e6380db9d5",
+        "dedupe:09fe0048dc0eff95dca8d5551169b9f2756e1ca4a453c904d233feb4bbb253e6",
+        "dedupe:4c9b7a0b5f154b231f25377632877077b10092de332552f62e8cfb8f48ec0123",
+        "dedupe:772fbb640649c384afe6e39b8ae43d3d81d916d448fda28a2167389f453f5cd2",
+        "dedupe:6b2edeb21a35b3b90baf65ebbbfef73481d0f93bfed292a29c844c153524564b",
+        "dedupe:cdc4d0153b2b62ff46e9dcdc2d5ccfc9a8c6740e373ed296eafa486cff23d734"
       ],
       "semanticIdentity": null,
-      "publishedCity": "patna",
-      "canonicalEventCity": "patna",
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
       "canonicalEventFingerprint": "",
       "semanticClusterId": "",
       "city": [
-        "patna"
+        "new_delhi"
       ],
       "originMode": "NORMAL",
-      "claimedAt": "2026-12-15T15:31:26.657Z",
-      "expiresAt": "2026-12-15T15:46:26.657Z"
+      "claimedAt": "2026-12-20T12:24:35.213Z",
+      "expiresAt": "2026-12-20T12:39:35.213Z"
     }
   ]
 }
