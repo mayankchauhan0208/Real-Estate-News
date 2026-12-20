@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:44:12.952Z",
+  "updatedAt": "2026-12-20T13:44:22.437Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21105,6 +21105,53 @@
       "claimedAt": "2026-12-20T13:44:10.537Z",
       "expiresAt": "2026-12-20T13:59:10.537Z",
       "finalizedAt": "2026-12-20T13:44:12.952Z"
+    },
+    {
+      "claimId": "c967bb0e-1cae-4143-ba8e-b011b6b3e5fd",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/brigade-group-inks-joint-development-pact-for-3-acre-mysuru-land-parcel/articleshow/136843377.cms",
+        "title-city:brigade group inks joint development pact for 3 acre mysuru land parcel|mysore",
+        "dedupe:c74913a90ae0681eb60af96ebede05790dcf281de63543c75032efb48591d69d",
+        "dedupe:59452dea811a1d9ba3eb03da924a63ab519f387ecab8caca5b251e287a27cf57",
+        "dedupe:408f4803dde978c094ad0709d0132e8c751413be4b06284b1ae0c8f9e3880f4f",
+        "dedupe:785f3ce327dfaedb1877c31a262e045f01bd93719be534937ff7478bab2b9a3e",
+        "dedupe:brigade group inks joint development pact acre mysuru land parcel|scale:3-acre|mysore",
+        "dedupe:31fd53fe110bcb6111872496d91da72498b5159111b6d204e75bd0ec1cf6e88f",
+        "dedupe:c88447b377842a0b4a33955b744540ece47afe3c37b5821ae1dbe7178ff668e1"
+      ],
+      "semanticIdentity": {
+        "city": "mysore",
+        "canonicalEventCity": "mysore",
+        "normalizedBuilder": "brigade",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "brigade",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "01:number",
+          "07:number",
+          "11200:crore",
+          "18:number",
+          "2026:number",
+          "350:crore",
+          "3:acre",
+          "57:number"
+        ],
+        "canonicalEventFingerprint": "brigade|mysore|residential-sale|01:number,07:number,11200:crore",
+        "semanticClusterId": "cluster:6cf376e0b0684cad356fe343"
+      },
+      "publishedCity": "mysore",
+      "canonicalEventCity": "mysore",
+      "canonicalEventFingerprint": "brigade|mysore|residential-sale|01:number,07:number,11200:crore",
+      "semanticClusterId": "cluster:6cf376e0b0684cad356fe343",
+      "city": [
+        "mysore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:44:22.437Z",
+      "expiresAt": "2026-12-20T13:59:22.437Z"
     }
   ]
 }
