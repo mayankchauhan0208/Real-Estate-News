@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:44:24.709Z",
+  "updatedAt": "2026-12-20T13:44:34.568Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21153,6 +21153,31 @@
       "claimedAt": "2026-12-20T13:44:22.437Z",
       "expiresAt": "2026-12-20T13:59:22.437Z",
       "finalizedAt": "2026-12-20T13:44:24.709Z"
+    },
+    {
+      "claimId": "e286a281-054c-41d4-95d1-da363bb74d5f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/birla-estates-enters-central-noida-keystone-realtors-to-raise-405-crore/136868758",
+        "title-city:birla estates enters central noida keystone realtors to raise 405 crore|noida",
+        "dedupe:fd6041aac5d2d9942c9e94162acf3397ca74b35e70a475549582dad4b32aedfa",
+        "dedupe:2edb19ce99cc8711a9a456fec7659ee6cd5e3d730c932ded0fd0b5c42aa04d63",
+        "dedupe:3e5a5d9360a15085c7afcc78a80da463d070edffa2ae749308d7fcc89da537c5",
+        "dedupe:birla estates enters central noida keystone realtors raise|amount:405-crore|noida",
+        "dedupe:aad818220fc64127587db90ca797aaeae513de32c6d4c3b02a2e7fbff05d5aeb",
+        "dedupe:97d3315361bcc03319337aa5b01c247d75830af2124db640be7612d3376ab4a9"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:44:34.568Z",
+      "expiresAt": "2026-12-20T13:59:34.568Z"
     }
   ]
 }
