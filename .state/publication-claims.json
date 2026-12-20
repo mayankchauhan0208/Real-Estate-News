@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:44:22.437Z",
+  "updatedAt": "2026-12-20T13:44:24.709Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21108,7 +21108,7 @@
     },
     {
       "claimId": "c967bb0e-1cae-4143-ba8e-b011b6b3e5fd",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/brigade-group-inks-joint-development-pact-for-3-acre-mysuru-land-parcel/articleshow/136843377.cms",
         "title-city:brigade group inks joint development pact for 3 acre mysuru land parcel|mysore",
@@ -21151,7 +21151,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T13:44:22.437Z",
-      "expiresAt": "2026-12-20T13:59:22.437Z"
+      "expiresAt": "2026-12-20T13:59:22.437Z",
+      "finalizedAt": "2026-12-20T13:44:24.709Z"
     }
   ]
 }
