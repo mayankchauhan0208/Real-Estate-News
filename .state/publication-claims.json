@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T15:54:39.339Z",
+  "updatedAt": "2026-12-20T15:54:49.423Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21385,6 +21385,50 @@
       "claimedAt": "2026-12-20T15:54:36.603Z",
       "expiresAt": "2026-12-20T16:09:36.603Z",
       "finalizedAt": "2026-12-20T15:54:39.339Z"
+    },
+    {
+      "claimId": "ebb9fa42-517a-4d99-8e8b-afb7a4ab92e4",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/brigade-group-jda-rs-350-crore-mysuru-project",
+        "title-city:brigade group signs jda for rs 350 crore residential project in mysuru|mysore",
+        "dedupe:2e22e26eb8ac1faf85106dd561933b4f5b347f49d3ee3061a3d6065596a6d54f",
+        "dedupe:44ced87e42411be92de21aff0c982f073d5cca8f4c86cd0e1ccc2bda098bbcba",
+        "dedupe:b21217a932afeed06d5b25dbfa1b67106b9bc57bedca19e82e2e65eb803d6142",
+        "dedupe:39235ed9db5f62a1f28c4d1a93941067a98f26c8db7392c2a268ef24e6b12084",
+        "dedupe:4d9780b59ba98149c627985b97dbe5bbb1e1e9ec126a18a658b2d92f322eacb8",
+        "dedupe:4db185ca7725af939f1f948064e6b516df97f50ae5412c8c1241e789ce4c64c2"
+      ],
+      "semanticIdentity": {
+        "city": "mysore",
+        "canonicalEventCity": "mysore",
+        "normalizedBuilder": "brigade",
+        "normalizedProject": "",
+        "canonicalEventType": "project-launch",
+        "builder": "brigade",
+        "project": "",
+        "eventType": "project-launch",
+        "numericAnchors": [
+          "121726:number",
+          "150:number",
+          "18:number",
+          "2026:number",
+          "350:crore",
+          "3:acre"
+        ],
+        "canonicalEventFingerprint": "brigade|mysore|project-launch|121726:number,150:number,18:number",
+        "semanticClusterId": "cluster:fd21c56057336aa090517240"
+      },
+      "publishedCity": "mysore",
+      "canonicalEventCity": "mysore",
+      "canonicalEventFingerprint": "brigade|mysore|project-launch|121726:number,150:number,18:number",
+      "semanticClusterId": "cluster:fd21c56057336aa090517240",
+      "city": [
+        "mysore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T15:54:49.423Z",
+      "expiresAt": "2026-12-20T16:09:49.423Z"
     }
   ]
 }
