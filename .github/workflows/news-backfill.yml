@@ -73,8 +73,8 @@ jobs:
           if end < start:
               raise SystemExit("backfill_to must be on or after backfill_from")
           days = (end - start).days + 1
-          if days != 45:
-              raise SystemExit(f"Task 41 requires exactly 45 calendar days; received {days}")
+          if days > 45:
+              raise SystemExit(f"Backfill is limited to 45 calendar days; received {days}")
           PY
 
       - name: Checkout

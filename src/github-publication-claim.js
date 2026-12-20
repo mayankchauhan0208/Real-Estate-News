@@ -84,8 +84,22 @@ export class GitHubPublicationClaimStore {
     const body = await response.text();
     if (!response.ok) throw new Error(`GITHUB_CLAIM_READ_HTTP_${response.status}`);
     const payload = parseJson(body, null);
-    if (!payload?.content) throw new Error("GITHUB_CLAIM_STATE_INVALID");
-    const state = decode(payload.content);
+    if (!payload?.sha) throw new Error("GITHUB_CLAIM_STATE_INVALID");
+    let content = payload.content;
+    if (!content && payload.encoding === "none" && /^[a-f0-9]{40}$/i.test(payload.sha)) {
+      const blobResponse = await this.fetchImpl(`${this.baseUrl}/repos/${this.repository}/git/blobs/${payload.sha}`, {
+        headers: this.headers()
+      });
+      if (!blobResponse.ok) throw new Error(`GITHUB_CLAIM_BLOB_READ_HTTP_${blobResponse.status}`);
+      const blob = parseJson(await blobResponse.text(), null);
+      if (blob?.sha !== payload.sha || blob.encoding !== "base64" || !blob.content) {
+        throw new Error("GITHUB_CLAIM_STATE_INVALID");
+      }
+      content = blob.content;
+    }
+    if (!content) throw new Error("GITHUB_CLAIM_STATE_INVALID");
+    let state;
+    try { state = decode(content); } catch { throw new Error("GITHUB_CLAIM_STATE_CORRUPT"); }
     if (![1, 2].includes(state.version) || !Array.isArray(state.claims)) throw new Error("GITHUB_CLAIM_STATE_CORRUPT");
     return { sha: payload.sha || null, state: this.mergeSemanticSeed(state) };
   }
