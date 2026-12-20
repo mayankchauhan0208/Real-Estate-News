@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:44:10.537Z",
+  "updatedAt": "2026-12-20T13:44:12.952Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21081,7 +21081,7 @@
     },
     {
       "claimId": "d282d781-0390-45b1-9ae3-5811f4122a6e",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://sumadhuragroup.com/blogs/buying-2-4-crore-home-bangalore-what-buyers-want",
         "title-city:buying a 2 4 crore home in bangalore what buyers look for|bangalore",
@@ -21103,7 +21103,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T13:44:10.537Z",
-      "expiresAt": "2026-12-20T13:59:10.537Z"
+      "expiresAt": "2026-12-20T13:59:10.537Z",
+      "finalizedAt": "2026-12-20T13:44:12.952Z"
     }
   ]
 }
