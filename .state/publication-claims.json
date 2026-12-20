@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T13:44:48.940Z",
+  "updatedAt": "2026-12-20T13:44:58.893Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21204,6 +21204,31 @@
       "claimedAt": "2026-12-20T13:44:46.687Z",
       "expiresAt": "2026-12-20T13:59:46.687Z",
       "finalizedAt": "2026-12-20T13:44:48.940Z"
+    },
+    {
+      "claimId": "bd9df108-5cd4-4ecc-ac7b-48d701753101",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/sustainable-development-indian-real-estate",
+        "title-city:sustainable development and execution to define indian real estate in 2027|mohali",
+        "dedupe:eca0b781931eac1088987211cc2ae93abb3d830f23c91e7751395598aac38d3f",
+        "dedupe:9db600642d2e2b89e6d1796920c7cd85a8bcadc25dd3443048ac4ff6704d4935",
+        "dedupe:915cbfaf4561a3efb7432e60aeb49b6905138295e584b4139d942a1a78087163",
+        "dedupe:34aa3181fc5fcb5b92d34c76322bb360478bc79a7b60e848bec07e21b1cc085b",
+        "dedupe:55def87b668ac4b4f18028b46dc0d2d6790b57bebde95859bc9ba743d7b8c8fd",
+        "dedupe:9468ffab4a75b3d1e066d030f5d2cd6ab86db0fe9a630c41f45e9ad74fc1a5a4"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mohali",
+      "canonicalEventCity": "mohali",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mohali"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-20T13:44:58.893Z",
+      "expiresAt": "2026-12-20T13:59:58.893Z"
     }
   ]
 }
