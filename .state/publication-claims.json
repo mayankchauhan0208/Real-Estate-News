@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T15:54:49.423Z",
+  "updatedAt": "2026-12-20T15:54:51.896Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21388,7 +21388,7 @@
     },
     {
       "claimId": "ebb9fa42-517a-4d99-8e8b-afb7a4ab92e4",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/brigade-group-jda-rs-350-crore-mysuru-project",
         "title-city:brigade group signs jda for rs 350 crore residential project in mysuru|mysore",
@@ -21428,7 +21428,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-20T15:54:49.423Z",
-      "expiresAt": "2026-12-20T16:09:49.423Z"
+      "expiresAt": "2026-12-20T16:09:49.423Z",
+      "finalizedAt": "2026-12-20T15:54:51.896Z"
     }
   ]
 }
