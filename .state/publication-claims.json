@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T14:15:30.873Z",
+  "updatedAt": "2026-12-21T15:34:08.634Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21813,6 +21813,31 @@
       "claimedAt": "2026-12-21T14:15:28.163Z",
       "expiresAt": "2026-12-21T14:30:28.163Z",
       "finalizedAt": "2026-12-21T14:15:30.873Z"
+    },
+    {
+      "claimId": "7f7a3302-9b93-407c-934c-063c4ed446fa",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/gurugram-luxury-housing-market-2027",
+        "title-city:gurugram s luxury housing market in 2027 the shift towards more informed homebuying|gurugram",
+        "dedupe:0741c790be1644eeb6187e09d4a0edb28f218086ab9aad0a815f9fa6290a2976",
+        "dedupe:14ebef8562dbb2881c4bc3e9380a8cbe9b859cc6f64f357ab8cfa2b56c0e4f87",
+        "dedupe:9f798bb5fb73b06acc1caae2f591f91f9b28f2884783c20d9f067e938fa1bdc9",
+        "dedupe:c16e2af30672d5933d52507a6e5e9209767b174b144bc60035ca5dce71668f34",
+        "dedupe:8ed92a10b457e063b874f11cbb6bbad01ab7fb2ab3ae56425fd96019d8944cfd",
+        "dedupe:3ee36dce9e84dd7c2631f803af7d8602b21054a5098995db6301ce99799d53a9"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T15:34:08.634Z",
+      "expiresAt": "2026-12-21T15:49:08.634Z"
     }
   ]
 }
