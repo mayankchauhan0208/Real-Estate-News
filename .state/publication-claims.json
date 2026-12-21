@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T11:19:08.417Z",
+  "updatedAt": "2026-12-21T11:19:19.433Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21764,6 +21764,31 @@
       "claimedAt": "2026-12-21T11:19:05.541Z",
       "expiresAt": "2026-12-21T11:34:05.541Z",
       "finalizedAt": "2026-12-21T11:19:08.416Z"
+    },
+    {
+      "claimId": "b030d4af-1662-474d-8782-b1cc117c09b8",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/ghaziabads-real-estate-growth-story-how",
+        "title-city:ghaziabad s real estate growth story how infrastructure is unlocking new opportunities|ghaziabad",
+        "dedupe:4c35480204aaaf4280806d6fd7a5dda1637be170844c407ffd146fa117587922",
+        "dedupe:056bc27483621fde8f20075d4118b17ac95350d9680010d4fd54c4e2630f487c",
+        "dedupe:14b267008fbdc85873a1232540a564b075db1c51eb31be1cc8953eccef7f177e",
+        "dedupe:77c35756c84c3e6874adc63e53aa697817f6ffbe3b4eeb658698e0d8be9d49dd",
+        "dedupe:7a22901ac4ed5a1335295ed9ef041d227ad664f9bd9653dff25e2b2030061258",
+        "dedupe:f62a26827818e4bfb139f1be05d14d641da75eed2738c6c84f07071f510902b5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T11:19:19.433Z",
+      "expiresAt": "2026-12-21T11:34:19.433Z"
     }
   ]
 }
