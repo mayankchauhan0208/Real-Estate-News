@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T03:30:26.269Z",
+  "updatedAt": "2026-12-21T04:54:25.532Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21581,6 +21581,31 @@
       "claimedAt": "2026-12-21T03:30:23.698Z",
       "expiresAt": "2026-12-21T03:45:23.698Z",
       "finalizedAt": "2026-12-21T03:30:26.269Z"
+    },
+    {
+      "claimId": "7cbafd44-d76c-4c15-b1d4-6f6a78e1d316",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/birla-estates-enters-central-noida-kolte-patil-approves-59-39-crore-acquisition/136868758",
+        "title-city:birla estates enters central noida kolte patil approves 59 39 crore acquisition|noida",
+        "dedupe:84103d402f3d43be7e0472ca16156b0c1c6e6643a87838d32e9ff9b158fb11cf",
+        "dedupe:479d4458d5fd3a982a816942c421fa7234e202d1bffbc13d47889e6849f3755c",
+        "dedupe:9265349dc9491159a78cc5059d5a825c2b8f959b66090f315f8abe1d824b0893",
+        "dedupe:birla estates enters central noida kolte patil approves acquisition|amount:59.39-crore|noida",
+        "dedupe:b7d2e9737d1e30f6c9e043ce72aa31b94a75d8b605643a6d2112affb9edddbcb",
+        "dedupe:a78e8163396f127dda75adf428cb3f58ab6fd97b2b3b8a3f95a0e0f2def95e40"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T04:54:25.532Z",
+      "expiresAt": "2026-12-21T05:09:25.532Z"
     }
   ]
 }
