@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T14:15:28.163Z",
+  "updatedAt": "2026-12-21T14:15:30.873Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21793,7 +21793,7 @@
     },
     {
       "claimId": "0f9ef08c-cb9b-48b4-87d1-97cda12c715b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/real-estate/mmrda-secures-1-163-crore-bids-for-two-bkc-residential-plots-sebi-bank-of-baroda-win-101797856594457.html",
         "title-city:mmrda secures 1 163 crore bids for two bkc residential plots sebi bank of baroda win|mumbai",
@@ -21811,7 +21811,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-21T14:15:28.163Z",
-      "expiresAt": "2026-12-21T14:30:28.163Z"
+      "expiresAt": "2026-12-21T14:30:28.163Z",
+      "finalizedAt": "2026-12-21T14:15:30.873Z"
     }
   ]
 }
