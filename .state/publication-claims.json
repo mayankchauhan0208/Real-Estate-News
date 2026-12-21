@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T18:04:47.338Z",
+  "updatedAt": "2026-12-21T02:44:10.028Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21509,6 +21509,52 @@
       "claimedAt": "2026-12-20T18:04:44.720Z",
       "expiresAt": "2026-12-20T18:19:44.720Z",
       "finalizedAt": "2026-12-20T18:04:47.338Z"
+    },
+    {
+      "claimId": "c93c33c5-37fc-4e1a-98bd-f483e223fcc8",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/news/company/corporate-trends/global-beauty-brands-slog-to-find-an-indian-face-amid-celebrity-owned-labels/articleshow/136904530.cms",
+        "title-city:global beauty brands slog to find an indian face amid celebrity owned labels|sonipat",
+        "dedupe:c491c050bf97edbf32274deb940dbc03d0a94c6cc1352b1462d580e0e3927f07",
+        "dedupe:59be431ac84ca1482dec5bbab72921a2927be48e4161e657079a257e466642ad",
+        "dedupe:f7d08434ebf1a8831be4347b606bd2073eb6fe9b2d4fa9a20fef289d6f592abc",
+        "dedupe:fa2603f3a0f7e076039611ac1a1baaf4f7ede10c00c049a96bc5dee4a6236574",
+        "dedupe:bef34d20f0499aeea11436a5b64e9ca35b07490ae5f31f3e1c4a43d4a907630e",
+        "dedupe:88fab060f798efe64f96a53bfefc673522b7ba20788cb6ba93563406bb2c955d"
+      ],
+      "semanticIdentity": {
+        "city": "sonipat",
+        "canonicalEventCity": "sonipat",
+        "normalizedBuilder": "prestige",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "prestige",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "00:number",
+          "06:number",
+          "2026:number",
+          "21:number",
+          "23:number",
+          "450:number",
+          "82:number",
+          "9:number"
+        ],
+        "canonicalEventFingerprint": "prestige|sonipat|residential-sale|00:number,06:number,2026:number",
+        "semanticClusterId": "cluster:74fd3e670771f6be01455344"
+      },
+      "publishedCity": "sonipat",
+      "canonicalEventCity": "sonipat",
+      "canonicalEventFingerprint": "prestige|sonipat|residential-sale|00:number,06:number,2026:number",
+      "semanticClusterId": "cluster:74fd3e670771f6be01455344",
+      "city": [
+        "sonipat"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T02:44:10.028Z",
+      "expiresAt": "2026-12-21T02:59:10.028Z"
     }
   ]
 }
