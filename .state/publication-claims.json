@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T11:19:22.050Z",
+  "updatedAt": "2026-12-21T14:15:28.163Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21790,6 +21790,28 @@
       "claimedAt": "2026-12-21T11:19:19.433Z",
       "expiresAt": "2026-12-21T11:34:19.433Z",
       "finalizedAt": "2026-12-21T11:19:22.050Z"
+    },
+    {
+      "claimId": "0f9ef08c-cb9b-48b4-87d1-97cda12c715b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/mmrda-secures-1-163-crore-bids-for-two-bkc-residential-plots-sebi-bank-of-baroda-win-101797856594457.html",
+        "title-city:mmrda secures 1 163 crore bids for two bkc residential plots sebi bank of baroda win|mumbai",
+        "dedupe:c393121ff5d683f98e0c2719b38230c7b052ae23b1eb1f7ca8698251a9ccc8e9",
+        "dedupe:a16da1a011365747e29402c5c52c770795d81498aff86c215f6c77155a681c56",
+        "dedupe:58e1939c69c294a7c62d151074db85fff8a1124f7720fcb239003047df970a4a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T14:15:28.163Z",
+      "expiresAt": "2026-12-21T14:30:28.163Z"
     }
   ]
 }
