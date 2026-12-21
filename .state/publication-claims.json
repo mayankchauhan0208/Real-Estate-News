@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T02:44:12.713Z",
+  "updatedAt": "2026-12-21T03:30:23.698Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21556,6 +21556,30 @@
       "claimedAt": "2026-12-21T02:44:10.028Z",
       "expiresAt": "2026-12-21T02:59:10.028Z",
       "finalizedAt": "2026-12-21T02:44:12.713Z"
+    },
+    {
+      "claimId": "716e0c05-e783-4e64-8c27-bd95dd0646e1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/greater-noida-west-metro-tender-process-expected-to-move-ahead-in-january-2027-check-route-and-station-pmmb/153661.html",
+        "title-city:greater noida west metro tender process expected to move ahead in january 2027 check route and station|noida",
+        "dedupe:db2b2b4e45515a9fa8dc312b7bdd3b877266cddd945768ac3a8c94d2bd021acc",
+        "dedupe:d41956e9e0dfa3b2cef5094c76c98ed9f39947501ad43d0973197e3f1e367ff0",
+        "dedupe:dd224480df079c33f26d6c431a03c41f207c4f9962c0649987364bf976846d74",
+        "dedupe:bcd692d5da9b6d9ed9522c92001213f7128aaf925922f70f11f3c0889c9c2274",
+        "dedupe:b7e6e6ad3b95bc9293c34262e5f59cd075c255815b10f133b9964e9e3af9a3bd"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T03:30:23.698Z",
+      "expiresAt": "2026-12-21T03:45:23.698Z"
     }
   ]
 }
