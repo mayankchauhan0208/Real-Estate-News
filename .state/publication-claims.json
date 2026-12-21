@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T11:18:37.720Z",
+  "updatedAt": "2026-12-21T11:18:40.177Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21687,7 +21687,7 @@
     },
     {
       "claimId": "ff605875-beae-44fb-b39b-6777f94dba27",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/commercial/mindspace-reit-approves-fundraising-of-up-to-18200-crore-wework-india-to-invest-15-crore-in-bengaluru/136919504",
         "title-city:mindspace reit approves fundraising of up to 18 200 crore wework india to invest 15 crore in bengaluru|bangalore",
@@ -21708,7 +21708,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-21T11:18:37.720Z",
-      "expiresAt": "2026-12-21T11:33:37.720Z"
+      "expiresAt": "2026-12-21T11:33:37.720Z",
+      "finalizedAt": "2026-12-21T11:18:40.177Z"
     }
   ]
 }
