@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T11:18:40.177Z",
+  "updatedAt": "2026-12-21T11:18:51.427Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21710,6 +21710,31 @@
       "claimedAt": "2026-12-21T11:18:37.720Z",
       "expiresAt": "2026-12-21T11:33:37.720Z",
       "finalizedAt": "2026-12-21T11:18:40.177Z"
+    },
+    {
+      "claimId": "f4e23a4a-7545-49b0-9082-2feea7092718",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/dac-developers-launches-kaizen-in-chennai",
+        "title-city:dac developers launches japanese themed plotted development kaizen in chennai|chennai",
+        "dedupe:3d44ef06cc5eb715e1772e632af59fa004976fa9e7ea469c2f1a768ceee0807a",
+        "dedupe:0d1d7f4a1b733c859c0a23ff61bf18a48a36f0abaa9b46b1da24224bd2fb74d9",
+        "dedupe:1095d7b01bfbf23d92ed02349dbe1d2860487df9146f306ec466580eda3ed772",
+        "dedupe:c88ccf3e5f299ef62f6425fdbdf2007ee47db44712a4944cdbd1f96fc5bb9761",
+        "dedupe:d87f2eb7b52450362fe3e3a734ef93ebd61dbb3922a024f3fb2e093a2bea39b6",
+        "dedupe:79251bb450b787e9c53c0e7797638b8f0c5774383b54da967eaa64e9ae314aeb"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T11:18:51.427Z",
+      "expiresAt": "2026-12-21T11:33:51.427Z"
     }
   ]
 }
