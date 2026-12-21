@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T02:44:10.028Z",
+  "updatedAt": "2026-12-21T02:44:12.713Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21512,7 +21512,7 @@
     },
     {
       "claimId": "c93c33c5-37fc-4e1a-98bd-f483e223fcc8",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/news/company/corporate-trends/global-beauty-brands-slog-to-find-an-indian-face-amid-celebrity-owned-labels/articleshow/136904530.cms",
         "title-city:global beauty brands slog to find an indian face amid celebrity owned labels|sonipat",
@@ -21554,7 +21554,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-21T02:44:10.028Z",
-      "expiresAt": "2026-12-21T02:59:10.028Z"
+      "expiresAt": "2026-12-21T02:59:10.028Z",
+      "finalizedAt": "2026-12-21T02:44:12.713Z"
     }
   ]
 }
