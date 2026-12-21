@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T04:54:41.667Z",
+  "updatedAt": "2026-12-21T07:45:22.679Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21632,6 +21632,31 @@
       "claimedAt": "2026-12-21T04:54:38.930Z",
       "expiresAt": "2026-12-21T05:09:38.930Z",
       "finalizedAt": "2026-12-21T04:54:41.667Z"
+    },
+    {
+      "claimId": "b6a3fc34-2ce0-41b4-8082-88c44c3333f1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/from-john-abraham-to-amitabh-bachchan-bollywood-stars-biggest-real-estate-deals-of-2026-101797831905354.html",
+        "title-city:from john abraham to amitabh bachchan bollywood stars biggest real estate deals of 2026|mumbai",
+        "dedupe:55930a20bebd57e4c31a3d25b472349e5c32c2e610bb7077a41e6e0e67ccd7fb",
+        "dedupe:c6202f5118d6583c9dc677e66bccd6a0a0ea558e7c0dfcd3bb16283794de9ed4",
+        "dedupe:d31558a046031f006e169918943b3cc99535d1da9dd5a6eeb89a812de5642140",
+        "dedupe:6f128bf061517bc48562ca34c81890b3bdd33f4703fab0e7bdc8efb412ea0a37",
+        "dedupe:80e999b05a82183a99c1560881c30a153f9c18db06fe47d365fc4e3db7dc9c3f",
+        "dedupe:2d3691c92d70c0d1c7c336b74aaec9b97055aa419d49c692e10cf6415d78e882"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T07:45:22.679Z",
+      "expiresAt": "2026-12-21T08:00:22.679Z"
     }
   ]
 }
