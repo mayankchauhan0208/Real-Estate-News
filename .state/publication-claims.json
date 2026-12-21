@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T09:09:07.107Z",
+  "updatedAt": "2026-12-21T09:09:10.033Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21661,7 +21661,7 @@
     },
     {
       "claimId": "e8fdc3a7-e8f4-41f4-868d-7c7be760efe3",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/mmrda-gets-rs-1163-cr-bids-for-2-residential-plots-in-bkc-sebi-bank-of-baroda-win/articleshow/136913587.cms",
         "title-city:mmrda gets rs 1 163 cr bids for 2 residential plots in bkc sebi bank of baroda win|vadodara",
@@ -21682,7 +21682,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-21T09:09:07.107Z",
-      "expiresAt": "2026-12-21T09:24:07.107Z"
+      "expiresAt": "2026-12-21T09:24:07.107Z",
+      "finalizedAt": "2026-12-21T09:09:10.033Z"
     }
   ]
 }
