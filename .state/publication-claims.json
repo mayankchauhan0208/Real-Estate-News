@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T15:34:08.634Z",
+  "updatedAt": "2026-12-21T15:34:12.284Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21816,7 +21816,7 @@
     },
     {
       "claimId": "7f7a3302-9b93-407c-934c-063c4ed446fa",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/gurugram-luxury-housing-market-2027",
         "title-city:gurugram s luxury housing market in 2027 the shift towards more informed homebuying|gurugram",
@@ -21837,7 +21837,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-21T15:34:08.634Z",
-      "expiresAt": "2026-12-21T15:49:08.634Z"
+      "expiresAt": "2026-12-21T15:49:08.634Z",
+      "finalizedAt": "2026-12-21T15:34:12.284Z"
     }
   ]
 }
