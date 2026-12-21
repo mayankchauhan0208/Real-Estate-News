@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T11:18:54.627Z",
+  "updatedAt": "2026-12-21T11:19:05.541Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21736,6 +21736,33 @@
       "claimedAt": "2026-12-21T11:18:51.427Z",
       "expiresAt": "2026-12-21T11:33:51.427Z",
       "finalizedAt": "2026-12-21T11:18:54.627Z"
+    },
+    {
+      "claimId": "54588db1-e30f-484d-8267-ae564b1ca55d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/hero-homes-launches-phase-3-canalis-in-ludhiana-records-rs-300-crore-in-sales",
+        "title-city:hero homes launches phase 3 canalis in ludhiana records rs 300 crore in sales|ludhiana",
+        "dedupe:913475de68b6ff4bc586203d95cd0ec8920ea191358906079d78297e2ab5c51a",
+        "dedupe:3ca6be7a65fb27038e50691ba00d8e88ca2d9f34aed056b094a8ddc4e3554d31",
+        "dedupe:01ae82dacc5a3ff5e215513fc6270fc8b3943d8887f14187aa04555b4b32c65d",
+        "dedupe:d4f2aa60fdf7743f2a6082cda9d506604fa9f11b7fd5f020e0d9eaf7b40f459d",
+        "dedupe:hero homes launches phase canalis ludhiana records sales|amount:300-crore|ludhiana",
+        "dedupe:b27c1bfb7ffffd5b3b6bd7036c22749ff1cfb08ab72631b82d8c84458d4414c5",
+        "dedupe:1b0046587966a8f88d1cc50c3f3ac3491e5fc792631cfbe7e7f46f707a43a7e4",
+        "dedupe:756524941036b77fc4d0b5af2a89631ac9538e9534437a3e849a4633ccea223d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ludhiana",
+      "canonicalEventCity": "ludhiana",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ludhiana"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T11:19:05.541Z",
+      "expiresAt": "2026-12-21T11:34:05.541Z"
     }
   ]
 }
