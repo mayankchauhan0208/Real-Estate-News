@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T04:54:28.415Z",
+  "updatedAt": "2026-12-21T04:54:38.930Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21607,6 +21607,30 @@
       "claimedAt": "2026-12-21T04:54:25.532Z",
       "expiresAt": "2026-12-21T05:09:25.532Z",
       "finalizedAt": "2026-12-21T04:54:28.415Z"
+    },
+    {
+      "claimId": "77721048-5363-4d28-9347-f5c1392cb0e5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/huzurnagar-housing-project-to-allot-2160-flats-to-eligible-poor-families-in-january/136910137",
+        "title-city:huzurnagar housing project to allot 2 160 flats to eligible poor families in january|suryapet",
+        "dedupe:2e7812bef30bd5e2f02daeaf20ef31257e62945b5a7fdc000dd88cae8ad6eddb",
+        "dedupe:70d0bfa7f11bd00f5348e01760c4916862b218acc34c048cf2bed4d77146a8a9",
+        "dedupe:bae6a9535ab803183fb302e36ed9f6f79937e4822b2646e998d57fc47f85838a",
+        "dedupe:0dabe9cc613d47f741556f580cb12a92dbad665ce385039e0e385f0ee16f2ec0",
+        "dedupe:59673e9a3d6d4df4c8642ccb69f4f8205e66da2e1e4143e1882d3ea4b967ee40"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "suryapet",
+      "canonicalEventCity": "suryapet",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "suryapet"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-21T04:54:38.930Z",
+      "expiresAt": "2026-12-21T05:09:38.930Z"
     }
   ]
 }
