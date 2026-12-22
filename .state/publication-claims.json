@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T08:44:25.628Z",
+  "updatedAt": "2026-12-22T09:31:27.976Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21995,6 +21995,31 @@
       "claimedAt": "2026-12-22T08:44:22.613Z",
       "expiresAt": "2026-12-22T08:59:22.613Z",
       "finalizedAt": "2026-12-22T08:44:25.628Z"
+    },
+    {
+      "claimId": "043e9d51-ebe7-4a54-ab84-9a5bfdfeb67f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/birla-estates-enters-central-noida-with-rs-53-billion-project/102304",
+        "title-city:birla estates enters central noida with rs 53 billion project|noida",
+        "dedupe:b2bba1577a8e248162d96d6f08a4252a53282153678a7d63c7b948cfe21f2ea0",
+        "dedupe:d3e3317b51c71a935645b54b75a1d2384fc10de22e9661541492e70ffe4c4dfa",
+        "dedupe:2ae7910b9376dcd5086f638dd5a96d33b56d75fa118dff379331d4208be60141",
+        "dedupe:birla estates enters central noida|amount:53-billion|noida",
+        "dedupe:070a7db2a020ccef2a159ece1c01e70890b84a20faef0d58f46fa6ca777ab6c9",
+        "dedupe:ba8b3576d2bbb9e3961ad5774af89f15c695f4fe7678e9400819ce34c16705a3"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T09:31:27.976Z",
+      "expiresAt": "2026-12-22T09:46:27.976Z"
     }
   ]
 }
