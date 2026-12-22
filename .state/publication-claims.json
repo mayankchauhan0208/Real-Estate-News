@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T06:34:30.028Z",
+  "updatedAt": "2026-12-22T07:20:26.770Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21917,6 +21917,30 @@
       "claimedAt": "2026-12-22T06:34:27.720Z",
       "expiresAt": "2026-12-22T06:49:27.720Z",
       "finalizedAt": "2026-12-22T06:34:30.028Z"
+    },
+    {
+      "claimId": "5b05936d-18db-4997-b55d-55d7150106ac",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/jewar-interchange-to-open-on-december-25-noida-airport-route-to-get-easier-vcmb/153702.html",
+        "title-city:jewar interchange to open on december 25 noida airport route to get easier|noida",
+        "dedupe:4106c1ebd0418a67e57ac9e0c47534cc1f249fcc26606f9440747c9926f88811",
+        "dedupe:4912a05232b5bdd86ea95433a95c3c32f0e6a865c9e061927c50ffddf59870b7",
+        "dedupe:3974b138189e8e82e3e75caa01aaf766d22ced8aeb2bf4237f2c141c7eebf85e",
+        "dedupe:5d4f176894262b7c302f2a2345fdebd88aecbb07d16a095d0358824d2855a181",
+        "dedupe:de39fd054ecf42ed45c9ec389dba6fe39004d1ab7b77a4077a7f82a9cf33cb00"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T07:20:26.770Z",
+      "expiresAt": "2026-12-22T07:35:26.770Z"
     }
   ]
 }
