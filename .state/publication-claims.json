@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T15:34:12.284Z",
+  "updatedAt": "2026-12-22T04:24:35.078Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21839,6 +21839,31 @@
       "claimedAt": "2026-12-21T15:34:08.634Z",
       "expiresAt": "2026-12-21T15:49:08.634Z",
       "finalizedAt": "2026-12-21T15:34:12.284Z"
+    },
+    {
+      "claimId": "8ad9309e-5063-4636-bf47-f376a6d205f6",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/pune-news/pmrda-plans-tdr-for-41-farmers-affected-by-bhugaon-bypass-project-101797882079812.html",
+        "title-city:pmrda plans tdr for 41 farmers affected by bhugaon bypass project|pune",
+        "dedupe:345e4b30529419e2f3934401c7b17a746d77a789ac5b6576880e0d5191a8452a",
+        "dedupe:e0857cbe2f0928ea65a6afc89c9011a337fe174b4c56cf0810b1196b03a8781e",
+        "dedupe:34929235c4a4ceb1e3f9d0c63538d97de13af98e3b8aa9338e49b741653ffa90",
+        "dedupe:01cd4cd70b2b7dc0526c170fd8141718369900d3150b5404b160d8ed32ac68c5",
+        "dedupe:beec8589b975b6298e98e15eb126db666b460ee42490dec1cba8481b562de1fc",
+        "dedupe:51774b518bcfa95f10f33cd75c73f8ae2df483c5c138599a0e961e5ef53d0575"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T04:24:35.078Z",
+      "expiresAt": "2026-12-22T04:39:35.078Z"
     }
   ]
 }
