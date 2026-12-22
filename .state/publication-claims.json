@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T11:40:20.163Z",
+  "updatedAt": "2026-12-22T11:40:30.370Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22073,6 +22073,30 @@
       "claimedAt": "2026-12-22T11:40:17.790Z",
       "expiresAt": "2026-12-22T11:55:17.790Z",
       "finalizedAt": "2026-12-22T11:40:20.163Z"
+    },
+    {
+      "claimId": "aed92f6b-1595-4a89-9894-e219111316a5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/chennai-metro-phase-2-commercial-development-11-underground-stations-nungambakkam-alwarpet-adyar-jymb/153710.html",
+        "title-city:chennai metro phase 2 commercial hubs at 11 underground stations including nungambakkam alwarpet and adyar|chennai",
+        "dedupe:9d6e01c2a12a6f48da1a6970ed06aa7bd31b6975708ff8bd4fb9abd5fcf63d58",
+        "dedupe:6b868647d52fb8d742e409d1b01a378764588fe63f098ac7ce2272468ced1fd8",
+        "dedupe:4081e3e5885ec4ab2df8b345c501f12d7278c1b34595208cc53ae85eb5513586",
+        "dedupe:0b6d0508d834d1e69550dadd30bce65ac1b311bb37dd2af5be5b9befb962d89a",
+        "dedupe:a0b295928d5a1231591261cad64e31cb117d08a1547dd838c9453d0415998afd"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T11:40:30.370Z",
+      "expiresAt": "2026-12-22T11:55:30.370Z"
     }
   ]
 }
