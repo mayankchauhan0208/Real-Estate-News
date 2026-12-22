@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T04:24:37.948Z",
+  "updatedAt": "2026-12-22T06:34:16.157Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21865,6 +21865,31 @@
       "claimedAt": "2026-12-22T04:24:35.078Z",
       "expiresAt": "2026-12-22T04:39:35.078Z",
       "finalizedAt": "2026-12-22T04:24:37.948Z"
+    },
+    {
+      "claimId": "71933dd4-424a-4989-ae13-6ea184c5da4b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hilifebuilders.in/living-near-swaraj-round-thrissur",
+        "title-city:living near swaraj round thrissur central homes at east fort|thrissur",
+        "dedupe:4d80df729f35b1bbbfdcf142f996bef7a352d3e1f6635ffb21a6095afdffb600",
+        "dedupe:01952235641bd0406d93d46ae2a9937aad11bf2b0a00e19dbb9791b6cb0e5a40",
+        "dedupe:0fad72041cd235324ae411f7ac61bea01c23472c28b34083b2654256caf72d49",
+        "dedupe:9c918d1d344a6f4e20b2a698d0cf834dad91453ab3e738bde46966016a1e85f5",
+        "dedupe:dd2b793b2b6c5d479543560552aec83dd029158f62383d5a8e21c8c6ddb6272e",
+        "dedupe:86fce75afda278ab2d68748fa6372c24017d74f1add6d5d041b5a11b11267fa2"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "thrissur",
+      "canonicalEventCity": "thrissur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "thrissur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T06:34:16.157Z",
+      "expiresAt": "2026-12-22T06:49:16.157Z"
     }
   ]
 }
