@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T06:34:18.663Z",
+  "updatedAt": "2026-12-22T06:34:27.720Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21891,6 +21891,31 @@
       "claimedAt": "2026-12-22T06:34:16.157Z",
       "expiresAt": "2026-12-22T06:49:16.157Z",
       "finalizedAt": "2026-12-22T06:34:18.663Z"
+    },
+    {
+      "claimId": "4d9af171-f731-41e0-8430-93799dbbabc8",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://livehindustan.com/ncr/opportunity-to-build-home-near-noida-airport-yeida-is-launching-scheme-for-residential-plots-201797915440043.html",
+        "title-city:न एड एयरप र ट क प स घर बन न क म क 2000 आव स य भ ख ड क य जन ल रह य ड|noida",
+        "dedupe:31df5089f5a54544a361e939c081fd3f2ad28d3c48a8bd4450e694706c4bd066",
+        "dedupe:7d83627172d7dcf93d32e3fdd5e5aae42b423ab0265562479ef82846623c1511",
+        "dedupe:83facfd5a88b5c31d7f94b33d5ea4e32bf7da9eda5b7051dd8ab1304ec9a7012",
+        "dedupe:b1b017e0478413f3053599e1122623956c3978576d34246b882b56f606140bef",
+        "dedupe:36bb72bd798b8863fe838ddb3b570c71c03dd83feb7d3f9f013d453ff01a66bc",
+        "dedupe:d49370306af08e132d219347856c3896f7324d651fbe6e80872b239ef51c2530"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T06:34:27.720Z",
+      "expiresAt": "2026-12-22T06:49:27.720Z"
     }
   ]
 }
