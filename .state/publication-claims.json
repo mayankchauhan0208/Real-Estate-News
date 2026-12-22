@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T09:31:31.952Z",
+  "updatedAt": "2026-12-22T10:54:11.539Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22021,6 +22021,31 @@
       "claimedAt": "2026-12-22T09:31:27.976Z",
       "expiresAt": "2026-12-22T09:46:27.976Z",
       "finalizedAt": "2026-12-22T09:31:31.952Z"
+    },
+    {
+      "claimId": "422c9561-c81b-4ac7-8d61-2824ce9f8447",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tribuneindia.com/news/business/crietor-group-sets-its-sights-on-south-india-opens-new-avenues-for-partnerships-in-real-estate-development-2-2",
+        "title-city:crietor group sets its sights on south india opens new avenues for partnerships in real estate development|calicut",
+        "dedupe:75097110a8fb723acf27105623281f2545c4cbdedb9a5440a97aec1f4b7565a9",
+        "dedupe:2e6da554831132f89df22a37438d5980b2e7638f8199753d90e83274e64bd8ca",
+        "dedupe:771650ce9a8efebb26ad3b1f08b3ad00319810df1044b751b609294762df6dc0",
+        "dedupe:8a89ad3cb2838b6b70624e4deae1bb202078eb9bcc64f11f1698dcd91e27fff4",
+        "dedupe:fd509ddd88dd7a09c3a50441882d587971ba7ff7a03f9d56ded62014c8cd62b9",
+        "dedupe:fab51dc0f302885c91324f4c9ca99b1978b263a274e7c63ba24a171925b1d9ac"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "calicut",
+      "canonicalEventCity": "calicut",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "calicut"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T10:54:11.539Z",
+      "expiresAt": "2026-12-22T11:09:11.539Z"
     }
   ]
 }
