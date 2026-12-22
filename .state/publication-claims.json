@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T08:44:11.846Z",
+  "updatedAt": "2026-12-22T08:44:22.613Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21968,6 +21968,32 @@
       "claimedAt": "2026-12-22T08:44:09.110Z",
       "expiresAt": "2026-12-22T08:59:09.110Z",
       "finalizedAt": "2026-12-22T08:44:11.846Z"
+    },
+    {
+      "claimId": "918bccf7-7b2e-456d-9794-dc05e010f6aa",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/headway-partners-birla-estates-shipra-noida-jda",
+        "title-city:headway partners advises on rs 5 300 crore 10 17 acre birla estates and shipra group noida joint development|noida",
+        "dedupe:604edda752e13d590390ed6c70e84ed22d9c486937051964c981ff87d08290cf",
+        "dedupe:421f476d274be130586e62ce12c79d27419e48d1cd174153315dd7be8c6a9a47",
+        "dedupe:44293e376cae7f325d938e9e58ac23fc9241b67561f9b558e473371e83d4a5ad",
+        "dedupe:46793148285d9caf7eb540af7144953f65a39f60a2df574ef28ba086b36a0a1f",
+        "dedupe:headway partners advises acre birla estates shipra group noida joint development|scale:10.17-acre|noida",
+        "dedupe:c01f4fe2fa3c55003f7bc93570d307f122c1b615ddb7623ab505073d68fdeda8",
+        "dedupe:43dc087a5be0cf5d3c52e99563227608f313124610d8df55576f774bae7b6f45"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T08:44:22.613Z",
+      "expiresAt": "2026-12-22T08:59:22.613Z"
     }
   ]
 }
