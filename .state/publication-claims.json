@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T07:20:29.371Z",
+  "updatedAt": "2026-12-22T08:44:09.110Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -21942,6 +21942,31 @@
       "claimedAt": "2026-12-22T07:20:26.770Z",
       "expiresAt": "2026-12-22T07:35:26.770Z",
       "finalizedAt": "2026-12-22T07:20:29.371Z"
+    },
+    {
+      "claimId": "c3b592a9-9979-4cfc-aadb-c380f1e0b3a0",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://maharashtratimes.com/business/real-estate-news/sebi-warns-investors-to-avoid-investment-in-fractional-ownership-through-unregistered-technology-platforms/articleshow/136943277.cms",
+        "title-city:real estate एक च क च ग तवण क अन स प र ण ख त र क म स ब न आध च क ल स वध न कस न झ ल य स आमच य कड य ऊ नक|thane",
+        "dedupe:4e6d56659690113a572069ac4cbbda3bce10ba1979ccf84b333ec14e127b342f",
+        "dedupe:decefd53ce9d431937dc659fead0c79ef9cc066c0d07c1a25bee7f4b1bd012ca",
+        "dedupe:344f8065aa48a3fbaa0a16ef1948cd2ca1ef1fbb1e31100f9888d946e499a1e3",
+        "dedupe:f41fd9321a8ddcb5fd26e5e10cabbcc37d806e457dd9ef07f7df8ebca7b6ce57",
+        "dedupe:5fe379ca9ac9920c8ac87a1b3ae0229e41a0091f9142da2921fb79702b143793",
+        "dedupe:557056c83030b39c741dbbd149a683fd4d0e10a9a25b0f33139be9fd57f9457e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "thane",
+      "canonicalEventCity": "thane",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "thane"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T08:44:09.110Z",
+      "expiresAt": "2026-12-22T08:59:09.110Z"
     }
   ]
 }
