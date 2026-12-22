@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T11:40:33.195Z",
+  "updatedAt": "2026-12-22T15:14:26.857Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22098,6 +22098,31 @@
       "claimedAt": "2026-12-22T11:40:30.370Z",
       "expiresAt": "2026-12-22T11:55:30.370Z",
       "finalizedAt": "2026-12-22T11:40:33.195Z"
+    },
+    {
+      "claimId": "01058d56-2136-4d3a-9c80-9f7ba63a09e2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/hyderabad-housing-market-2026",
+        "title-city:hyderabad housing market ends 2026 with bigger homes and higher ticket sizes|hyderabad",
+        "dedupe:61d104d09dd46491b6307927ba1488195cf5bd947081d39a0372cfa192f98912",
+        "dedupe:6e31787bafea59fd9f70d97bdbb041eaf71291e6eba40133c37d05fe5f0bbf99",
+        "dedupe:161b5098270745f1a0818dab2ed08b07c95c0f781a45b8b132aab597e5fe1df2",
+        "dedupe:ac144c445440c0e6e0b8b640046475f6e64ca3c4d31ef26acf24b86b32e31ec7",
+        "dedupe:9c7bcb1c155613d01a2083f6d1d941463aa3a2de19a1e6622fae95708c4bad45",
+        "dedupe:6d5f5d76d96f9054a3266b59343b23ee4d5f26e44b7b17c2bb571c94d868823a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T15:14:26.857Z",
+      "expiresAt": "2026-12-22T15:29:26.857Z"
     }
   ]
 }
