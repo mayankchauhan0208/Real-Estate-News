@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T15:14:29.434Z",
+  "updatedAt": "2026-12-22T18:10:27.286Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22124,6 +22124,30 @@
       "claimedAt": "2026-12-22T15:14:26.857Z",
       "expiresAt": "2026-12-22T15:29:26.857Z",
       "finalizedAt": "2026-12-22T15:14:29.434Z"
+    },
+    {
+      "claimId": "18e54f5f-86b1-4f3f-8278-c97ac593c67a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://magicbricks.com/news/chitrakoot-redevelopment-plan-643-crore-rewa-airport-expansion-vindhya-highways-jymb/153728.html",
+        "title-city:chitrakoot ramayana redevelopment rs 643 crore plan cleared rewa airport gets boost|rewa",
+        "dedupe:31de263ce77761010bd08f9b98c2a61e7695710f93bb811060f5bc55d88ef4fb",
+        "dedupe:2a621b6fa621f9130ee6dd9e60dd01380af11364d5dfe7bbc48e9bb742b93f6a",
+        "dedupe:ee5c633e72365d6a07cb33b18f568cb7805858f1b5a869cd73c672a6d5104cb4",
+        "dedupe:3ba21765ca3f336f4c19284c07f0687e14cc692e10658219f02c8c315480d36f",
+        "dedupe:7e8fd513f2504e38d0350301965b0b6fd9e747cf788fc1ff1c99f4fe1971c0ce"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "rewa",
+      "canonicalEventCity": "rewa",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "rewa"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-22T18:10:27.286Z",
+      "expiresAt": "2026-12-22T18:25:27.286Z"
     }
   ]
 }
