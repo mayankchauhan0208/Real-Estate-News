@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T16:48:37.406Z",
+  "updatedAt": "2026-12-23T16:48:48.160Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22740,6 +22740,31 @@
       "claimedAt": "2026-12-23T16:48:34.362Z",
       "expiresAt": "2026-12-23T17:03:34.362Z",
       "finalizedAt": "2026-12-23T16:48:37.406Z"
+    },
+    {
+      "claimId": "bc2b4365-4c1e-4355-b302-7b2888880bd3",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndm0otq=/marks-spencer-opens-third-jaipur-store-at-pacific-mall-taking-its-india-store-count-to-86",
+        "title-city:marks and spencer opens third jaipur store at pacific mall taking its india store count to 86|jaipur",
+        "dedupe:49327702ee4c4cd6be82c2360eeeca332460e78b15a12fc8d29e9aecfa28c87a",
+        "dedupe:f03dbe578f31e410b2559627de643192d80dde48d148e0bc497642fcd9ce3a34",
+        "dedupe:0ce65c18f9e2855f112a5bf805e6a6519e53e734ce502d6f52ebdb84793eba8f",
+        "dedupe:eda28227d4169b4d15709a5fc818770f77c05c85b7a6b7b400213db18ed06557",
+        "dedupe:1c6fb798a3b3ed72512af5bed203c3450f12ae66f9d81e0857eef91162e0e4d7",
+        "dedupe:4fc3f341f98d43ec527437b2a15063541accb44bb10c5c87eec97a64c5e3f303"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "jaipur",
+      "canonicalEventCity": "jaipur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "jaipur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T16:48:48.160Z",
+      "expiresAt": "2026-12-23T17:03:48.160Z"
     }
   ]
 }
