@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: normal-ingestion-watchdog
@@ -30,18 +29,3 @@ jobs:
             "repos/${GITHUB_REPOSITORY}/dispatches" \
             -f event_type=hourly-news-ingestion \
             -f 'client_payload[origin]=normal-ingestion-watchdog'
-
-  # Opens one GitHub issue, assigned to the owner, when ingestion or publishing
-  # stops, and closes it on recovery. It never touches the news API.
-  publishing-health:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-      - name: Check heartbeat and last published article
-        continue-on-error: true
-        run: node tools/publishing-health-check.mjs
-        env:
-          GITHUB_TOKEN: ${{ github.token }}

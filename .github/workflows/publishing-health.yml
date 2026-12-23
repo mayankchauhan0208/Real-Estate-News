@@ -1,0 +1,34 @@
+name: Publishing Health
+
+# Opens one GitHub issue, assigned to the owner, when ingestion or publishing
+# stops, and closes it on recovery. It never touches the news API.
+on:
+  # The pusher is triggered every few minutes, so problems surface quickly.
+  # GitHub often delays schedules by hours; that is only the fallback.
+  workflow_run:
+    workflows: ["News API Pusher"]
+    types: [completed]
+  schedule:
+    - cron: "26 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: publishing-health
+  cancel-in-progress: false
+
+jobs:
+  publishing-health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check heartbeat and last published article
+        run: node tools/publishing-health-check.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

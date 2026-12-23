@@ -4,7 +4,7 @@ Fetches real estate and business news every hour with GitHub Actions, removes du
 
 ## How it works
 
-- GitHub Actions admits one full run of `.github/workflows/news-pusher.yml` per hour. `normal-ingestion-watchdog.yml` recovers missed runs and opens a GitHub issue if ingestion or publishing stops.
+- GitHub Actions admits one full run of `.github/workflows/news-pusher.yml` per hour. `normal-ingestion-watchdog.yml` recovers missed runs. `publishing-health.yml` opens a GitHub issue if ingestion or publishing stops.
 - The script uses only the built-in strict source list. GitHub secrets cannot add broad/old source links.
 - RSS feeds are parsed directly.
 - Normal webpage/category pages are scraped for article links, then each article page is checked for description and thumbnail metadata.
