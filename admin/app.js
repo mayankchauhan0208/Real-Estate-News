@@ -1,10 +1,6 @@
 let state = null;
 let staticMode = false;
 let sourceVisibleLimit = 258;
-const staticAdminLogin = {
-  username: "9992713289",
-  passwordHash: "fd8c443bc86313672c1eb071a05a436101eae60ca7bdc6436bab43865332d12f"
-};
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
@@ -111,8 +107,12 @@ async function initAdmin() {
     const username = $("#adminLoginId")?.value.trim() || "";
     const password = $("#adminLoginPassword")?.value || "";
     const message = $("#loginMessage");
-    const hash = await sha256(password);
-    if (username === staticAdminLogin.username && hash === staticAdminLogin.passwordHash) {
+    const login = await loadStaticLogin();
+    if (!login) {
+      if (message) message.textContent = "Login is not set up yet. Run npm run admin:set-password, then commit admin/login.json.";
+      return;
+    }
+    if (username === login.username && await hashPassword(password, login) === login.hash) {
       sessionStorage.setItem("brokketAdminAuthed", "true");
       if (loginGate) loginGate.hidden = true;
       if (appShell) appShell.hidden = false;
@@ -123,11 +123,24 @@ async function initAdmin() {
   });
 }
 
-async function sha256(value) {
-  const data = new TextEncoder().encode(value);
-  const digest = await crypto.subtle.digest("SHA-256", data);
-  return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+// This gate only hides the page. Everything it shows is already public in the
+// repository, so never rely on it to protect private data.
+async function loadStaticLogin() {
+  try {
+    const response = await fetch("./login.json", { cache: "no-store" });
+    return response.ok ? await response.json() : null;
+  } catch {
+    return null;
+  }
 }
+
+async function hashPassword(password, { salt, iterations }) {
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: encoder.encode(salt), iterations }, key, 256);
+  return [...new Uint8Array(bits)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
 async function loadState() {
   const isStaticHost = window.location.protocol === "file:" || /github\.io$/i.test(window.location.hostname);
   try {

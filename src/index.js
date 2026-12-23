@@ -1,3 +1,6 @@
+import { createArticleCache } from "./article-cache.js";
+import { createStoryMatcher } from "./story-match.js";
+import { reviewWithAi } from "./ai-review.js";
 import crypto from "node:crypto";
 import { execFile as execFileCallback } from "node:child_process";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
@@ -17,6 +20,7 @@ import {
   cycleProgress,
   readJson,
   releaseSchedulerLock,
+  getPendingSources,
   selectShard,
   startOrResumeCycle,
   writeJsonAtomic
@@ -2634,7 +2638,9 @@ function isRetryableSourceError(error) {
   const message = String(error?.message || error || "");
   if (/\bHTTP\s+(400|401|404|405|406|410|415|422)\b/i.test(message)) return false;
   if (/unsupported|malformed|invalid\s+(url|endpoint)|permanent/i.test(message)) return false;
-  return /\bHTTP\s+(408|425|429|5\d\d)\b|timeout|timed?\s*out|fetch failed|network|reset|econn|tls|socket|aborted/i.test(message);
+  // 429 means "slow down": asking again at once only prolongs the block.
+  if (/\bHTTP\s+429\b/i.test(message)) return false;
+  return /\bHTTP\s+(408|425|5\d\d)\b|timeout|timed?\s*out|fetch failed|network|reset|econn|tls|socket|aborted/i.test(message);
 }
 
 function getDefaultLookbackDays() {
@@ -4380,6 +4386,11 @@ function hasNewsArticlePageLink(article) {
 function isNonArticlePortalPage(article) {
   const title = String(article.title || "").trim();
   const url = String(article.newsLink || article.url || "");
+  // Developer brochure pages, such as /residential/mumbai-properties/<project>/.
+  if (/\/residential\/[a-z-]+-properties\/[^/?#]+\/?(?:[?#]|$)/i.test(url)) return true;
+
+  // Fixed "about this organisation" pages carry a page date but are never news.
+  if (/\/(?:history|about(?:-us)?|introduction|objectives?|organi[sz]ation(?:-structure)?|functions|contact(?:-us)?|vision(?:-(?:and-)?mission)?|disclaimer|privacy-policy|faqs?)\/?(?:[?#]|$)/i.test(url)) return true;
   const titleAndUrl = `${title} ${url}`;
   const portalTitle = /\b(?:status|search results?|lookup|data correction|project extension|registration status|online application|application forms?|dashboard|login|sign in|navigation|home page|category index|notice board)\b/i.test(title);
   const portalPath = /\/(?:home|login|signin|dashboard|search|lookup|datacorrection|projectextension|registrationstatus|projectregistrationstatus)(?:[/?#]|$)/i.test(url);
@@ -6479,6 +6490,8 @@ function hasForeignPropertyEvent(article) {
   const eventText = `${getArticlePrimaryText(article)} ${getArticleUrlText(article)}`;
   const foreignLocation = /\b(?:dubai|ras al khaimah|united arab emirates|uae|sydney|australia|london|singapore)\b/i.test(eventText);
   const propertyEvent = /\b(?:property|real estate|realty|residential|commercial|developer|housing|apartment|land parcel|township)\b/i.test(eventText);
+  // A headline set in the UAE or priced in dirhams is foreign on its own.
+  if (/\b(?:ras al khaimah|abu dhabi|sharjah|aed\s?[\d.,]+)\b/i.test(article.title || "")) return true;
   return foreignLocation && propertyEvent;
 }
 
@@ -6913,6 +6926,18 @@ function getWholeWordRegex(keyword, flags = "i") {
   return wholeWordRegexCache.get(cacheKey);
 }
 
+// Names that contain a city alias but say nothing about where an event is:
+// people (Anuj Puri of Anarock) and institutions (Bank of Baroda).
+const nonLocationNames = /\b(?:bank of baroda|baroda bnp paribas|anuj puri|hardeep (?:singh )?puri|aishwarya rai|vivek anand oberoi|anand mahindra|anand piramal|anand vihar)\b/g;
+let lastMaskedName = { input: "", output: "" };
+
+function maskNonLocationNames(normalized) {
+  if (lastMaskedName.input !== normalized) {
+    lastMaskedName = { input: normalized, output: normalized.replace(nonLocationNames, " ") };
+  }
+  return lastMaskedName.output;
+}
+
 function countKeywordMentions(value, keywords) {
   const normalized = value.toLowerCase();
   let byText = keywordMentionCache.get(keywords);
@@ -6927,7 +6952,7 @@ function countKeywordMentions(value, keywords) {
       const nativeKeyword = keyword.toLowerCase();
       return count + (normalized.split(nativeKeyword).length - 1);
     }
-    const matches = normalized.match(getWholeWordRegex(keyword, "gi"));
+    const matches = maskNonLocationNames(normalized).match(getWholeWordRegex(keyword, "gi"));
 
     return count + (matches?.length || 0);
   }, 0);
@@ -6949,7 +6974,7 @@ function hasWholeWordKeyword(value, keywords) {
     if (/[^\u0000-\u007f]/u.test(keyword)) {
       return normalized.includes(keyword.toLowerCase());
     }
-    return getWholeWordRegex(keyword).test(normalized);
+    return getWholeWordRegex(keyword).test(maskNonLocationNames(normalized));
   });
   if (byText.size >= keywordTextCacheLimit) byText.clear();
   byText.set(normalized, result);
@@ -7570,6 +7595,11 @@ function isNegativeNews(article) {
   const primaryAndUrl = `${primaryText} ${urlText}`;
 
   if (/\b(?:buyer disconnect|weakening buyer appetite|unsold inventory|swelling inventory|rising inventory|demand slows?|slowing demand)\b/i.test(`${primaryText} ${bodyText}`)) {
+    return true;
+  }
+
+  // Raids, searches and financial-crime probes are never promotional news.
+  if (/\b(?:ed|enforcement directorate|cbi|income tax department)\b.{0,40}\b(?:search(?:es|ed)?|raid(?:s|ed)?|attach(?:es|ed)|probes?|summons?)\b|\bfema\b.{0,30}\b(?:probe|investigation|violations?)\b|\bmoney laundering\b/i.test(primaryText)) {
     return true;
   }
 
@@ -8268,7 +8298,7 @@ async function fetchHtml(sourceUrl, options = {}) {
     } catch (error) {
       lastError = error;
 
-      if (options.signal?.aborted || isMissingPaginatedPageError(error)) {
+      if (options.signal?.aborted || isMissingPaginatedPageError(error) || /^HTTP (?:401|403|404|410|429)$/.test(error.message)) {
         throw error;
       }
 
@@ -8788,9 +8818,32 @@ function extractMetadataImage($, fallback = {}) {
   );
 }
 
+const articleCache = createArticleCache({ file: env("ARTICLE_CACHE_PATH") });
+const articleHostRefusals = new Map();
+const MAX_ARTICLE_HOST_REFUSALS = 5;
+
+function articleHost(articleUrl) {
+  try { return new URL(articleUrl).hostname.replace(/^www\./, ""); } catch { return ""; }
+}
+
 async function fetchArticleMetadata(articleUrl, fallback = {}, options = {}) {
+  const cacheKey = `${normalizeArticleUrlForDedupe(articleUrl)}|${fallback.title || ""}`;
+  const cached = articleCache.get(cacheKey);
+  if (cached) return cached;
+  const metadata = await readArticleMetadata(articleUrl, fallback, options);
+  if (metadata.fullArticleRead === true) articleCache.set(cacheKey, metadata);
+  return metadata;
+}
+
+async function readArticleMetadata(articleUrl, fallback = {}, options = {}) {
+  const host = articleHost(articleUrl);
   try {
+    // A site that keeps refusing us is left alone for the rest of the run.
+    if ((articleHostRefusals.get(host) || 0) >= MAX_ARTICLE_HOST_REFUSALS) {
+      throw new Error("site is refusing article pages; skipped for this run");
+    }
     const html = await fetchArticleHtml(articleUrl, options);
+    articleHostRefusals.delete(host);
     const $ = cheerio.load(html);
     // extractArticleText deliberately removes scripts/navigation from its
     // Cheerio document. Preserve structured metadata before that destructive
@@ -8827,6 +8880,7 @@ async function fetchArticleMetadata(articleUrl, fallback = {}, options = {}) {
       articleReadError: articleText.trim().length >= 200 ? "" : "article page returned insufficient readable text"
     };
   } catch (error) {
+    if (/^HTTP (?:403|429)$/.test(error?.message)) articleHostRefusals.set(host, (articleHostRefusals.get(host) || 0) + 1);
     return {
       ...fallback,
       publicationDateExtractionMethod: fallback.publishedAt ? "listing-date-fallback" : "unknown",
@@ -11346,38 +11400,47 @@ async function fetchSourceBatch(sourceList, options = {}) {
 export async function prepareResumableSourceCycle(sourceUrls) {
   const statePath = path.join(stateDir, "source-monitor-checkpoint.json");
   const snapshotPath = path.join(stateDir, "source-monitor-cycle.json");
-  const cycleId = env("SOURCE_CYCLE_ID", `source-cycle-${new Date().toISOString().slice(0, 10)}`);
+  const cycleId = env("SOURCE_CYCLE_ID", `source-cycle-${new Date().toISOString().replace(/[:.]/g, "-")}`);
   const shardSize = getPositiveIntegerEnv("SOURCE_SHARD_SIZE", 50);
   const configuredSnapshot = buildCycleSnapshot(sourceUrls.map((url) => ({ url })), cycleId);
   const savedSnapshot = await readJson(snapshotPath, null);
   const savedState = await readJson(statePath, createSchedulerState());
+  savedState.restingEnabled = getBooleanEnv("SOURCE_RESTING_ENABLED", false);
   const sameUniverse = savedSnapshot?.universeFingerprint === configuredSnapshot.universeFingerprint &&
     savedSnapshot?.sources?.length === configuredSnapshot.sources.length &&
     savedSnapshot.sources.every((source, index) => source.sourceId === configuredSnapshot.sources[index]?.sourceId);
   const previousCycleIncomplete = savedSnapshot &&
     savedState.activeCycle?.cycleId === savedSnapshot.cycleId &&
-    (savedState.activeCycle.completedSourceIds?.length || 0) < savedSnapshot.sources.length;
+    getPendingSources(savedState, savedSnapshot).length > 0;
   // A date boundary or source-list maintenance must never discard the tail
   // of an unfinished universe. Retain the cycle identity and let the
   // scheduler migrate completed source IDs into the updated snapshot.
   let snapshot = previousCycleIncomplete
     ? (sameUniverse ? savedSnapshot : { ...configuredSnapshot, cycleId: savedSnapshot.cycleId, createdAt: savedSnapshot.createdAt })
     : configuredSnapshot;
-  let state = startOrResumeCycle(savedState, snapshot);
-  if (state.activeCycle?.completedSourceIds?.length >= snapshot.sources.length && snapshot.sources.length > 0) {
-    const completedCycles = [...(state.completedCycles || []), {
-      cycleId: state.activeCycle.cycleId,
-      completedAt: state.activeCycle.lastCheckpointAt || new Date().toISOString(),
-      sources: state.activeCycle.completedSourceIds.length
+  const finishedCycle = !previousCycleIncomplete && savedState.activeCycle?.completedSourceIds?.length ? savedState.activeCycle : null;
+  if (finishedCycle) {
+    savedState.completedCycles = [...(savedState.completedCycles || []), {
+      cycleId: finishedCycle.cycleId,
+      completedAt: finishedCycle.lastCheckpointAt || new Date().toISOString(),
+      sources: finishedCycle.completedSourceIds.length
     }].slice(-12);
-    const nextCycleId = `${cycleId}-${completedCycles.length + 1}`;
-    snapshot = { ...configuredSnapshot, cycleId: nextCycleId, createdAt: new Date().toISOString() };
-    state = startOrResumeCycle({ ...state, completedCycles }, snapshot);
+    // A fixed SOURCE_CYCLE_ID must still yield a fresh cycle once finished.
+    if (finishedCycle.cycleId === cycleId) snapshot = { ...configuredSnapshot, cycleId: `${cycleId}-${Date.now()}` };
   }
+  const state = startOrResumeCycle(savedState, snapshot);
   state.shardSize = shardSize;
   await writeJsonAtomic(snapshotPath, snapshot);
   await writeJsonAtomic(statePath, state);
   return { statePath, snapshotPath, snapshot, state, shardSize };
+}
+
+// A source whose every article page is refused or empty cannot publish, even
+// though its listing loads. Treat it as failing so it is retried less often.
+function hasOnlyUnreadableArticles(articles = []) {
+  return Array.isArray(articles) && articles.length >= 3 && articles.every((article) =>
+    article.articleReadAttempted === true && article.fullArticleRead !== true &&
+    article.officialDocumentRead !== true && article.authoritativeContent !== true);
 }
 
 async function checkpointResumableSourceShard(context, shard, sourceResults) {
@@ -11387,7 +11450,7 @@ async function checkpointResumableSourceShard(context, shard, sourceResults) {
     // checkpoint identity by normalized URL so a completed source can never
     // create a state.sources.undefined record.
     sourceId: shard.sources.find((source) => normalizeSourceUrl(source.url) === normalizeSourceUrl(result.source))?.sourceId,
-    status: result.status || (result.error ? (/timed?\s*out|timeout/i.test(result.error) ? "TIMEOUT" : "TRANSPORT_FAILURE") : result.articles.length ? "SUCCESS_NO_CANDIDATE" : "NO_DISCOVERY"),
+    status: hasOnlyUnreadableArticles(result.articles) ? "ARTICLES_UNREADABLE" : result.status || (result.error ? (/timed?\s*out|timeout/i.test(result.error) ? "TIMEOUT" : "TRANSPORT_FAILURE") : result.articles.length ? "SUCCESS_NO_CANDIDATE" : "NO_DISCOVERY"),
     failureReason: result.error || ""
   })).filter((outcome) => outcome.sourceId);
   completeShard(context.state, shard, outcomes);
@@ -11428,6 +11491,19 @@ async function persistCycleSourceResults(cycleId, sourceResults, context) {
     sourceResults: Object.fromEntries(sourceResults.entries()),
     note: "Cycle-scoped source/article evidence; publication decisions are written by the normal run report after filtering."
   });
+}
+
+async function getAiVerdict(article) {
+  const apiKey = env("ANTHROPIC_API_KEY");
+  if (!apiKey) return { publish: true };
+  const cacheKey = `ai|${normalizeArticleUrlForDedupe(article.newsLink)}|${article.cityCode}`;
+  const saved = articleCache.get(cacheKey);
+  if (saved) return saved;
+  const verdict = await reviewWithAi(article, { apiKey });
+  // Longer than the 20-day news window, so no article is paid for twice.
+  if (verdict.checked) articleCache.set(cacheKey, verdict, 24 * 21);
+  else console.warn(`AI check unavailable, normal rules used: ${verdict.error}`);
+  return verdict;
 }
 
 async function main() {
@@ -11654,6 +11730,11 @@ async function main() {
         : undefined
     });
   }
+  articleCache.save();
+  console.log(`Article cache: ${articleCache.stats.hits} reused, ${articleCache.stats.misses} downloaded.`);
+  if (resumableContext) {
+    console.log(`Source health: ${cycleProgress(resumableContext.state, resumableContext.snapshot).restingSources} failing or empty sources resting until their next check.`);
+  }
   await runTelemetry.emit("RUN_STAGE", { stage: "source-fetch-complete", completedSources: sourceResults.length });
 
   const sourceHealth = sourceResults.map((result) => ({
@@ -11798,8 +11879,27 @@ async function main() {
     } city-specific articles.`
   );
 
+  const publishedClaims = resendBackfill ? [] : (await readJson(path.join(stateDir, "publication-claims.json"), { claims: [] })).claims || [];
+  const storyMatcher = createStoryMatcher(publishedClaims);
+
   for (const article of articlesToPush) {
+    const story = { title: article.title, city: article.cityCode, at: Date.now() };
+    const repeated = storyMatcher.find(story);
+    if (repeated) {
+      missedNewsCandidates.push({ article, reasons: [`filter 20: same story already published ("${repeated.title}")`] });
+      console.log(`Skipped repeat story (${article.cityCode}): ${article.title} | already published: ${repeated.title}`);
+      continue;
+    }
+
+    const verdict = await getAiVerdict(article);
+    if (!verdict.publish) {
+      missedNewsCandidates.push({ article, reasons: [`filter 21: AI check rejected article (${verdict.reason})`] });
+      console.log(`AI check rejected (${article.cityCode}): ${article.title} | ${verdict.reason}`);
+      continue;
+    }
+
     if (shouldDryRun()) {
+      storyMatcher.add(story);
       console.log(
         `Dry run candidate (${article.cityCode}): ${article.title} | ${article.newsLink}`
       );
@@ -11858,6 +11958,7 @@ async function main() {
       for (const id of articleDedupeIds(article)) sentIds.add(id);
       await writeSentIds(sentIds);
       const result = publication.result;
+      storyMatcher.add(story);
       postedArticles.push(reportArticle(article, { finalState: "PUBLISHED", publishAttempt: "attempted", publishResult: `HTTP_${result.status}` }));
       console.log(
         `Pushed (${result.status}, ${article.cityCode}): ${article.title} | API response: ${
@@ -11876,6 +11977,7 @@ async function main() {
     }
   }
 
+  articleCache.save();
   if (!shouldDryRun()) {
     await writeSentIds(sentIds);
   }
@@ -11938,6 +12040,7 @@ async function main() {
           startPosition: resumableContext.state.activeCycle?.cyclePositionStart || 0,
           endPosition: resumableContext.state.activeCycle?.cyclePositionEnd || resumableContext.state.activeCycle?.completedSourceIds?.length || 0,
           sourcesAccounted: resumableContext.state.activeCycle?.completedSourceIds?.length || 0,
+          restingSources: cycleProgress(resumableContext.state, resumableContext.snapshot).restingSources,
           sourcesRemaining: cycleProgress(resumableContext.state, resumableContext.snapshot).remainingThisCycle,
           cycleCompleted: cycleProgress(resumableContext.state, resumableContext.snapshot).remainingThisCycle === 0,
           lastCheckpointAt: resumableContext.state.activeCycle?.lastCheckpointAt || null
@@ -12053,7 +12156,9 @@ export {
   backfillStreamArticleKey,
   buildRegionalMetrics,
   responseCookieHeader,
-  isUpReraPostbackListingPage
+  isUpReraPostbackListingPage,
+  isRetryableSourceError,
+  hasOnlyUnreadableArticles
 };
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

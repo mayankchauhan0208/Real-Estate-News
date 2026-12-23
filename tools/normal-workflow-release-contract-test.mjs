@@ -87,14 +87,15 @@ for (const variable of ["APP_API_URL", "APP_API_KEY", "APP_LIST_API_URL", "APP_L
   const line = fetchStep.split(/\r?\n/).find((candidate) => candidate.trimStart().startsWith(`${variable}:`));
   assert.ok(line, `${variable} must be configured`);
   if (variable === "APP_API_KEY" || variable === "APP_LIST_API_KEY") {
-    assert.match(line, /""/, `${variable} must remain empty for the verified tokenless API contract`);
-  } else {
-  assert.match(line, /github\.event_name != 'workflow_dispatch'.*github\.event\.inputs\.mode == 'PRODUCTION'/, `${variable} must be withheld from manual dry runs`);
+    assert.match(line, /secrets\.APP_API_KEY/, `${variable} must come from repository secrets, never from the public workflow`);
   }
+  assert.match(line, /github\.event_name != 'workflow_dispatch'.*github\.event\.inputs\.mode == 'PRODUCTION'/, `${variable} must be withheld from manual dry runs`);
 }
 
 const protectedStateGate = "if: ${{ always() && (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION') }}";
 assert.equal((workflow.match(new RegExp(protectedStateGate.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g")) || []).length, 2);
 assert.match(workflow, /- name: Upload run report\s*\r?\n\s+if: always\(\)/);
+
+assert.match(workflow, /ref: \$\{\{ github\.event_name == 'workflow_dispatch' && github\.event\.inputs\.mode == 'DRY_RUN' && github\.ref \|\| github\.event\.repository\.default_branch \}\}/, "only a dry run may use another branch; production always runs main");
 
 console.log("NORMAL_WORKFLOW_RELEASE_CONTRACT=PASS");

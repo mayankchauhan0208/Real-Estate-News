@@ -13,6 +13,7 @@ const rootDir = path.resolve(__dirname, "..");
 const adminDir = path.join(rootDir, "admin");
 const settingsPath = path.join(rootDir, "config", "admin-settings.json");
 const reportsDir = path.join(rootDir, "reports", "runs");
+const publicationClaimsPath = path.join(rootDir, ".state", "publication-claims.json");
 const indexPath = path.join(rootDir, "src", "index.js");
 
 loadLocalEnv();
@@ -55,14 +56,28 @@ function loadLocalEnv() {
 
 function getAdminAuthConfig() {
   const enabled = !["0", "false", "off", "no"].includes(String(process.env.ADMIN_AUTH || "true").trim().toLowerCase());
-  const username = String(process.env.ADMIN_USERNAME || "9992713289");
-  const password = String(process.env.ADMIN_PASSWORD || "Brokket@12345");
+  const username = String(process.env.ADMIN_USERNAME || "").trim();
+  const password = String(process.env.ADMIN_PASSWORD || "");
   return {
     enabled,
     username,
-    password,
-    usingDefaultPassword: !process.env.ADMIN_PASSWORD
+    password
   };
+}
+
+// SHA-256 of passwords that were once committed to this public repository.
+const leakedPasswordHashes = new Set([
+  "5775b7c355a2192c7c4d26a922d8a7cac141290e53dc601d35333de7a47b1cec",
+  "fd8c443bc86313672c1eb071a05a436101eae60ca7bdc6436bab43865332d12f"
+]);
+
+function getAdminAuthProblem(auth) {
+  if (!auth.enabled) return "";
+  if (!auth.username || !auth.password) return "Admin login is not set up.";
+  if (leakedPasswordHashes.has(crypto.createHash("sha256").update(auth.password).digest("hex"))) {
+    return "This admin password was published in the repository and can no longer be used.";
+  }
+  return "";
 }
 
 function isAuthorized(request) {
@@ -286,7 +301,7 @@ async function getDashboardState() {
   const settings = await ensureSettings();
   const reports = await getReportRows();
   const sources = await getSourceRows(settings);
-  const latestSourceHealth = new Map((reports[0]?.sourceHealth || []).map((row) => [normalizeSourceUrl(row.source), row]));
+  const latestSourceHealth = new Map((pickLatestRunReport(reports)?.sourceHealth || []).map((row) => [normalizeSourceUrl(row.source), row]));
   const sourcesWithHealth = sources.map((source) => {
     const health = latestSourceHealth.get(normalizeSourceUrl(source.url));
     return {
@@ -300,7 +315,7 @@ async function getDashboardState() {
   });
   const cityRows = getCityRows(settings, sourcesWithHealth);
   const liveCities = cityRows.filter((city) => city.enabled);
-  const postedNews = collectPostedNews(reports, settings);
+  const postedNews = buildPostedNews(collectPostedNews(reports, settings), await readPublicationClaims(), settings);
   const candidateNews = collectCandidateNews(reports);
   const needsReviewNews = collectNeedsReviewNews(reports);
 
@@ -332,7 +347,7 @@ async function getDashboardState() {
     postedNews,
     candidateNews,
     needsReviewNews,
-    pushedByDate: summarizePushedByDate(reports),
+    pushedByDate: summarizePushedByDate(postedNews),
     dryRun: getDryRunState()
   };
 }
@@ -342,7 +357,7 @@ function buildReadiness(settings, sources, cityRows, reports) {
   const duplicateUrls = countDuplicateUrls(sources);
   const enabledSources = sources.filter((source) => source.enabled);
   const hasDryRunReport = reports.some((report) => report.dryRun);
-  const latestReport = reports[0] || null;
+  const latestReport = pickLatestRunReport(reports);
   const checks = [
     {
       key: "api-safe",
@@ -564,17 +579,15 @@ function sumObjectValues(value) {
   return Object.values(value || {}).reduce((sum, count) => sum + Number(count || 0), 0);
 }
 
-function summarizePushedByDate(reports) {
+function summarizePushedByDate(postedNews) {
   const byDate = new Map();
-  for (const report of reports) {
-    for (const item of report.posted || []) {
-      const date = String(item.publishedAt || report.generatedAt || "").slice(0, 10) || "unknown";
-      const row = byDate.get(date) || { date, count: 0, cityCounts: {} };
-      row.count += 1;
-      const city = item.cityCode || "unknown";
-      row.cityCounts[city] = (row.cityCounts[city] || 0) + 1;
-      byDate.set(date, row);
-    }
+  for (const item of postedNews) {
+    const date = String(item.publishedAt || item.reportGeneratedAt || "").slice(0, 10) || "unknown";
+    const row = byDate.get(date) || { date, count: 0, cityCounts: {} };
+    row.count += 1;
+    const city = item.cityCode || "unknown";
+    row.cityCounts[city] = (row.cityCounts[city] || 0) + 1;
+    byDate.set(date, row);
   }
   return [...byDate.values()].sort((a, b) => b.date.localeCompare(a.date));
 }
@@ -675,6 +688,50 @@ function collectPostedNews(reports, settings = {}) {
     .sort((a, b) => new Date(b.publishedAt || b.reportGeneratedAt || 0) - new Date(a.publishedAt || a.reportGeneratedAt || 0));
 }
 
+// Progress and partial-cycle files share this folder but hold no results, and
+// are often newer than the real report. Only a full run report counts.
+function pickLatestRunReport(reports = []) {
+  return reports.find((report) => String(report.name || "").startsWith("news-run-")) || null;
+}
+
+async function readPublicationClaims() {
+  try {
+    const parsed = JSON.parse(await fs.readFile(publicationClaimsPath, "utf8"));
+    return Array.isArray(parsed.claims) ? parsed.claims : [];
+  } catch {
+    return [];
+  }
+}
+
+// Hosted runs keep only their own report, so published history comes from the
+// durable claims file. Report rows win because they hold full article details.
+function buildPostedNews(reportRows, claims, settings = {}) {
+  const urlKey = (value) => normalizeSourceUrl(value).replace(/^https?:\/\/(?:www\.)?/, "");
+  const rowKey = (row) => `${row.cityCode || ""}|${urlKey(row.newsLink || row.url || "")}`;
+  const seen = new Set(reportRows.map(rowKey));
+  const disabled = new Set(settings.disabledNewsKeys || []);
+  const rows = [...reportRows];
+  for (const claim of claims) {
+    if (claim.status !== "PUBLISHED") continue;
+    const keys = claim.identityKeys || [];
+    const newsLink = (keys.find((key) => key.startsWith("url:")) || "").slice(4);
+    if (!newsLink) continue;
+    const title = (keys.find((key) => key.startsWith("title-city:")) || "").slice(11).replace(/\|[^|]*$/, "");
+    const row = {
+      title: title ? title[0].toUpperCase() + title.slice(1) : newsLink,
+      newsLink,
+      cityCode: claim.publishedCity || claim.city?.[0] || "",
+      postedBy: newsLink.split("/")[2] || "",
+      publishedAt: claim.finalizedAt || claim.claimedAt || "",
+      sourceKind: "posted"
+    };
+    if (seen.has(rowKey(row))) continue;
+    seen.add(rowKey(row));
+    rows.push({ ...row, uiStatus: disabled.has(newsKey(row)) ? "Inactive" : "Published" });
+  }
+  return rows.sort((a, b) => new Date(b.publishedAt || b.reportGeneratedAt || 0) - new Date(a.publishedAt || a.reportGeneratedAt || 0));
+}
+
 function newsKey(item = {}) {
   return [item.cityCode || "", normalizeSourceUrl(item.newsLink || item.url || "")].join("|");
 }
@@ -685,7 +742,7 @@ function normalizeStringList(value, fallback = []) {
 }
 
 function collectCandidateNews(reports) {
-  const latestReport = reports[0];
+  const latestReport = pickLatestRunReport(reports);
   if (!latestReport) return [];
   return (latestReport.candidates || [])
     .filter(isAdminVisibleCandidate)
@@ -699,9 +756,13 @@ function collectCandidateNews(reports) {
 }
 
 function collectNeedsReviewNews(reports) {
-  const latestReport = reports[0];
+  const latestReport = pickLatestRunReport(reports);
   if (!latestReport) return [];
+  // More than two failed rules besides "review" means clear junk, not a
+  // borderline story worth an editor's time.
+  const failedRules = (item) => (item.reasons || []).filter((reason) => !reason.startsWith("review:")).length;
   return (latestReport.needsReviewArticles || [])
+    .filter((item) => failedRules(item) <= 2)
     .map((item) => ({
       ...(item.article || {}),
       reasons: item.reasons || [],
@@ -998,9 +1059,15 @@ async function routeApi(request, response, url) {
   }
 }
 
-export { getDashboardState };
+export { getDashboardState, getAdminAuthProblem, buildPostedNews, collectNeedsReviewNews, pickLatestRunReport };
 
 function startAdminServer() {
+  const authProblem = getAdminAuthProblem(adminAuth);
+  if (authProblem) {
+    console.error(`${authProblem} Run "npm run admin:set-password", then start the admin again.`);
+    process.exitCode = 1;
+    return;
+  }
   const server = http.createServer(async (request, response) => {
     if (!requireAdminAuth(request, response)) return;
     const url = new URL(request.url, `http://${request.headers.host || "localhost"}`);
@@ -1011,11 +1078,10 @@ function startAdminServer() {
     await serveStatic(response, url.pathname);
   });
 
-  server.listen(port, () => {
+  server.listen(port, "127.0.0.1", () => {
     console.log(`News admin running at http://localhost:${port}`);
     if (adminAuth.enabled) {
       console.log(`Admin login enabled. Username: ${adminAuth.username}`);
-      if (adminAuth.usingDefaultPassword) console.log("Using default admin password. Set ADMIN_PASSWORD in .env before serious use.");
     } else {
       console.log("Admin login disabled by ADMIN_AUTH=false.");
     }

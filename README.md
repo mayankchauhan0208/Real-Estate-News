@@ -1,10 +1,10 @@
 # News API Pusher
 
-Fetches real estate and business news every 30 minutes with GitHub Actions, removes duplicates, and sends only new articles to your Brokket API.
+Fetches real estate and business news every hour with GitHub Actions, removes duplicates, and sends only new articles to your Brokket API.
 
 ## How it works
 
-- GitHub Actions runs `.github/workflows/news-pusher.yml` every 30 minutes at minutes 10 and 40.
+- GitHub Actions admits one full run of `.github/workflows/news-pusher.yml` per hour. `normal-ingestion-watchdog.yml` recovers missed runs and opens a GitHub issue if ingestion or publishing stops.
 - The script uses only the built-in strict source list. GitHub secrets cannot add broad/old source links.
 - RSS feeds are parsed directly.
 - Normal webpage/category pages are scraped for article links, then each article page is checked for description and thumbnail metadata.
@@ -32,18 +32,13 @@ Run the local admin panel when you want to review sources, city toggles, dry-run
 npm run admin
 ```
 
-Open `http://localhost:3000`. The local admin is password protected by default:
-
-- Username: `admin`
-- Password: `brokket-admin`
-
-Change these in `.env` before serious use:
+Open `http://localhost:3000`. The local admin has no default login and only listens on your own computer. Set your login first:
 
 ```bash
-ADMIN_USERNAME=your-user
-ADMIN_PASSWORD=your-strong-password
-ADMIN_AUTH=true
+npm run admin:set-password
 ```
+
+This writes `.env` (never committed) for the local admin and `admin/login.json` (a salted hash) for the hosted page. Commit `admin/login.json` to enable the hosted login. The hosted login only hides the page; its data is public while this repository is public.
 
 Set `ADMIN_AUTH=false` only for temporary local testing. See `ADMIN_GUIDE.md` for the safe operating checklist.
 
@@ -68,7 +63,9 @@ Create a new GitHub repo for this folder, then add these repository secrets:
 
 - `APP_API_URL`: Optional override for the default PropertyMaster create endpoint, `https://api.propertymaster.com/api/news`.
 - `APP_LIST_API_URL`: Optional override for the default PropertyMaster history endpoint, `https://api.propertymaster.com/api/news/list`.
-- `APP_API_KEY`: Optional API key or token. The verified PropertyMaster create/history contract does not require one.
+- `APP_API_KEY`: API key or token, sent with every live run once this secret exists. Without it, requests are sent with no key.
+- `APP_LIST_API_KEY`: Optional separate key for the history endpoint. Defaults to `APP_API_KEY`.
+
 Optional repository variable:
 
 - `MAX_ITEMS_PER_RUN`: Default is `80`.
@@ -126,6 +123,14 @@ For the June 25 cleanup run, use:
 
 The backfill still uses the same strict positive real-estate filters.
 
+## Fetching rules
+
+- Every active source is checked in each run. A source that fails three times in a row rests for 2, 6, 18, then 24 hours; one success brings it back. A source that loads but stays empty six times is checked every 6 hours.
+- Article pages are remembered for 24 hours, so each run downloads only new ones.
+- A site that refuses five article pages (HTTP 403 or 429) is left alone for the rest of the run.
+- The same story from another publisher in the same city is skipped for 10 days (`filter 20`).
+- Optional AI check: add the `ANTHROPIC_API_KEY` secret and each article that passes every rule gets one last check for topic, city and tone (`filter 21`). If the service is down, the normal rules decide.
+
 ## API payload
 
 The script sends one POST per article:
@@ -150,7 +155,7 @@ If `APP_API_KEY` is provided, the script also sends:
 Authorization: Bearer YOUR_APP_API_KEY
 ```
 
-Supported API city codes are `gurugram` and `faridabad`. The script reads the headline, description, article page text, and URL before deciding whether to post. It only sends positive real-estate, infrastructure, development, launch, investment, and project-promotion news for the target cities.
+Supported city codes are defined in `src/city-config.js` and switched on or off in `config/admin-settings.json`. The script reads the headline, description, article page text, and URL before deciding whether to post. It only sends positive real-estate, infrastructure, development, launch, investment, and project-promotion news for the target cities.
 
 City handling:
 

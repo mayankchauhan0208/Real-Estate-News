@@ -148,7 +148,8 @@ jobs:
         with:
           # Normal production always runs the current protected main build,
           # rather than an older SHA retained by a queued dispatch event.
-          ref: ${{ github.event.repository.default_branch }}
+          # Only a manual DRY_RUN tests the branch it was started from.
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'DRY_RUN' && github.ref || github.event.repository.default_branch }}
 
       # Job outputs are not a reliable environment transport for this
       # timestamp. Persist it through GITHUB_ENV in the admitted job itself.
@@ -177,6 +178,14 @@ jobs:
           restore-keys: |
             publication-ledger-
 
+      - name: Restore article cache
+        uses: actions/cache@v6
+        with:
+          path: .state/article-cache.json
+          key: article-cache-${{ github.run_id }}
+          restore-keys: |
+            article-cache-
+
       - name: Install dependencies
         run: npm ci
 
@@ -185,10 +194,17 @@ jobs:
 
       - name: Verify production history endpoint
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION' }}
+        env:
+          HISTORY_API_KEY: ${{ secrets.APP_LIST_API_KEY || secrets.APP_API_KEY }}
         run: |
+          auth=()
+          if [ -n "$HISTORY_API_KEY" ]; then
+            auth=(--header "Authorization: Bearer $HISTORY_API_KEY" --header "ACCESS_TOKEN: $HISTORY_API_KEY")
+          fi
           curl --fail --silent --show-error --max-time 30 \
             --request POST \
             --header "Content-Type: application/json" \
+            "${auth[@]}" \
             --data '{"page":0,"size":1}' \
             https://api.propertymaster.com/api/news/list >/dev/null
 
@@ -201,9 +217,10 @@ jobs:
           RELEASE_MODE: ${{ github.event_name != 'workflow_dispatch' && 'PRODUCTION' || github.event.inputs.mode }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'DRY_RUN' && 'true' || 'false' }}
           APP_API_URL: ${{ (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION') && 'https://api.propertymaster.com/api/news' || '' }}
-          APP_API_KEY: ""
+          # Sent only when the repository secret exists, and never to a dry run.
+          APP_API_KEY: ${{ (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION') && secrets.APP_API_KEY || '' }}
           APP_LIST_API_URL: ${{ (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION') && 'https://api.propertymaster.com/api/news/list' || '' }}
-          APP_LIST_API_KEY: ""
+          APP_LIST_API_KEY: ${{ (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION') && (secrets.APP_LIST_API_KEY || secrets.APP_API_KEY) || '' }}
           GITHUB_TOKEN: ${{ (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'PRODUCTION') && github.token || '' }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF_NAME: ${{ github.ref_name }}
@@ -243,16 +260,21 @@ jobs:
           # may safely continue in the next scheduled run.
           SOURCE_RUNTIME_BUDGET_MS: "1800000"
           SOURCE_CLEANUP_RESERVE_MS: "480000"
-          SOURCE_MAX_SHARDS_PER_RUN: "12"
+          # Enough for every source in one run (16 x 50 = 800).
+          SOURCE_MAX_SHARDS_PER_RUN: "16"
+          SOURCE_RESTING_ENABLED: "true"
+          ARTICLE_CACHE_PATH: .state/article-cache.json
+          # Optional final AI check. Off until this repository secret exists.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ARTICLE_METADATA_CONCURRENCY: "6"
           FETCH_TIMEOUT_MS: "25000"
           ARTICLE_METADATA_TIMEOUT_MS: "12000"
           SOURCE_FETCH_TIMEOUT_MS: "90000"
-          SOURCE_RETRY_ATTEMPTS: "4"
+          SOURCE_RETRY_ATTEMPTS: "2"
           ENABLE_NOIDA_CITY: "true"
           ALLOW_NOIDA_API: "true"
           MAX_ITEMS_PER_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.max_items_per_run || '80' }}
-          MAX_ITEMS_PER_SOURCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.max_items_per_source || '8' }}
+          MAX_ITEMS_PER_SOURCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.max_items_per_source || '15' }}
           MAX_PAGES_PER_SOURCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.max_pages_per_source || '1' }}
           DEFAULT_LOOKBACK_DAYS: "20"
           REJECTION_AUDIT_LIMIT: "5000"
