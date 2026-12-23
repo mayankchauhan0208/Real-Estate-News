@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T15:55:43.625Z",
+  "updatedAt": "2026-12-23T15:55:53.388Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22664,6 +22664,31 @@
       "claimedAt": "2026-12-23T15:55:41.225Z",
       "expiresAt": "2026-12-23T16:10:41.225Z",
       "finalizedAt": "2026-12-23T15:55:43.625Z"
+    },
+    {
+      "claimId": "e8bd0324-19e1-4d44-ad9e-cdec1fae55a7",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/raveshia-realty-tonino-lamborghini-mumbai",
+        "title-city:raveshia realty partners with tonino lamborghini for mumbai branded residences|mumbai",
+        "dedupe:a806109f1c3690e5c5e52708985c056cc37fae0332427a911917bed225ae2d5d",
+        "dedupe:e98e81d27b41b963b73eb11b7f9c6b12af322ca89f1a7a90c91d1df6a9bf7439",
+        "dedupe:ea5a8462a6d0a670dda981f2c44e38be978d8840cc143bf5b01b170ebeaa9c95",
+        "dedupe:37c818faf88e8122efcba2dfc6f372b423bfbe0cfc4a787c646063f4eeeb9eef",
+        "dedupe:cdf06f2ac63ea8dbdd7c31e622f38eee994d080f9aaafa536dac0dfbf38a526a",
+        "dedupe:85a91bc4edfdf9ae96e49f8b43f8db4aa65c7086563c7c464880bdd9a47a0309"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T15:55:53.388Z",
+      "expiresAt": "2026-12-23T16:10:53.388Z"
     }
   ]
 }
