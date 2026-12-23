@@ -96,4 +96,6 @@ const protectedStateGate = "if: ${{ always() && (github.event_name != 'workflow_
 assert.equal((workflow.match(new RegExp(protectedStateGate.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g")) || []).length, 2);
 assert.match(workflow, /- name: Upload run report\s*\r?\n\s+if: always\(\)/);
 
+assert.match(workflow, /ref: \$\{\{ github\.event_name == 'workflow_dispatch' && github\.event\.inputs\.mode == 'DRY_RUN' && github\.ref \|\| github\.event\.repository\.default_branch \}\}/, "only a dry run may use another branch; production always runs main");
+
 console.log("NORMAL_WORKFLOW_RELEASE_CONTRACT=PASS");
