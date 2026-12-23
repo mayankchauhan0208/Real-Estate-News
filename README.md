@@ -129,6 +129,7 @@ The backfill still uses the same strict positive real-estate filters.
 - Article pages are remembered for 24 hours, so each run downloads only new ones.
 - A site that refuses five article pages (HTTP 403 or 429) is left alone for the rest of the run.
 - The same story from another publisher in the same city is skipped for 10 days (`filter 20`).
+- Borderline stories are listed in `REVIEW_QUEUE.md`. Publish or remove one with the "Approve or Reject News" workflow. An approval overrides the editorial rules but never the already-published check.
 - Optional AI check: add the `ANTHROPIC_API_KEY` secret and each article that passes every rule gets one last check for topic, city and tone (`filter 21`). If the service is down, the normal rules decide.
 
 ## API payload

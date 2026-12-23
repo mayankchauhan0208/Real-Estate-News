@@ -331,7 +331,7 @@ function renderNewsRow(item) {
   const trace = item.trace || {};
   const isReview = item.uiStatus === "Needs review";
   const reviewDetails = isReview
-    ? `<span class="news-review-details"><span>${escapeHtml(item.description || "No description")}</span><span>Language: ${escapeHtml(item.language || trace.language || "not-captured")} · Geo: ${escapeHtml(trace.locationEvidence || item.locationEvidence || "not-captured")}</span><span>Reason: ${escapeHtml((item.reasons || []).join("; ") || "Editorial review required")}</span></span>`
+    ? `<span class="news-review-details"><span>${escapeHtml(item.description || "No description")}</span><span>Language: ${escapeHtml(item.language || trace.language || "not-captured")} · Geo: ${escapeHtml(trace.locationEvidence || item.locationEvidence || "not-captured")}</span><span>Reason: ${escapeHtml((item.reasons || []).join("; ") || "Editorial review required")}</span><span>City code: ${escapeHtml(item.cityCode || "none")} · <a href="https://github.com/mayankchauhan0208/Real-Estate-News/actions/workflows/review-news.yml" target="_blank" rel="noreferrer">Approve or reject</a></span></span>`
     : "";
   return `
     <article class="news-row">

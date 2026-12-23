@@ -1,0 +1,61 @@
+name: Approve or Reject News
+
+# Only people with write access to this repository can run this.
+on:
+  workflow_dispatch:
+    inputs:
+      article_link:
+        description: "Article link, copied from REVIEW_QUEUE.md"
+        required: true
+        type: string
+      city_code:
+        description: "City code, such as gurugram (needed to approve)"
+        required: false
+        type: string
+      decision:
+        description: "What to do with this story"
+        required: true
+        type: choice
+        options:
+          - approve
+          - reject
+
+permissions:
+  contents: write
+
+concurrency:
+  group: review-news
+  cancel-in-progress: false
+
+jobs:
+  record-decision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 20
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Save the decision for the next hourly run
+        env:
+          ARTICLE_LINK: ${{ inputs.article_link }}
+          CITY_CODE: ${{ inputs.city_code }}
+          DECISION: ${{ inputs.decision }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          node tools/record-editor-decision.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/editor-decisions.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Record editor decision [skip ci]"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin "$DEFAULT_BRANCH" && git push origin "HEAD:$DEFAULT_BRANCH" && exit 0
+            sleep $((attempt * 3))
+          done
+          exit 1
