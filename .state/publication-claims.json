@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:09:13.076Z",
+  "updatedAt": "2026-12-23T07:03:06.845Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22254,6 +22254,48 @@
       "claimedAt": "2026-12-23T06:09:10.461Z",
       "expiresAt": "2026-12-23T06:24:10.461Z",
       "finalizedAt": "2026-12-23T06:09:13.076Z"
+    },
+    {
+      "claimId": "6c994f61-cf58-47db-8f56-10d828624559",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/marathon-realty-unveils-club-nex-in-dombivli/102327",
+        "title-city:marathon realty unveils club nex in dombivli|kalyan_dombivli",
+        "dedupe:9f9d41088a4942ce8589631b75fde9a87d55844c3c1fa78725b94f0e562f5b74",
+        "dedupe:d3bc083d5c421e631e47c78d064a75c885ad4f448e5e751de2075e86821bac05",
+        "dedupe:2136ccf4a35f37caa7071de85e8d218f54245355ec2ba8854c986da77e4444b2",
+        "dedupe:7a6532090d0e5f9b5b184d2618c6c4c708ae72337e9aab5ff96c10a79ff2a027",
+        "dedupe:89ed86164f3a27b928c93d0b6005e39838302349fef9fd5b5710770a6c54b2c3"
+      ],
+      "semanticIdentity": {
+        "city": "kalyan_dombivli",
+        "canonicalEventCity": "kalyan_dombivli",
+        "normalizedBuilder": "godrej-properties",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "godrej-properties",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "17:number",
+          "1:number",
+          "2026:number",
+          "22:number",
+          "2:number"
+        ],
+        "canonicalEventFingerprint": "godrej-properties|kalyan_dombivli|residential-sale|17:number,1:number,2026:number",
+        "semanticClusterId": "cluster:0e14ab4160d8147f95a3597f"
+      },
+      "publishedCity": "kalyan_dombivli",
+      "canonicalEventCity": "kalyan_dombivli",
+      "canonicalEventFingerprint": "godrej-properties|kalyan_dombivli|residential-sale|17:number,1:number,2026:number",
+      "semanticClusterId": "cluster:0e14ab4160d8147f95a3597f",
+      "city": [
+        "kalyan_dombivli"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T07:03:06.845Z",
+      "expiresAt": "2026-12-23T07:18:06.845Z"
     }
   ]
 }
