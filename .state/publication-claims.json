@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T08:25:40.877Z",
+  "updatedAt": "2026-12-23T10:36:42.335Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22402,6 +22402,31 @@
       "claimedAt": "2026-12-23T08:25:38.555Z",
       "expiresAt": "2026-12-23T08:40:38.555Z",
       "finalizedAt": "2026-12-23T08:25:40.877Z"
+    },
+    {
+      "claimId": "bc3e774e-d54d-447e-b92e-9d5e16c4092a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndi1mzq=/rps-group-receives-occupancy-certificate-for-phase-1-of-the-cross-walk-in-faridabad",
+        "title-city:rps group receives occupancy certificate for phase 1 of the cross walk in faridabad|faridabad",
+        "dedupe:e6f52e5a87247fcebed06adf053a24c60bef3da1bbbc603084d7f4faf728f368",
+        "dedupe:2277e6da7f3b4d72e68851d022e0e961d6ed1f961f3356e613a4536bf35efe37",
+        "dedupe:e2678563b414efaaf163c3f74281968fbcf3c7797ee76046fd743c2c9e719e6e",
+        "dedupe:f777d8aaf6b1b7b9d3ca8a9450c72650e7d13a6b4204bedb1aa304a256f0ce80",
+        "dedupe:e7f25f051e0993e40d50dc84f45cdf3d1250fecf61c2150e76e6a5d1076d8b43",
+        "dedupe:47367d566e4120413346fda7dea88811b42ed1c83c5dbd9b9628408a405e0395"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "faridabad",
+      "canonicalEventCity": "faridabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "faridabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T10:36:42.335Z",
+      "expiresAt": "2026-12-23T10:51:42.335Z"
     }
   ]
 }
