@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T07:03:06.845Z",
+  "updatedAt": "2026-12-23T07:03:09.375Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22257,7 +22257,7 @@
     },
     {
       "claimId": "6c994f61-cf58-47db-8f56-10d828624559",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://constructionworld.in/latest-construction-news/real-estate-news/marathon-realty-unveils-club-nex-in-dombivli/102327",
         "title-city:marathon realty unveils club nex in dombivli|kalyan_dombivli",
@@ -22295,7 +22295,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-23T07:03:06.845Z",
-      "expiresAt": "2026-12-23T07:18:06.845Z"
+      "expiresAt": "2026-12-23T07:18:06.845Z",
+      "finalizedAt": "2026-12-23T07:03:09.375Z"
     }
   ]
 }
