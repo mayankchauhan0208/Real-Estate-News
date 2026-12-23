@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T15:55:56.369Z",
+  "updatedAt": "2026-12-23T16:48:34.362Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22690,6 +22690,55 @@
       "claimedAt": "2026-12-23T15:55:53.388Z",
       "expiresAt": "2026-12-23T16:10:53.388Z",
       "finalizedAt": "2026-12-23T15:55:56.369Z"
+    },
+    {
+      "claimId": "fb86b387-afe3-437e-8663-475bc3f986ba",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/hero-realty-to-co-develop-90-acre-township-in-greater-noida-brigade-to-jointly-develop-3-acre-project-in-mysuru/136843737",
+        "title-city:hero realty to co develop 90 acre township in greater noida brigade to jointly develop 3 acre project in mysuru|noida",
+        "dedupe:3a575a520f5e25b7a4f096b3a44989889fa27ff44a35fe0f27a356f7df379f8f",
+        "dedupe:b3aebd165ee4511157c41c45534249c9f458b29510c84902c36adfe9e69e208e",
+        "dedupe:418d7aacff7634e5bc3a2a4c71697ef70b496234f0bd8bd921ab337aecdc71d8",
+        "dedupe:hero co develop acre township greater noida brigade jointly develop acre mysuru|scale:90-acre|noida",
+        "dedupe:53ea6619e1a3432039f3b890d296a516ad68d50c547db6a15a90c29130d83061",
+        "dedupe:f7c8ed92d991ee030ff30c87f3e3012663a9b1024cc6511df0a88c255c4cf661"
+      ],
+      "semanticIdentity": {
+        "city": "noida",
+        "canonicalEventCity": "noida",
+        "normalizedBuilder": "brigade",
+        "normalizedProject": "",
+        "canonicalEventType": "project-launch",
+        "builder": "brigade",
+        "project": "",
+        "eventType": "project-launch",
+        "numericAnchors": [
+          "01:number",
+          "1000:number",
+          "17:number",
+          "18:number",
+          "1:number",
+          "2026:number",
+          "27:number",
+          "350:crore",
+          "3:acre",
+          "691:number",
+          "90:acre"
+        ],
+        "canonicalEventFingerprint": "brigade|noida|project-launch|01:number,1000:number,17:number",
+        "semanticClusterId": "cluster:552a983943adc88514163d5c"
+      },
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "brigade|noida|project-launch|01:number,1000:number,17:number",
+      "semanticClusterId": "cluster:552a983943adc88514163d5c",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T16:48:34.362Z",
+      "expiresAt": "2026-12-23T17:03:34.362Z"
     }
   ]
 }
