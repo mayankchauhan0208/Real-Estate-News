@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T08:25:14.612Z",
+  "updatedAt": "2026-12-23T08:25:25.043Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22349,6 +22349,32 @@
       "claimedAt": "2026-12-23T08:25:11.479Z",
       "expiresAt": "2026-12-23T08:40:11.479Z",
       "finalizedAt": "2026-12-23T08:25:14.612Z"
+    },
+    {
+      "claimId": "c8987d61-3b7d-4283-adc5-45a257c6045d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/prateek-the-deco-veridian-noida-sector-150",
+        "title-city:prateek group introduces luxury residential project prateek the deco veridian in noida sector 150|noida",
+        "dedupe:a34c71ec86a478bdcf66a5566f90e0f1e2c1e6f8960469fac2ea68a0be7e1343",
+        "dedupe:a8063683bf0ff5b4bf675fc7445f33c7ccc29a53275b117c20db795f6d45796f",
+        "dedupe:42e4de3df3917b9c53a943311248e008ec741236785be8653f22f4c2086b55c5",
+        "dedupe:471c7887f2cb8164e3ca67d478241e6e0142bd875563437fdb4622759f4a1ff5",
+        "dedupe:prateek group introduces residential prateek deco veridian noida sector150|sector:150|noida",
+        "dedupe:3beff03fcdad60a63ffd0b41152cf926a5c96c9e2287d95f3c61e13df01ffdf0",
+        "dedupe:74181857a5d4adcd7c0c31279ebca566dcce9fd50e6a8d17f0828b347769ab60"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T08:25:25.043Z",
+      "expiresAt": "2026-12-23T08:40:25.043Z"
     }
   ]
 }
