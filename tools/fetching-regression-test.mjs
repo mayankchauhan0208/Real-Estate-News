@@ -5,8 +5,10 @@ import os from "node:os";
 import path from "node:path";
 
 const directory = fs.mkdtempSync(path.join(os.tmpdir(), "brokket-fetching-"));
+process.env.NEWS_STATE_DIR = path.join(directory, "state");
+process.env.SOURCE_RESTING_ENABLED = "true";
 process.env.ARTICLE_CACHE_PATH = path.join(directory, "cache.json");
-const { detectCityCodes, fetchArticleMetadata, expandWithEditorDecisions, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
+const { checkpointResumableSourceShard, prepareResumableSourceCycle, detectCityCodes, fetchArticleMetadata, expandWithEditorDecisions, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
 const { createArticleCache } = await import("../src/article-cache.js");
 const { createStoryMatcher } = await import("../src/story-match.js");
 const { reviewWithAi } = await import("../src/ai-review.js");
@@ -48,6 +50,32 @@ startOrResumeCycle(outage, outageSnapshot);
 const outageShard = selectShard(outage, outageSnapshot, 50);
 completeShard(outage, outageShard, outageShard.sources.map((source) => ({ source, sourceId: source.sourceId, status: "TRANSPORT_FAILURE" })));
 assert.ok(Object.values(outage.sources).every((source) => source.consecutiveFailureCount === 0));
+
+// Sources waking from rest must not reopen a finished cycle: the next run has
+// to visit every source again, not only the ones that just woke up.
+const cycleUrls = ["https://a.example/feed", "https://b.example/feed", "https://sleepy.example/feed"];
+const results = (shard) => shard.sources.map((source) => ({ source: source.url, status: "SUCCESS_PRODUCTIVE", articles: [{}] }));
+const context1 = await prepareResumableSourceCycle(cycleUrls);
+const sleepy = context1.snapshot.sources.find((source) => source.url.includes("sleepy"));
+context1.state.sources[sleepy.sourceId] = { ...sleepy, attemptCount: 3, failureCount: 3, consecutiveFailureCount: 3, nextEligibleAt: new Date(Date.now() + 3_600_000).toISOString() };
+const shard1 = selectShard(context1.state, context1.snapshot, 50);
+assert.equal(shard1.sources.length, 2);
+context1.state.sources[sleepy.sourceId].nextEligibleAt = new Date(Date.now() + 3_600_000).toISOString();
+await checkpointResumableSourceShard(context1, shard1, results(shard1));
+const saved1 = JSON.parse(fs.readFileSync(context1.statePath, "utf8"));
+saved1.sources[sleepy.sourceId].nextEligibleAt = new Date(Date.now() - 1000).toISOString();
+fs.writeFileSync(context1.statePath, JSON.stringify(saved1));
+await new Promise((resolve) => setTimeout(resolve, 5));
+const context2 = await prepareResumableSourceCycle(cycleUrls);
+assert.notEqual(context2.snapshot.cycleId, context1.snapshot.cycleId);
+assert.equal(getPendingSources(context2.state, context2.snapshot).length, 3);
+
+// A cycle cut short by the time limit still resumes where it stopped.
+const partial = selectShard(context2.state, context2.snapshot, 1);
+await checkpointResumableSourceShard(context2, partial, results(partial));
+const context3 = await prepareResumableSourceCycle(cycleUrls);
+assert.equal(context3.snapshot.cycleId, context2.snapshot.cycleId);
+assert.equal(getPendingSources(context3.state, context3.snapshot).length, 2);
 
 const unread = { articleReadAttempted: true, fullArticleRead: false };
 assert.equal(hasOnlyUnreadableArticles([unread, unread, unread]), true);
