@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T12:45:48.914Z",
+  "updatedAt": "2026-12-23T13:35:12.405Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22534,6 +22534,31 @@
       "claimedAt": "2026-12-23T12:45:45.980Z",
       "expiresAt": "2026-12-23T13:00:45.980Z",
       "finalizedAt": "2026-12-23T12:45:48.914Z"
+    },
+    {
+      "claimId": "7497e464-b1e5-4c57-a375-91c9c71d424b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/dwarka-expressway-gurugram-2027-investment",
+        "title-city:gurugram s real estate market in 2027 why informed investment decisions will matter more than ever|gurugram",
+        "dedupe:445df4baae94922355fd48397ea9f56c82bab751331e3181fe33a4f19b56a7be",
+        "dedupe:c34cf24ebfcba506774b612b137041d429dda0f71c1a25f9bc4462c2a565ac7c",
+        "dedupe:600f3add3cb679886df30d4fd3b237d11be348fdd7ab73883be981f9f19838c1",
+        "dedupe:0ce427f2750573453ed876d8079e2b252dc651eefb824db9b9a97141cf61dd68",
+        "dedupe:92d702d7b8fa5b3198ad0b71a0ac9d638364d9ecb36515cfac7d4461cb6acc88",
+        "dedupe:d40d7aa89e2f0d022f7b57d58818a4b0be1f0827624fe4e1198d5028d1432980"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T13:35:12.405Z",
+      "expiresAt": "2026-12-23T13:50:12.405Z"
     }
   ]
 }
