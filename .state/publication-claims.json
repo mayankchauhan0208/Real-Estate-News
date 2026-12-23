@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T07:03:09.375Z",
+  "updatedAt": "2026-12-23T07:03:19.290Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22297,6 +22297,31 @@
       "claimedAt": "2026-12-23T07:03:06.845Z",
       "expiresAt": "2026-12-23T07:18:06.845Z",
       "finalizedAt": "2026-12-23T07:03:09.375Z"
+    },
+    {
+      "claimId": "c8ab7b11-1439-41a7-9ad1-b4bd7c320174",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynxt.com/hospitality/2026-12-23/gateway-vellore-to-feature-115-rooms-restaurants-banquet-facilities-wellness-amenities-under-ihcls-new-project",
+        "title-city:gateway brand expands into vellore with new ihcl hotel|vellore",
+        "dedupe:19451fff5315985328b547b356ace8055ff3fa227010bf5bab1d3cffdd15111f",
+        "dedupe:ea2d43d5b3ddd9c01d6ab76ebfc27aad4d3eec79cdf53c2723ff242da6a535bb",
+        "dedupe:535ded85da57b53acd1efa8fbf10a408162402d25bb961b1c1cde9ac94bcd8a6",
+        "dedupe:a0d8c3be61c3c463745c14c1fc964e2ec7c29e4421207b82622d4b8216f5512c",
+        "dedupe:b8f4514c3fd5476ba2904fabf81589f40b70745cb551d5f7cd35e8398cbb3a25",
+        "dedupe:c406a4bb8a2bd77785c500243b945992dd13529267db8b109755f88c1360daaf"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "vellore",
+      "canonicalEventCity": "vellore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "vellore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T07:03:19.290Z",
+      "expiresAt": "2026-12-23T07:18:19.290Z"
     }
   ]
 }
