@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T10:36:44.848Z",
+  "updatedAt": "2026-12-23T10:36:56.098Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22428,6 +22428,31 @@
       "claimedAt": "2026-12-23T10:36:42.335Z",
       "expiresAt": "2026-12-23T10:51:42.335Z",
       "finalizedAt": "2026-12-23T10:36:44.848Z"
+    },
+    {
+      "claimId": "13a6642b-46d3-475f-8c20-61d9742791d5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/hyds-plot-market-bets-on-emerging-corridors",
+        "title-city:hyd s plot market bets on emerging corridors|hyderabad",
+        "dedupe:7c42d3e12c578424c3175629abe5af041e8bad7df6a13d6fa2bb5401ec728882",
+        "dedupe:96c8212b43224b9788f73ffcd049bb55b403fc35468e943e88ca336217008045",
+        "dedupe:734d8c84f729a8fe9b1324c8c5ed5c2e1b7285e8d8c0c0437ab3e4df043c7b2f",
+        "dedupe:0c31cc5aa6799078543afd2348d3e99190fb90a589c72fdd032f361f6f9e0e59",
+        "dedupe:601442888a41d67b46811011635a240c5de6e32162b24c1056c3042705ac774d",
+        "dedupe:9b3cfd13ddf30108be6adccef604f955b3de05ae20f514773bbcd0e605f0700a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T10:36:56.098Z",
+      "expiresAt": "2026-12-23T10:51:56.098Z"
     }
   ]
 }
