@@ -1,3 +1,4 @@
+import { createEditor, readDecisions } from "./editor-decisions.js";
 import { spawn } from "node:child_process";
 import crypto from "node:crypto";
 import fsSync from "node:fs";
@@ -760,9 +761,10 @@ function collectNeedsReviewNews(reports) {
   if (!latestReport) return [];
   // More than two failed rules besides "review" means clear junk, not a
   // borderline story worth an editor's time.
+  const editor = createEditor(readDecisions(path.join(rootDir, "config", "editor-decisions.json")));
   const failedRules = (item) => (item.reasons || []).filter((reason) => !reason.startsWith("review:")).length;
   return (latestReport.needsReviewArticles || [])
-    .filter((item) => failedRules(item) <= 2)
+    .filter((item) => failedRules(item) <= 2 && !editor.decisionFor(item.article))
     .map((item) => ({
       ...(item.article || {}),
       reasons: item.reasons || [],

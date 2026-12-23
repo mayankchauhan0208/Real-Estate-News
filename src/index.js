@@ -1,5 +1,6 @@
 import { createArticleCache } from "./article-cache.js";
 import { createStoryMatcher } from "./story-match.js";
+import { createEditor, decisionUrlKey, readDecisions } from "./editor-decisions.js";
 import { reviewWithAi } from "./ai-review.js";
 import crypto from "node:crypto";
 import { execFile as execFileCallback } from "node:child_process";
@@ -3077,7 +3078,8 @@ function buildRunAnalytics(expandedArticles, readyArticles, postedArticles, skip
         row.rejectionReasons[reason] = (row.rejectionReasons[reason] || 0) + 1;
       }
       const qualityDecision = localQualityJudge(article);
-      if ((article.sourceMode === "ACTIVE_FOR_REVIEW" || needsLocalQualityReview(article) || isFullArticleReviewRequired(article)) && needsReviewArticles.length < 300) {
+      if ((article.sourceMode === "ACTIVE_FOR_REVIEW" || needsLocalQualityReview(article) || isFullArticleReviewRequired(article)) &&
+          !reasons.includes("editor: rejected") && needsReviewArticles.length < (failedRuleCount(reasons) <= 2 ? 1000 : 300)) {
         needsReviewArticles.push({
           article: reportArticle(article, { reasons }),
           reasons,
@@ -3091,6 +3093,10 @@ function buildRunAnalytics(expandedArticles, readyArticles, postedArticles, skip
 
     byCity.set(cityCode, row);
   }
+
+  // Keep the most borderline stories, not whichever happened to come first.
+  needsReviewArticles.sort((a, b) => failedRuleCount(a.reasons) - failedRuleCount(b.reasons));
+  needsReviewArticles.splice(300);
 
   const cityBreakdown = [...byCity.values()].sort((a, b) =>
     (b.readyToPost + b.posted + b.rejected + b.expanded) - (a.readyToPost + a.posted + a.rejected + a.expanded)
@@ -7844,7 +7850,29 @@ function isFullArticleReviewRequired(article) {
   );
 }
 
+const editor = createEditor(readDecisions(new URL("../config/editor-decisions.json", import.meta.url)));
+
 function getRejectionReasons(article, sentIds) {
+  return editor.apply(article, computeRejectionReasons(article, sentIds));
+}
+
+// Detection may miss the city an editor chose, so add that copy explicitly.
+function expandWithEditorDecisions(article, activeEditor = editor) {
+  const expanded = expandCityArticles(article);
+  const url = decisionUrlKey(article.newsLink);
+  for (const { url: approvedUrl, city } of activeEditor.approved) {
+    if (decisionUrlKey(approvedUrl) !== url || expanded.some((item) => item.cityCode === city)) continue;
+    const cityArticle = { ...article, cityCode: city };
+    expanded.push({ ...cityArticle, id: stableId(cityArticle) });
+  }
+  return expanded;
+}
+
+// PropNewsTime already publishes automatically from its main page; its city
+// pages carry the same English trade news, so they need no extra approval.
+const trustedRegionalHosts = new Set(["propnewstime.com"]);
+
+function computeRejectionReasons(article, sentIds) {
   const reasons = [];
 
   if (!article.title || !article.newsLink) {
@@ -7876,7 +7904,7 @@ function getRejectionReasons(article, sentIds) {
   }
 
   // Review-mode regional sources require an explicit editorial decision.
-  if (article.sourceMode === "ACTIVE_FOR_REVIEW") {
+  if (article.sourceMode === "ACTIVE_FOR_REVIEW" && !trustedRegionalHosts.has(articleHost(article.newsLink))) {
     reasons.push("review: source requires editorial approval");
   }
 
@@ -7943,7 +7971,9 @@ function getRejectionReasons(article, sentIds) {
   }
 
   const adversePropertyTitle = /(?:recovery cases?|pending recovery|refund|refunds|dues|safety audit|fire audit|structural audit|unauthori[sz]ed construction|freeze(?:s|d)? bank accounts?|enforcement action|penalt(?:y|ies)|non-compliance|occupancy .*compliance|violation)/i.test(
-    `${getArticlePrimaryText(article)} ${getArticleSearchText(article)}`
+    // Headline and description only: long positive stories often mention dues or
+    // penalties in passing. Adverse bodies are judged by the full-article rule.
+    getArticlePrimaryText(article)
   );
   if (adversePropertyTitle) {
     reasons.push("filter 3: adverse property/RERA enforcement or recovery news");
@@ -11493,6 +11523,10 @@ async function persistCycleSourceResults(cycleId, sourceResults, context) {
   });
 }
 
+function failedRuleCount(reasons) {
+  return reasons.filter((reason) => !reason.startsWith("review:")).length;
+}
+
 async function getAiVerdict(article) {
   const apiKey = env("ANTHROPIC_API_KEY");
   if (!apiKey) return { publish: true };
@@ -11773,12 +11807,27 @@ async function main() {
     }
   }
 
+  // An approved story may have dropped off its source page since; fetch it directly.
+  if (!hasBackfillDateRange(backfillDateRange)) {
+    const known = new Set(allArticles.map((article) => decisionUrlKey(article.newsLink)));
+    const recent = editor.approved.filter((item) => Date.now() - Date.parse(item.at) < 3 * 86_400_000);
+    for (const { url } of recent) {
+      if (known.has(decisionUrlKey(url)) || !isAllowedExtraArticleUrl(url)) continue;
+      known.add(decisionUrlKey(url));
+      try {
+        allArticles.push(await fetchDirectArticle(url));
+      } catch (error) {
+        console.error(`Failed to fetch approved article ${url}: ${error.message}`);
+      }
+    }
+  }
+
   const filterStartedAt = Date.now();
   await runTelemetry.emit("RUN_STAGE", { stage: "filtering" });
   const expandedAllArticles = streamingBackfill
     ? backfillTerminalStream.readRecords()
     : allArticles
-      .flatMap(expandCityArticles)
+      .flatMap((article) => expandWithEditorDecisions(article))
       .filter((article) => targetCityCodeFilter.size === 0 || targetCityCodeFilter.has(article.cityCode));
   console.log(`Expanded ${streamingBackfill ? expandedAllArticles.length : allArticles.length} fetched articles to ${expandedAllArticles.length} city articles in ${formatDuration(Date.now() - filterStartedAt)}.`);
   if (backfillMode) {
@@ -11884,14 +11933,15 @@ async function main() {
 
   for (const article of articlesToPush) {
     const story = { title: article.title, city: article.cityCode, at: Date.now() };
-    const repeated = storyMatcher.find(story);
+    const approvedByEditor = editor.decisionFor(article) === "approve";
+    const repeated = approvedByEditor ? null : storyMatcher.find(story);
     if (repeated) {
       missedNewsCandidates.push({ article, reasons: [`filter 20: same story already published ("${repeated.title}")`] });
       console.log(`Skipped repeat story (${article.cityCode}): ${article.title} | already published: ${repeated.title}`);
       continue;
     }
 
-    const verdict = await getAiVerdict(article);
+    const verdict = approvedByEditor ? { publish: true } : await getAiVerdict(article);
     if (!verdict.publish) {
       missedNewsCandidates.push({ article, reasons: [`filter 21: AI check rejected article (${verdict.reason})`] });
       console.log(`AI check rejected (${article.cityCode}): ${article.title} | ${verdict.reason}`);
@@ -12158,7 +12208,8 @@ export {
   responseCookieHeader,
   isUpReraPostbackListingPage,
   isRetryableSourceError,
-  hasOnlyUnreadableArticles
+  hasOnlyUnreadableArticles,
+  expandWithEditorDecisions
 };
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

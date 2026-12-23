@@ -6,7 +6,7 @@ import path from "node:path";
 
 const directory = fs.mkdtempSync(path.join(os.tmpdir(), "brokket-fetching-"));
 process.env.ARTICLE_CACHE_PATH = path.join(directory, "cache.json");
-const { detectCityCodes, fetchArticleMetadata, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
+const { detectCityCodes, fetchArticleMetadata, expandWithEditorDecisions, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
 const { createArticleCache } = await import("../src/article-cache.js");
 const { createStoryMatcher } = await import("../src/story-match.js");
 const { reviewWithAi } = await import("../src/ai-review.js");
@@ -112,6 +112,39 @@ const cities = (title, text) => detectCityCodes({ title, description: text, arti
 assert.deepEqual(cities("BNW Developments Plans AED 16 Billion Project Launches in 2027, Targets 10,000 Keys in Ras Al Khaimah by 2030", "Luxury residential projects are planned, said co-founder Vivek Anand Oberoi."), []);
 assert.ok(!cities("NCRTC offers commercial space at Anand Vihar Namo Bharat station", "Commercial property at Anand Vihar station will be leased.").includes("anand"));
 assert.deepEqual(cities("New housing project launched in Anand", "A developer launched a residential housing project with 200 homes in Anand."), ["anand"]);
+
+// A passing mention of dues in a long positive story must not reject it.
+const township = {
+  title: "Hero Realty to co-develop 90-acre township in Greater Noida",
+  description: "Hero Realty partnered to develop The Hemisphere residential township project in Greater Noida.",
+  newsLink: "https://realty.economictimes.indiatimes.com/news/residential/hero-realty-township/1", cityCode: "noida", fullArticleRead: true,
+  articleText: "Hero Realty will develop a 90-acre residential township project in Greater Noida. ".repeat(6) + "Earlier dues to the authority will be cleared."
+};
+const adverse = (item) => getRejectionReasons(item, new Set()).some((reason) => reason.includes("adverse property/RERA"));
+assert.equal(adverse(township), false);
+assert.equal(adverse({ ...township, title: "RERA orders builder to refund buyers in Noida" }), true);
+
+// Regional pages: trusted English trade news passes, other pages still wait.
+const needsApproval = (newsLink) => getRejectionReasons({ ...township, newsLink, sourceMode: "ACTIVE_FOR_REVIEW" }, new Set()).includes("review: source requires editorial approval");
+assert.equal(needsApproval("https://propnewstime.com/getdetailsStories/1/x"), false);
+assert.equal(needsApproval("https://www.jagran.com/uttar-pradesh/mathura-1.html"), true);
+
+// Editor decisions
+const { addDecision, createEditor } = await import("../src/editor-decisions.js");
+const cityCodes = new Set(["mathura", "new_delhi"]);
+const link = "https://www.jagran.com/uttar-pradesh/mathura-1.html";
+assert.throws(() => addDecision([], { url: "javascript:alert(1)", city: "mathura", decision: "approve", cityCodes }), /full article link/);
+assert.throws(() => addDecision([], { url: link, city: "", decision: "approve", cityCodes }), /city code/);
+const saved = addDecision([], { url: `${link}?utm_source=x`, city: "Mathura", decision: "approve", cityCodes });
+const chosen = createEditor(saved);
+const waiting = { newsLink: link, cityCode: "mathura" };
+assert.deepEqual(chosen.apply(waiting, ["review: source requires editorial approval", "filter 3: negative", "filter 13: already sent"]), ["filter 13: already sent"]);
+assert.deepEqual(chosen.apply({ ...waiting, cityCode: "delhi" }, ["filter 3: negative"]), ["filter 3: negative"]);
+assert.ok(expandWithEditorDecisions({ title: "Plots open", description: "", newsLink: link }, chosen).some((item) => item.cityCode === "mathura"));
+const changed = addDecision(saved, { url: link, city: "mathura", decision: "reject", cityCodes });
+assert.equal(changed.length, 1);
+assert.deepEqual(createEditor(changed).apply(waiting, []), ["editor: rejected"]);
+assert.equal(createEditor(addDecision([], { url: link, decision: "reject", cityCodes })).decisionFor(waiting), "reject");
 
 // AI check: off without a key, obeys a clear answer, never blocks on failure.
 const article = { title: "T", description: "D", cityCode: "noida", articleText: "x" };
