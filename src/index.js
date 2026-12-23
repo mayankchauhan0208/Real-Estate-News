@@ -4386,6 +4386,8 @@ function hasNewsArticlePageLink(article) {
 function isNonArticlePortalPage(article) {
   const title = String(article.title || "").trim();
   const url = String(article.newsLink || article.url || "");
+  // Fixed "about this organisation" pages carry a page date but are never news.
+  if (/\/(?:history|about(?:-us)?|introduction|objectives?|organi[sz]ation(?:-structure)?|functions|contact(?:-us)?|vision(?:-(?:and-)?mission)?|disclaimer|privacy-policy|faqs?)\/?(?:[?#]|$)/i.test(url)) return true;
   const titleAndUrl = `${title} ${url}`;
   const portalTitle = /\b(?:status|search results?|lookup|data correction|project extension|registration status|online application|application forms?|dashboard|login|sign in|navigation|home page|category index|notice board)\b/i.test(title);
   const portalPath = /\/(?:home|login|signin|dashboard|search|lookup|datacorrection|projectextension|registrationstatus|projectregistrationstatus)(?:[/?#]|$)/i.test(url);

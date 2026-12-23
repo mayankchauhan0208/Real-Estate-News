@@ -6,7 +6,7 @@ import path from "node:path";
 
 const directory = fs.mkdtempSync(path.join(os.tmpdir(), "brokket-fetching-"));
 process.env.ARTICLE_CACHE_PATH = path.join(directory, "cache.json");
-const { fetchArticleMetadata, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
+const { fetchArticleMetadata, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
 const { createArticleCache } = await import("../src/article-cache.js");
 const { createStoryMatcher } = await import("../src/story-match.js");
 const { reviewWithAi } = await import("../src/ai-review.js");
@@ -98,6 +98,12 @@ assert.ok(matcher.find({ title: nexus, city: "patna", at }));
 assert.equal(matcher.find({ title: nexus, city: "ranchi", at }), null);
 assert.equal(matcher.find({ title: nexus, city: "patna", at: at + 11 * 24 * 60 * 60 * 1000 }), null);
 assert.equal(matcher.find({ title: "Max Estates buys 5.5 acre land in Noida for ₹272 crore", city: "noida", at }), null);
+
+// Institution pages are never news, however fresh their page date looks.
+const pageReasons = (newsLink) => getRejectionReasons({ title: "MHADA housing project launched", description: "New housing", newsLink, cityCode: "mumbai" }, new Set());
+const isPortal = (newsLink) => pageReasons(newsLink).some((reason) => reason.includes("portal/status/landing page"));
+assert.equal(isPortal("https://www.mhada.gov.in/mr/aurangabad-board/history"), true);
+assert.equal(isPortal("https://example.com/news/history-of-housing-launch"), false);
 
 // AI check: off without a key, obeys a clear answer, never blocks on failure.
 const article = { title: "T", description: "D", cityCode: "noida", articleText: "x" };
