@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T13:35:14.915Z",
+  "updatedAt": "2026-12-23T15:55:01.986Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22560,6 +22560,31 @@
       "claimedAt": "2026-12-23T13:35:12.405Z",
       "expiresAt": "2026-12-23T13:50:12.405Z",
       "finalizedAt": "2026-12-23T13:35:14.915Z"
+    },
+    {
+      "claimId": "0e410216-7960-45c4-8900-169089fde4ed",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndi2ntg=/nlmc-completes-inr-1-166-51-crore-sale-of-mtnl-land-in-vasant-vihar-hauz-khas-and-chanakyapuri",
+        "title-city:nlmc completes inr 1 166 51 crore sale of mtnl land in vasant vihar hauz khas and chanakyapuri|new_delhi",
+        "dedupe:c66d874feb3c4324e4ced06d67cf33b4f6c9a6b5fb409d490ee15e3bdc3b1bfc",
+        "dedupe:3e39d7977a69cecdf271f28bd2254c3834ef59c2d6d87872bd735c40289e5105",
+        "dedupe:d452d33b30cee4a266546e9d6e50db2589a087f6fdc2638819a42913902f6d55",
+        "dedupe:cdd2a357cf273743e7282d38285f98f88df92f736360c3ef265ebc534febef0e",
+        "dedupe:337e5e72b99e546848f08c8075f18a98af81b41ae01afa2a47821f669755c504",
+        "dedupe:7f9fd2103ddd1c38754416f8b162109919ae76ce7c4ff205f541195f1349375c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T15:55:01.986Z",
+      "expiresAt": "2026-12-23T16:10:01.986Z"
     }
   ]
 }
