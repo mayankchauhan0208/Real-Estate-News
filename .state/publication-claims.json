@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T03:58:55.446Z",
+  "updatedAt": "2026-12-23T03:58:57.962Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22205,7 +22205,7 @@
     },
     {
       "claimId": "00a1672e-94da-4bba-b9b3-b5e8ef0942b9",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/noida-news/noida-to-develop-three-business-parks-in-sector-32-62-101797966035484.html",
         "title-city:noida to develop three business parks in sector 32 62|noida",
@@ -22227,7 +22227,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-23T03:58:55.446Z",
-      "expiresAt": "2026-12-23T04:13:55.446Z"
+      "expiresAt": "2026-12-23T04:13:55.446Z",
+      "finalizedAt": "2026-12-23T03:58:57.962Z"
     }
   ]
 }
