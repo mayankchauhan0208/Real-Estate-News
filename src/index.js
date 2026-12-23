@@ -4386,6 +4386,9 @@ function hasNewsArticlePageLink(article) {
 function isNonArticlePortalPage(article) {
   const title = String(article.title || "").trim();
   const url = String(article.newsLink || article.url || "");
+  // Developer brochure pages, such as /residential/mumbai-properties/<project>/.
+  if (/\/residential\/[a-z-]+-properties\/[^/?#]+\/?(?:[?#]|$)/i.test(url)) return true;
+
   // Fixed "about this organisation" pages carry a page date but are never news.
   if (/\/(?:history|about(?:-us)?|introduction|objectives?|organi[sz]ation(?:-structure)?|functions|contact(?:-us)?|vision(?:-(?:and-)?mission)?|disclaimer|privacy-policy|faqs?)\/?(?:[?#]|$)/i.test(url)) return true;
   const titleAndUrl = `${title} ${url}`;
@@ -6487,6 +6490,8 @@ function hasForeignPropertyEvent(article) {
   const eventText = `${getArticlePrimaryText(article)} ${getArticleUrlText(article)}`;
   const foreignLocation = /\b(?:dubai|ras al khaimah|united arab emirates|uae|sydney|australia|london|singapore)\b/i.test(eventText);
   const propertyEvent = /\b(?:property|real estate|realty|residential|commercial|developer|housing|apartment|land parcel|township)\b/i.test(eventText);
+  // A headline set in the UAE or priced in dirhams is foreign on its own.
+  if (/\b(?:ras al khaimah|abu dhabi|sharjah|aed\s?[\d.,]+)\b/i.test(article.title || "")) return true;
   return foreignLocation && propertyEvent;
 }
 
@@ -6923,7 +6928,7 @@ function getWholeWordRegex(keyword, flags = "i") {
 
 // Names that contain a city alias but say nothing about where an event is:
 // people (Anuj Puri of Anarock) and institutions (Bank of Baroda).
-const nonLocationNames = /\b(?:bank of baroda|baroda bnp paribas|anuj puri|hardeep (?:singh )?puri|aishwarya rai)\b/g;
+const nonLocationNames = /\b(?:bank of baroda|baroda bnp paribas|anuj puri|hardeep (?:singh )?puri|aishwarya rai|vivek anand oberoi|anand mahindra|anand piramal|anand vihar)\b/g;
 let lastMaskedName = { input: "", output: "" };
 
 function maskNonLocationNames(normalized) {

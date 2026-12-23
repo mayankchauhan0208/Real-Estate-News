@@ -6,7 +6,7 @@ import path from "node:path";
 
 const directory = fs.mkdtempSync(path.join(os.tmpdir(), "brokket-fetching-"));
 process.env.ARTICLE_CACHE_PATH = path.join(directory, "cache.json");
-const { fetchArticleMetadata, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
+const { detectCityCodes, fetchArticleMetadata, getRejectionReasons, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
 const { createArticleCache } = await import("../src/article-cache.js");
 const { createStoryMatcher } = await import("../src/story-match.js");
 const { reviewWithAi } = await import("../src/ai-review.js");
@@ -104,6 +104,14 @@ const pageReasons = (newsLink) => getRejectionReasons({ title: "MHADA housing pr
 const isPortal = (newsLink) => pageReasons(newsLink).some((reason) => reason.includes("portal/status/landing page"));
 assert.equal(isPortal("https://www.mhada.gov.in/mr/aurangabad-board/history"), true);
 assert.equal(isPortal("https://example.com/news/history-of-housing-launch"), false);
+assert.equal(isPortal("https://www.mahindralifespaces.com/residential/mumbai-properties/mahindra-vista/"), true);
+assert.equal(isPortal("https://realty.economictimes.indiatimes.com/news/residential/jaipur-development-body-to-launch-schemes/136287364"), false);
+
+// Foreign projects and people named Anand must not reach the city of Anand.
+const cities = (title, text) => detectCityCodes({ title, description: text, articleText: text, fullArticleRead: true, newsLink: "https://example.com/news/item" });
+assert.deepEqual(cities("BNW Developments Plans AED 16 Billion Project Launches in 2027, Targets 10,000 Keys in Ras Al Khaimah by 2030", "Luxury residential projects are planned, said co-founder Vivek Anand Oberoi."), []);
+assert.ok(!cities("NCRTC offers commercial space at Anand Vihar Namo Bharat station", "Commercial property at Anand Vihar station will be leased.").includes("anand"));
+assert.deepEqual(cities("New housing project launched in Anand", "A developer launched a residential housing project with 200 homes in Anand."), ["anand"]);
 
 // AI check: off without a key, obeys a clear answer, never blocks on failure.
 const article = { title: "T", description: "D", cityCode: "noida", articleText: "x" };
