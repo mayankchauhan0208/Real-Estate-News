@@ -1,0 +1,114 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import http from "node:http";
+import os from "node:os";
+import path from "node:path";
+
+const directory = fs.mkdtempSync(path.join(os.tmpdir(), "brokket-fetching-"));
+process.env.ARTICLE_CACHE_PATH = path.join(directory, "cache.json");
+const { fetchArticleMetadata, hasOnlyUnreadableArticles, isRetryableSourceError } = await import("../src/index.js");
+const { createArticleCache } = await import("../src/article-cache.js");
+const { createStoryMatcher } = await import("../src/story-match.js");
+const { reviewWithAi } = await import("../src/ai-review.js");
+const { buildCycleSnapshot, completeShard, createSchedulerState, cycleProgress, getPendingSources, restHours, selectShard, startOrResumeCycle } =
+  await import("../src/source-monitor-scheduler.js");
+
+// Source health: saved per source, dead sources rest, one success restores.
+assert.deepEqual([2, 3, 4, 5, 6, 9].map((consecutiveFailureCount) => restHours({ consecutiveFailureCount })), [0, 2, 6, 18, 24, 24]);
+const urls = ["https://good.example", "https://dead.example"];
+const runCycle = (state, number, deadStatus) => {
+  const snapshot = buildCycleSnapshot(urls, `cycle-${number}`);
+  startOrResumeCycle(state, snapshot);
+  const shard = selectShard(state, snapshot, 50);
+  completeShard(state, shard, shard.sources.map((source) => ({
+    source: { url: source.url }, sourceId: source.sourceId,
+    status: source.url.includes("dead") ? deadStatus : "SUCCESS_PRODUCTIVE"
+  })));
+  return snapshot;
+};
+const state = { ...createSchedulerState(), restingEnabled: true };
+state.sources.undefined = { attemptCount: 338056 };
+for (const number of [1, 2, 3]) runCycle(state, number, "TRANSPORT_FAILURE");
+assert.equal(state.sources.undefined, undefined);
+assert.equal(Object.values(state.sources).filter((source) => source.attemptCount === 3).length, 2);
+const snapshot = buildCycleSnapshot(urls, "cycle-4");
+startOrResumeCycle(state, snapshot);
+assert.deepEqual(getPendingSources(state, snapshot).map((source) => source.url), ["https://good.example"]);
+assert.equal(cycleProgress(state, snapshot).restingSources, 1);
+state.restingEnabled = false;
+assert.equal(getPendingSources(state, snapshot).length, 2, "backfills must still visit every source");
+runCycle(state, 5, "SUCCESS_PRODUCTIVE");
+assert.ok(Object.values(state.sources).every((source) => source.nextEligibleAt === null));
+
+// A dead network must not send every source to rest.
+const many = Array.from({ length: 6 }, (_, index) => `https://site${index}.example`);
+const outage = createSchedulerState();
+const outageSnapshot = buildCycleSnapshot(many, "outage");
+startOrResumeCycle(outage, outageSnapshot);
+const outageShard = selectShard(outage, outageSnapshot, 50);
+completeShard(outage, outageShard, outageShard.sources.map((source) => ({ source, sourceId: source.sourceId, status: "TRANSPORT_FAILURE" })));
+assert.ok(Object.values(outage.sources).every((source) => source.consecutiveFailureCount === 0));
+
+const unread = { articleReadAttempted: true, fullArticleRead: false };
+assert.equal(hasOnlyUnreadableArticles([unread, unread, unread]), true);
+assert.equal(hasOnlyUnreadableArticles([unread, unread, { ...unread, fullArticleRead: true }]), false);
+assert.equal(isRetryableSourceError(new Error("HTTP 429")), false);
+assert.equal(isRetryableSourceError(new Error("HTTP 503")), true);
+
+// Article pages: downloaded once, and a refusing site is left alone.
+let hits = 0;
+let blocked = false;
+const server = http.createServer((request, response) => {
+  hits += 1;
+  response.writeHead(blocked ? 403 : 200, { "content-type": "text/html" });
+  response.end(`<html><head><title>Story</title></head><body><article>${"Homes launched in Noida. ".repeat(20)}</article></body></html>`);
+});
+await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+const base = `http://127.0.0.1:${server.address().port}`;
+const first = await fetchArticleMetadata(`${base}/a`);
+const second = await fetchArticleMetadata(`${base}/a`);
+assert.equal(first.fullArticleRead, true);
+assert.deepEqual(second, first);
+assert.equal(hits, 1);
+blocked = true;
+hits = 0;
+for (let index = 0; index < 12; index += 1) assert.equal((await fetchArticleMetadata(`${base}/blocked-${index}`)).fullArticleRead, false);
+assert.equal(hits, 5, "stop after five refusals, one request each");
+server.close();
+
+let clock = 0;
+const file = path.join(directory, "expiry.json");
+const cache = createArticleCache({ file, now: () => clock });
+cache.set("page", { text: "x" }, 1);
+cache.save();
+assert.deepEqual(createArticleCache({ file, now: () => clock }).get("page"), { text: "x" });
+clock = 2 * 60 * 60 * 1000;
+assert.equal(createArticleCache({ file, now: () => clock }).get("page"), null);
+
+// Repeat stories, using real headlines from December 2026.
+const at = Date.parse("2026-12-15T15:00:00Z");
+const claim = (title, city) => ({ status: "PUBLISHED", finalizedAt: new Date(at).toISOString(), identityKeys: [`title-city:${title}|${city}`] });
+const matcher = createStoryMatcher([
+  claim("nexus select to acquire ambuja neotia s patna mall for rs 975 cr partners for 2 more", "patna"),
+  claim("birla estates enters central noida keystone realtors to raise 405 crore", "noida"),
+  claim("dda opens new housing scheme with flats in dwarka", "new_delhi")
+]);
+const nexus = "Nexus Select Trust to acquire Patna mall for ₹975 crore, partners with Ambuja Neotia for two retail projects";
+assert.ok(matcher.find({ title: nexus, city: "patna", at }));
+assert.equal(matcher.find({ title: nexus, city: "ranchi", at }), null);
+assert.equal(matcher.find({ title: nexus, city: "patna", at: at + 11 * 24 * 60 * 60 * 1000 }), null);
+assert.equal(matcher.find({ title: "Max Estates buys 5.5 acre land in Noida for ₹272 crore", city: "noida", at }), null);
+
+// AI check: off without a key, obeys a clear answer, never blocks on failure.
+const article = { title: "T", description: "D", cityCode: "noida", articleText: "x" };
+const answer = (text, ok = true) => async () => ({ ok, status: ok ? 200 : 529, json: async () => ({ content: [{ type: "text", text }] }) });
+assert.equal((await reviewWithAi(article, { fetchImpl: () => assert.fail("must not call") })).publish, true);
+assert.equal((await reviewWithAi(article, { apiKey: "k", fetchImpl: answer('{"publish": false, "reason": "politics"}') })).publish, false);
+for (const fetchImpl of [answer("not json"), answer("", false), async () => { throw new Error("offline"); }]) {
+  const verdict = await reviewWithAi(article, { apiKey: "k", fetchImpl });
+  assert.deepEqual([verdict.publish, verdict.checked], [true, false]);
+}
+
+fs.rmSync(directory, { recursive: true, force: true });
+console.log("Fetching regression passed: source health, resting, article cache, refusals, repeat stories and AI check.");
+process.exit(0);

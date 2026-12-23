@@ -85,9 +85,24 @@ export function startOrResumeCycle(state, snapshot) {
   return next;
 }
 
+const HOUR_MS = 60 * 60 * 1000;
+
+// Dead sources are checked less and less often, up to once a day; sources that
+// load but never list anything are checked every six hours. One success (or one
+// listed item) returns a source to every run.
+export function restHours(record = {}) {
+  const failures = record.consecutiveFailureCount || 0;
+  if (failures >= 3) return Math.min(24, 2 * 3 ** (failures - 3));
+  return (record.consecutiveEmptyCount || 0) >= 6 ? 6 : 0;
+}
+
+export function isResting(state, sourceId, now = Date.now()) {
+  return state.restingEnabled === true && Date.parse(state.sources?.[sourceId]?.nextEligibleAt || "") > now;
+}
+
 export function getPendingSources(state, snapshot) {
   const completed = new Set(state.activeCycle?.completedSourceIds || []);
-  return snapshot.sources.filter((source) => !completed.has(source.sourceId));
+  return snapshot.sources.filter((source) => !completed.has(source.sourceId) && !isResting(state, source.sourceId));
 }
 
 export function selectShard(state, snapshot, shardSize, priorityUrls = []) {
@@ -119,11 +134,18 @@ export function recordSourceAttempt(state, source, outcome, at = new Date().toIS
   if (success) {
     current.lastSuccessAt = at;
     current.consecutiveFailureCount = 0;
-    if (outcome.status === "SUCCESS_PRODUCTIVE") current.lastProductiveAt = at;
+    if (outcome.status === "SUCCESS_PRODUCTIVE") {
+      current.lastProductiveAt = at;
+      current.consecutiveEmptyCount = 0;
+    } else {
+      current.consecutiveEmptyCount = (current.consecutiveEmptyCount || 0) + 1;
+    }
   } else {
     current.failureCount += 1;
     current.consecutiveFailureCount += 1;
   }
+  const hours = restHours(current);
+  current.nextEligibleAt = hours ? new Date(Date.parse(at) + hours * HOUR_MS).toISOString() : null;
   state.sources[source.sourceId] = current;
   return current;
 }
@@ -131,7 +153,13 @@ export function recordSourceAttempt(state, source, outcome, at = new Date().toIS
 export function completeShard(state, shard, outcomes, completedAt = new Date().toISOString()) {
   const expected = new Set(shard.sourceIds);
   const accounted = outcomes.filter((outcome) => expected.has(outcome.sourceId));
-  for (const outcome of accounted) recordSourceAttempt(state, outcome.source, outcome, completedAt);
+  // Older checkpoints saved every source under one "undefined" record.
+  delete state.sources.undefined;
+  // If a whole shard fails, the network is at fault, not the sources.
+  const networkDown = accounted.length >= 5 && accounted.every((outcome) => !String(outcome.status).startsWith("SUCCESS"));
+  if (!networkDown) {
+    for (const outcome of accounted) recordSourceAttempt(state, { ...outcome.source, sourceId: outcome.sourceId }, outcome, completedAt);
+  }
   const completedIds = new Set(state.activeCycle.completedSourceIds || []);
   for (const outcome of accounted) completedIds.add(outcome.sourceId);
   state.activeCycle.completedSourceIds = [...completedIds].sort();
@@ -145,7 +173,8 @@ export function completeShard(state, shard, outcomes, completedAt = new Date().t
 export function cycleProgress(state, snapshot) {
   const expected = snapshot.sources.length;
   const attempted = new Set(state.activeCycle?.completedSourceIds || []).size;
-  return { totalActive: expected, attemptedThisCycle: attempted, remainingThisCycle: Math.max(0, expected - attempted), completedShards: state.activeCycle?.completedShardIds?.length || 0, remainingShards: Math.ceil(Math.max(0, expected - attempted) / Math.max(1, state.shardSize || 1)), coveragePercentage: expected ? (attempted / expected) * 100 : 100 };
+  const remaining = getPendingSources(state, snapshot).length;
+  return { totalActive: expected, attemptedThisCycle: attempted, restingSources: snapshot.sources.filter((source) => isResting(state, source.sourceId)).length, remainingThisCycle: remaining, completedShards: state.activeCycle?.completedShardIds?.length || 0, remainingShards: Math.ceil(remaining / Math.max(1, state.shardSize || 1)), coveragePercentage: expected ? (attempted / expected) * 100 : 100 };
 }
 
 export async function readJson(file, fallback) {
