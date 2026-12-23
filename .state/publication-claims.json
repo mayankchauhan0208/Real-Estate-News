@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T12:45:45.980Z",
+  "updatedAt": "2026-12-23T12:45:48.914Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22511,7 +22511,7 @@
     },
     {
       "claimId": "5afb3987-1156-48e0-82a5-f826c23f4018",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/gurugram-luxury-housing-after-infra-boom",
         "title-city:after the infrastructure boom what will sustain gurugram s next phase of luxury housing growth|gurugram",
@@ -22532,7 +22532,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-23T12:45:45.980Z",
-      "expiresAt": "2026-12-23T13:00:45.980Z"
+      "expiresAt": "2026-12-23T13:00:45.980Z",
+      "finalizedAt": "2026-12-23T12:45:48.914Z"
     }
   ]
 }
