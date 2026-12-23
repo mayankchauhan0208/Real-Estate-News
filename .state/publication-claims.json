@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T15:55:04.657Z",
+  "updatedAt": "2026-12-23T15:55:14.651Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22586,6 +22586,31 @@
       "claimedAt": "2026-12-23T15:55:01.986Z",
       "expiresAt": "2026-12-23T16:10:01.986Z",
       "finalizedAt": "2026-12-23T15:55:04.657Z"
+    },
+    {
+      "claimId": "21f19fb3-2f26-4f44-87a0-148cbcefef7e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/infrastructure/greater-noida-to-acquire-3000-hectares-across-19-villages-for-future-development/136808778",
+        "title-city:greater noida to acquire 3 000 hectares across 19 villages for future development|noida",
+        "dedupe:4b4a618fd23ae1bd6535f162441555df1f6ae5874f0eedd495bb7a61b10e5b04",
+        "dedupe:4e7f138c6d2d5455dfebd321db2270d2cc0403ff554b8753727291ffcf888876",
+        "dedupe:dfb4da5f0784c8d1f308dd8f12caff14da4fc317f92cd83f5c6f0fa2d5dca8b3",
+        "dedupe:greater noida acquire hectares across villages future development|scale:000-hectare|noida",
+        "dedupe:44765eb362d89ac3584ac9da0bf3a483848374bfc9ad838fb893e5de57cccfb8",
+        "dedupe:dc77bcd4d5696be5415a1bd8837bc34e728319cc01edbb7949b92380b0fb482e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T15:55:14.651Z",
+      "expiresAt": "2026-12-23T16:10:14.651Z"
     }
   ]
 }
