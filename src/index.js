@@ -11441,6 +11441,9 @@ export async function prepareResumableSourceCycle(sourceUrls) {
     savedSnapshot.sources.every((source, index) => source.sourceId === configuredSnapshot.sources[index]?.sourceId);
   const previousCycleIncomplete = savedSnapshot &&
     savedState.activeCycle?.cycleId === savedSnapshot.cycleId &&
+    // Sources waking from rest join the next full cycle. Without this check a
+    // finished cycle would reopen and a whole run would visit only those.
+    !savedState.activeCycle.finishedAt &&
     getPendingSources(savedState, savedSnapshot).length > 0;
   // A date boundary or source-list maintenance must never discard the tail
   // of an unfinished universe. Retain the cycle identity and let the
@@ -11484,6 +11487,9 @@ async function checkpointResumableSourceShard(context, shard, sourceResults) {
     failureReason: result.error || ""
   })).filter((outcome) => outcome.sourceId);
   completeShard(context.state, shard, outcomes);
+  if (getPendingSources(context.state, context.snapshot).length === 0) {
+    context.state.activeCycle.finishedAt = new Date().toISOString();
+  }
   await writeJsonAtomic(context.statePath, context.state);
   return outcomes;
 }
@@ -12209,6 +12215,7 @@ export {
   isUpReraPostbackListingPage,
   isRetryableSourceError,
   hasOnlyUnreadableArticles,
+  checkpointResumableSourceShard,
   expandWithEditorDecisions
 };
 
