@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T15:55:17.137Z",
+  "updatedAt": "2026-12-23T15:55:27.750Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22612,6 +22612,30 @@
       "claimedAt": "2026-12-23T15:55:14.651Z",
       "expiresAt": "2026-12-23T16:10:14.651Z",
       "finalizedAt": "2026-12-23T15:55:17.137Z"
+    },
+    {
+      "claimId": "c26267d8-d45e-4d1b-9469-95d71bb95b54",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/nagpur-two-lakh-nit-leaseholders-may-get-ownership-rights-state-issues-draft-rules/136894529",
+        "title-city:nagpur two lakh nit leaseholders may get ownership rights state issues draft rules|nagpur",
+        "dedupe:397f32756d539e1703a82de25b42b6403fde287ae25cee7e4024ce68c2bd2272",
+        "dedupe:0be94875d5b693ae9d20e92991a41285fb3d5fff891f92ca4be792363e80033b",
+        "dedupe:83ca378939209227f63dce57487e3de8f266368c0886b0f933f4bddda62ed8d7",
+        "dedupe:bc4a92689d504017ff2aed13d0309f0bdf3cff86c6df48a0fdd1e9bfb2af4672",
+        "dedupe:ed8a94dd6dced777a1038de348b122a3708b2ccaeb5365b66743acb6ee6445b3"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "nagpur",
+      "canonicalEventCity": "nagpur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "nagpur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-23T15:55:27.750Z",
+      "expiresAt": "2026-12-23T16:10:27.750Z"
     }
   ]
 }
