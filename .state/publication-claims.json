@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T05:49:52.325Z",
+  "updatedAt": "2026-12-24T05:50:03.022Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22894,6 +22894,33 @@
       "claimedAt": "2026-12-24T05:49:48.990Z",
       "expiresAt": "2026-12-24T06:04:48.990Z",
       "finalizedAt": "2026-12-24T05:49:52.325Z"
+    },
+    {
+      "claimId": "023d599c-5a5d-47a7-8e18-67a71959216c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/finance/personal-finance/puravankara-launches-rs-800-cr-bengaluru-project-homes-start-at-rs-2-99-cr-126122400214_1.html",
+        "title-city:puravankara launches 800 crore bengaluru project homes from 2 99 crore|bangalore",
+        "dedupe:4b8a61a904bd90f7493336d29d0748d46fb3402b1c188f9a479cadaeb78cefb6",
+        "dedupe:588b27bbd6f2318e9f46e328e01a782004d02eb070e13698c3585b658e196c32",
+        "dedupe:f6abaacdce1d88d35a0fba74710549741eefc41cda47956bcc21640865317b8e",
+        "dedupe:83c07ea055cd4c13408534edee10a1be748daec67222bab7ef7c5e6767ae6499",
+        "dedupe:puravankara launches bengaluru homes|amount:800-crore|bangalore",
+        "dedupe:d7cd5de62a8ef2d124208a22258e3c85b5c03a1879dca9d83aaa088f0ac241cd",
+        "dedupe:94c189a78a59bca064c854cc262dc64da1e9ead66b7890ed4dc7db38f08699a4",
+        "dedupe:5e4a5fd457199d587d496958b689d0cd87b60dc0b93d90ab2b0436423b1d4b1a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T05:50:03.022Z",
+      "expiresAt": "2026-12-24T06:05:03.022Z"
     }
   ]
 }
