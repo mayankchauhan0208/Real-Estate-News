@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T06:54:25.874Z",
+  "updatedAt": "2026-12-24T06:54:36.796Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22947,6 +22947,33 @@
       "claimedAt": "2026-12-24T06:54:23.098Z",
       "expiresAt": "2026-12-24T07:09:23.098Z",
       "finalizedAt": "2026-12-24T06:54:25.874Z"
+    },
+    {
+      "claimId": "dd07a8a3-98de-45e7-a256-f21872a91ed0",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/puravankara-launches-housing-project-in-bengaluru-targets-800-cr-revenue-126122400220_1.html",
+        "title-city:puravankara launches housing project in bengaluru targets 800 cr revenue|bangalore",
+        "dedupe:9dd866b5cc3d7808c7e2145f3e2ca10568f59199ad94f449d91ffbb0615c3538",
+        "dedupe:37fd8ee707640c35b2deada673c5eb54d8947aa04469a5392e0073200e902307",
+        "dedupe:2486ee5401599ea833cbc5e8250a0ea40d43b8f52d7f965443d8d048e0d4805e",
+        "dedupe:08705a084b6dc39f0dc8921e2e1689e61e02b746cd5fd69fa00892db4bb00b8d",
+        "dedupe:puravankara launches housing bengaluru targets revenue|amount:800-crore|bangalore",
+        "dedupe:0511629f7bd1cb4295f4fcee31305b06856dc5a1e9ef516e8e96dc3ade3114bb",
+        "dedupe:5506e6a99dbee06367f2e81009fae146f855dff9bc4bb5bff9bf19595039f10b",
+        "dedupe:527fe29f04b7dd2052e134e2cf0024471926ffd3cc6eb9bc99524c753cd6078e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T06:54:36.796Z",
+      "expiresAt": "2026-12-24T07:09:36.796Z"
     }
   ]
 }
