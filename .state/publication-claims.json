@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T16:48:50.712Z",
+  "updatedAt": "2026-12-24T00:26:08.043Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22766,6 +22766,31 @@
       "claimedAt": "2026-12-23T16:48:48.160Z",
       "expiresAt": "2026-12-23T17:03:48.160Z",
       "finalizedAt": "2026-12-23T16:48:50.712Z"
+    },
+    {
+      "claimId": "e485f8d6-fc4a-4ab5-b173-719a874073d6",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/godrej-koregaon-park-ptc-software-lease",
+        "title-city:godrej koregaon park 2 7 lakh sq ft leased to ptc|pune",
+        "dedupe:6d1297c6f28664d14d0e8ac20b4ea3f0d23e2e642197339d272ebea2228d45ca",
+        "dedupe:c727541704ca06dfeb927c3d38d0c6b8c4382c5d982aa6a1eefe9b5156ab87ce",
+        "dedupe:345008ee1e77c5c135503a5085f21473ae67be1f4b2c2db11c40fdd2edc767b9",
+        "dedupe:3a48e700d4b1222035619413ed2196101716c67aec9c572204ddd6add2a6ea68",
+        "dedupe:636c86bb230b8e5ed1ff6078bbb0daf4f7296ac48e6a570504eca71dfdc0a406",
+        "dedupe:d07917b9a598ec58cc0550a1614ae61890b2029a745e593afb2c9c0d19b44649"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T00:26:08.043Z",
+      "expiresAt": "2026-12-24T00:41:08.043Z"
     }
   ]
 }
