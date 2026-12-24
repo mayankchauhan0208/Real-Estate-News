@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T13:26:07.174Z",
+  "updatedAt": "2026-12-24T14:29:56.504Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23159,6 +23159,31 @@
       "claimedAt": "2026-12-24T13:26:04.733Z",
       "expiresAt": "2026-12-24T13:41:04.733Z",
       "finalizedAt": "2026-12-24T13:26:07.174Z"
+    },
+    {
+      "claimId": "1c995e30-3eb9-4e93-a699-f8b3deda4945",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/retail/hilite-group-invests-250-crore-to-develop-retail-project-in-kochi/137017182",
+        "title-city:hilite group invests 250 crore to develop retail project in kochi|kochi",
+        "dedupe:52ee844597725901aa11c5c0ce3f182132f4670d54f74eefcdf001574733b2ba",
+        "dedupe:cd798aa3211531414a12c8c5bf3475a6c5bb0f5622eb4085c952f87fdfdbcef3",
+        "dedupe:b0b7a6c1c5111ba7523abcd4340594d8281340395bd3a8d989a6464ce3b17740",
+        "dedupe:hilite group invests develop retail kochi|amount:250-crore|kochi",
+        "dedupe:e1e648f739b5ca69894b532efd86bd078152ac34f4cef14792e1215523126441",
+        "dedupe:a5e70c9f09112eb141be95f8995ed5a6b530afadcf55c86bdc8abd927c61299c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kochi",
+      "canonicalEventCity": "kochi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kochi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T14:29:56.504Z",
+      "expiresAt": "2026-12-24T14:44:56.504Z"
     }
   ]
 }
