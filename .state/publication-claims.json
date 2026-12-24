@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T17:44:02.566Z",
+  "updatedAt": "2026-12-24T17:44:04.840Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23188,7 +23188,7 @@
     },
     {
       "claimId": "110ade05-4969-4fd7-aecc-3acfdf6fca8d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/chandigarh-news/ludhiana-civic-body-launches-portal-to-offer-319-parks-for-adoption-to-public-industry-101798132693518.html",
         "title-city:ludhiana civic body launches portal to offer 319 parks for adoption to public industry|ludhiana",
@@ -23209,7 +23209,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-24T17:44:02.566Z",
-      "expiresAt": "2026-12-24T17:59:02.566Z"
+      "expiresAt": "2026-12-24T17:59:02.566Z",
+      "finalizedAt": "2026-12-24T17:44:04.840Z"
     }
   ]
 }
