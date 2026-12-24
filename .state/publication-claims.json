@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T09:04:03.955Z",
+  "updatedAt": "2026-12-24T10:12:57.055Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23029,6 +23029,30 @@
       "claimedAt": "2026-12-24T09:04:01.487Z",
       "expiresAt": "2026-12-24T09:19:01.487Z",
       "finalizedAt": "2026-12-24T09:04:03.955Z"
+    },
+    {
+      "claimId": "1106a000-60a2-42ae-8c79-99025e7e84a6",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/lohia-worldspace-to-invest-up-to-1100-crore-in-residential-projects-in-lucknow-delhi/137009339",
+        "title-city:lohia worldspace to invest up to 1 100 crore in residential projects in lucknow delhi|lucknow",
+        "dedupe:f72974d41ae16eb6524f57240b3ca7af8aeee976720989055f546ad7bc263da9",
+        "dedupe:a12c60f29d592bf956b0c4d302fd23395af3cd423b5a0744981ad4e0b9e14641",
+        "dedupe:a8ac2e4fdc181af0bfcb3a5ad7bacf77f92224f880613fdf55391427088ed070",
+        "dedupe:c20487c6c5bdb3ccb32e17379f0514e65893a8a7807d444eacf21ddb1345c971",
+        "dedupe:26438b503f47360e59086eb57b76adfa9d466b6aa554c5ae214df7c992531084"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "lucknow",
+      "canonicalEventCity": "lucknow",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "lucknow"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T10:12:57.055Z",
+      "expiresAt": "2026-12-24T10:27:57.055Z"
     }
   ]
 }
