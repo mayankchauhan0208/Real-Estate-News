@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T17:44:04.840Z",
+  "updatedAt": "2026-12-24T19:50:13.317Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23211,6 +23211,31 @@
       "claimedAt": "2026-12-24T17:44:02.566Z",
       "expiresAt": "2026-12-24T17:59:02.566Z",
       "finalizedAt": "2026-12-24T17:44:04.840Z"
+    },
+    {
+      "claimId": "8f74b4ea-e226-4939-bcf3-a5bc7e4e5e2b",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/economy/news/large-real-estate-projects-may-soon-transform-kolkata-s-city-skyline-126122500021_1.html",
+        "title-city:large real estate projects may soon transform kolkata s city skyline|kolkata",
+        "dedupe:e913019829d498e6f3b5dabf2a7e3e5f27737369cf272aca56404677845cff8c",
+        "dedupe:dc146da789c66a4edcf0004efd0030bfef77070a37fc9ddc9bef9aba30a9d247",
+        "dedupe:a324364562e4c71f65a5d5e8dfe2fe45a052dcbf6ebd1c597682897cdf86c63e",
+        "dedupe:df65694776c182d234ee7faf600db39942c96d9adc597c1fcf4ffa64b67e7888",
+        "dedupe:8d9dbb4f47c32aa62cd702be6b5e41773d9995252ffc8e77d56eb003d763da17",
+        "dedupe:2b3d74182957acf5269210933c4e018b5a1665b05cf0c83d8862327284323640"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T19:50:13.317Z",
+      "expiresAt": "2026-12-24T20:05:13.317Z"
     }
   ]
 }
