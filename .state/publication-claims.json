@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T10:12:59.978Z",
+  "updatedAt": "2026-12-24T11:14:30.261Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23054,6 +23054,31 @@
       "claimedAt": "2026-12-24T10:12:57.055Z",
       "expiresAt": "2026-12-24T10:27:57.055Z",
       "finalizedAt": "2026-12-24T10:12:59.978Z"
+    },
+    {
+      "claimId": "6d9d47d7-d901-4fe5-ae6c-724ebd8a4a05",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://atsgreens.com/blog/living-on-noida-expressway-what-are-the-real-advantages-of-choosing-an-apartment-here",
+        "title-city:living on noida expressway benefits of buying an apartment|noida",
+        "dedupe:f5a9bbed8733ddf6bba49750af00b067a7126ec81dc6542ec020af61733e0e50",
+        "dedupe:59c18be84fc35b506ee062204c10ec3841d999f90c2be949b894f6434cbcc8aa",
+        "dedupe:45012062b7ad4cd5acf1a27a0a1fb3597b2828aa4f9aa0d9fbd1ed565fcc9635",
+        "dedupe:28abf73b202a8dcdbaf858ea232e11a21b0ece869ff4fd1a0515313aaaa5836c",
+        "dedupe:d9d161b6f570cfc4b07d8b0bdb678803fff37fd414640cb0afc27e128e2f5a11",
+        "dedupe:d2f87192bb4f63b2f0849c9ea1eb967383e2bd22667d801d74f39e312ec0d61b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T11:14:30.261Z",
+      "expiresAt": "2026-12-24T11:29:30.261Z"
     }
   ]
 }
