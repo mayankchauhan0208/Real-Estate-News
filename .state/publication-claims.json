@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T02:33:58.162Z",
+  "updatedAt": "2026-12-24T03:39:43.840Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22844,6 +22844,30 @@
       "claimedAt": "2026-12-24T02:33:55.555Z",
       "expiresAt": "2026-12-24T02:48:55.555Z",
       "finalizedAt": "2026-12-24T02:33:58.162Z"
+    },
+    {
+      "claimId": "beeae1d6-4f9b-400c-9c42-1b3c6c666a8f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/nbcc-india-secures-bids-worth-1892-crore-for-71-flats-in-avenue-towers-in-delhi/137001271",
+        "title-city:nbcc india secures bids worth 1 892 crore for 71 flats in avenue towers in delhi|new_delhi",
+        "dedupe:12e87c3a69d597e6b0de387b59e2e6ea09f9b086f927b7aba35e7eb71d94b118",
+        "dedupe:24c09a939578e537fea9a79225b8b543bdd336626494a7d8631f34eb95ab1f40",
+        "dedupe:7a9c821c1d6609dcabd043d5267cd4a34e538ee35df5d6364d56bea2577e871a",
+        "dedupe:9c323875b496c15193f6c46f90a7d72bdaab8b12ae32a79c65efa7c2d89e0dfa",
+        "dedupe:84bfd8e4cd95a51ead5029c8a53d82f3595bfab9e79e9aa3f4c0851d9494238d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T03:39:43.840Z",
+      "expiresAt": "2026-12-24T03:54:43.840Z"
     }
   ]
 }
