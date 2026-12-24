@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T11:14:33.106Z",
+  "updatedAt": "2026-12-24T12:18:51.507Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23080,6 +23080,31 @@
       "claimedAt": "2026-12-24T11:14:30.261Z",
       "expiresAt": "2026-12-24T11:29:30.261Z",
       "finalizedAt": "2026-12-24T11:14:33.106Z"
+    },
+    {
+      "claimId": "ae62cc34-a388-4ae6-81f1-ca011bd06f71",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/hospitality/chalet-hotels-to-acquire-six-senses-vana-in-dehradun-for-478-5-crore/137013214",
+        "title-city:chalet hotels to acquire six senses vana in dehradun for 478 5 crore|dehradun",
+        "dedupe:513353e674ecfbc5aa6f124de73b6fb9f9991f74fbae392bc94e3d9583f21824",
+        "dedupe:d48712ebe74b3f1738a22adfc2ec12b49a0c61277359f2d304830d375416a1b8",
+        "dedupe:5decf6564f1c7930fdf9de6fe7a13098a13e404f34c2fc058af3b262b1e5e6d1",
+        "dedupe:chalet hotels acquire six senses vana dehradun|amount:478.5-crore|dehradun",
+        "dedupe:79e70c730de339cd3d94301139aac02569599f0a27f6e0d9d94a67e9707e7b33",
+        "dedupe:4c0fd486e85b63cd0114779d7b42f182a0de75fbcc28752ad906234b5e22f91e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "dehradun",
+      "canonicalEventCity": "dehradun",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "dehradun"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T12:18:51.507Z",
+      "expiresAt": "2026-12-24T12:33:51.507Z"
     }
   ]
 }
