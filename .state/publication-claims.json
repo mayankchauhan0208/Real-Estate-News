@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T06:54:39.163Z",
+  "updatedAt": "2026-12-24T09:03:49.283Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -22975,6 +22975,32 @@
       "claimedAt": "2026-12-24T06:54:36.796Z",
       "expiresAt": "2026-12-24T07:09:36.796Z",
       "finalizedAt": "2026-12-24T06:54:39.163Z"
+    },
+    {
+      "claimId": "49b53710-31dc-4820-bf96-1fbc3a7a30a2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/arttech-tarana-life-gurugram-senior-living",
+        "title-city:arttech announces rs 450 crore senior living project in gurugram with tarana life|gurugram",
+        "dedupe:d78b68051e34d955a2e36e99948e099ae7292b11bd5ab1849061265713908ff0",
+        "dedupe:681a7dffd795bd5fac2aec98f82c57217319dd7753ba638163308dec700ab548",
+        "dedupe:d234a55f77196c6949c9602d230ceb6a7114897c0958f3a3813ca1ad047b9754",
+        "dedupe:c4a0e0ef8eac25150ae00d5a93ef810f177cbba527bbfbc2c31b08d7b4c10b44",
+        "dedupe:arttech announces senior gurugram tarana life|amount:450-crore|gurugram",
+        "dedupe:9b4f97348852f00aa24c9475a4d1b41d8b683c05b76dbc2c94f4b9f50b36e6fa",
+        "dedupe:aa7fdbd401ae8ca1cfa67f5c3fa2856619f888b5cd0c33fa333b673942fc450b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T09:03:49.283Z",
+      "expiresAt": "2026-12-24T09:18:49.283Z"
     }
   ]
 }
