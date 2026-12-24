@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T12:19:08.935Z",
+  "updatedAt": "2026-12-24T13:26:04.733Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23133,6 +23133,31 @@
       "claimedAt": "2026-12-24T12:19:05.346Z",
       "expiresAt": "2026-12-24T12:34:05.346Z",
       "finalizedAt": "2026-12-24T12:19:08.935Z"
+    },
+    {
+      "claimId": "5e5b19d9-fc84-4eaf-95eb-13c39f9cbe4d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://livehindustan.com/ncr/ghaziabad/ghaziabad-haranandipuram-phase-2-approved-aerocity-land-pooling-and-golf-course-cleared-201798118087898.html",
+        "title-city:हरन द प रम आव स य य जन क द सर चरण क ल आउट क म ज र|ghaziabad",
+        "dedupe:6ff4a901db417101b249e10444f939afd25cf8e937b8b73389c1bf455ac41687",
+        "dedupe:80a42df94a62fd8eeb199d0eaa04491c3be8546aa1a10c09dc2dd3c68e7ad9ce",
+        "dedupe:65804f5471a01cdd9904bf9d0db81ef0949c5675a3db0338d5b7dc0a3eb0209f",
+        "dedupe:d55a249b9a911bb05a9dc2a3f0db03b2697e9c19a1b730226bf1ed9979a0bd23",
+        "dedupe:1889104133b7992d208869b46bd5d75120e4c14ea16cdb971c9bb24d6dd63af1",
+        "dedupe:378c07c0b76f2f45905b14faa373bb842e9e9324eb2af02a999a642e1c75b6b8"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T13:26:04.733Z",
+      "expiresAt": "2026-12-24T13:41:04.733Z"
     }
   ]
 }
