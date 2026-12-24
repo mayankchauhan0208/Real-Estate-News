@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T09:03:51.713Z",
+  "updatedAt": "2026-12-24T09:04:01.487Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23002,6 +23002,32 @@
       "claimedAt": "2026-12-24T09:03:49.283Z",
       "expiresAt": "2026-12-24T09:18:49.283Z",
       "finalizedAt": "2026-12-24T09:03:51.713Z"
+    },
+    {
+      "claimId": "147d2535-6e08-43f5-9283-8b01c6bb52a2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/ganpati-group-rs-150-crore-hyatt-hotel-vizag",
+        "title-city:ganpati group to invest rs 150 crore in hyatt affiliated hotel in visakhapatnam|visakhapatnam",
+        "dedupe:bd102dce19e373c8e528627b9db96614ddbf43963a38d2eb29008216dbffbca6",
+        "dedupe:75f5fab1b706438d84372d41a45da831936a453d29a84ad54e9bd4f4c5b6c6cb",
+        "dedupe:e53ef50aac73a1736fe3105aea10c8415e02b147f041a1a2419dff376d79aa2c",
+        "dedupe:aca422679611ac31bcc87fc2956bb276480879d11343d921afb4913bb01ffb77",
+        "dedupe:ganpati group hyatt affiliated hotel visakhapatnam|amount:150-crore|visakhapatnam",
+        "dedupe:2e1ee3a11b8046d328813d41f2047f7672bf035d0a8ec5886c6dd6ab7d7493d4",
+        "dedupe:92c598ea5ac469133d0052c1a4ff0b521c16f0b814d8b189e5ab74d70b882ca3"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "visakhapatnam",
+      "canonicalEventCity": "visakhapatnam",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "visakhapatnam"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T09:04:01.487Z",
+      "expiresAt": "2026-12-24T09:19:01.487Z"
     }
   ]
 }
