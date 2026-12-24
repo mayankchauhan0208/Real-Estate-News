@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T12:18:54.556Z",
+  "updatedAt": "2026-12-24T12:19:05.346Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23106,6 +23106,32 @@
       "claimedAt": "2026-12-24T12:18:51.507Z",
       "expiresAt": "2026-12-24T12:33:51.507Z",
       "finalizedAt": "2026-12-24T12:18:54.556Z"
+    },
+    {
+      "claimId": "75aa7b8d-4ed6-4d2e-9b4e-a2a107174d1d",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://atsgreens.com/blog/ats-le-grandiose-a-luxury-residential-project-in-sector-150-noida-with-modern-amenities-and-green-spaces",
+        "title-city:ats le grandiose luxury apartments in sector 150 noida|noida",
+        "dedupe:0a63f4d6a0fdeca40d019ffd1bb9791f633c95d6e8e1de020ba94c6d15b45917",
+        "dedupe:621753a8175fe99741d1190903cc24d73e42fe666635e17c2f999abc84ebc000",
+        "dedupe:e45de51e7aaa2987f640bf5d3334e11e4858be1d14387dd859526f2e3636b509",
+        "dedupe:1be6cfe411f4551aab71f989f26a44f60658162a2eda2822b9559a1a56be314b",
+        "dedupe:ats le grandiose apartments sector150 noida|sector:150|noida",
+        "dedupe:46b2d12eca9d646a33df7580092ee7f523ae42972b3f1d9f76e3ff85a4c74f63",
+        "dedupe:2ac86a19395a523a998bf223f9b5eb440b5beb0d8aae9d3e7722c42982050267"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-24T12:19:05.346Z",
+      "expiresAt": "2026-12-24T12:34:05.346Z"
     }
   ]
 }
