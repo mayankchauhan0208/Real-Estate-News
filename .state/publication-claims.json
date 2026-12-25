@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T14:09:34.267Z",
+  "updatedAt": "2026-12-25T20:45:04.059Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23392,6 +23392,31 @@
       "claimedAt": "2026-12-25T14:09:31.577Z",
       "expiresAt": "2026-12-25T14:24:31.577Z",
       "finalizedAt": "2026-12-25T14:09:34.267Z"
+    },
+    {
+      "claimId": "e4bd22bd-7321-4eea-bd29-cbd3298e3aca",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://indianexpress.com/article/cities/pune/pune-sra-housing-swamipuram-society-vadgaon-bk-lifts-water-smart-meters-11021119",
+        "title-city:pune slum rehabilitation poor living conditions struggle for water power clean premises|pune",
+        "dedupe:d573889fc19122ffbcea52a05c330d2dee403e2313e5bd0d1580476ce41a0e8d",
+        "dedupe:a4e2e5589af8602a82079e5bc562284a731e04b9aa84c84bf99001aaedf62fc4",
+        "dedupe:9e61ef3b00837642b149a891f6cf3d1ac724b9aa75dd9e1ea104ffac2b061e60",
+        "dedupe:64ae7eaca7f33124296e76d7979c8743a37321396358cfaa1bebb63fef61e68c",
+        "dedupe:4afb2eca62e1c1579e2b76c946de69bf180e85707f4ad0b1ef8d3bab3614e1b4",
+        "dedupe:71b70bfdc0f31948bdb03612c7e124fbdb9a57f50daf03fbb853a337dd6562b0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-25T20:45:04.059Z",
+      "expiresAt": "2026-12-25T21:00:04.059Z"
     }
   ]
 }
