@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T07:40:25.154Z",
+  "updatedAt": "2026-12-25T13:08:47.504Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23338,6 +23338,33 @@
       "claimedAt": "2026-12-25T07:40:22.671Z",
       "expiresAt": "2026-12-25T07:55:22.671Z",
       "finalizedAt": "2026-12-25T07:40:25.154Z"
+    },
+    {
+      "claimId": "8784ba94-71cc-4ebb-a7bd-7d5952dbfb75",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/entertainment/bollywood/rakesh-roshan-s-filmkraft-productions-leases-3-000-sq-ft-mumbai-office-to-brandmovers-for-8-lakh-monthly-rent-101798198592649.html",
+        "title-city:rakesh roshan s filmkraft productions leases 3 000 sq ft mumbai office to brandmovers for 8 lakh monthly rent|mumbai",
+        "dedupe:545dcb5b88f2f6601f42e4274546c7969a65b65b6ea5fe1133ca062d07ff584f",
+        "dedupe:f672fae6158136104dedcf54328c2355a640f17070565312149c6a4b2ff4f286",
+        "dedupe:3521fd35f44e6648b725f352642e7a8e1f25b44b362fc640aa3e39109c6dfeaf",
+        "dedupe:033cea72a8db96195463fada1a63036ebaba44bd3d56eb4728496b9d98a77806",
+        "dedupe:rakesh roshan s filmkraft productions leases mumbai office brandmovers monthly rent|scale:000-sqft|amount:8-lakh|mumbai",
+        "dedupe:49420b523024536462d1ae00895950a3294fd2e3f154a0ba4bd0e356b96a2271",
+        "dedupe:36aa91a3137fceda4baef1d324526950397b6bdb87c175808cf172a5fbfe4a34",
+        "dedupe:76157868ce4dbf45c07913762482e67b7cddb9c9769f37efc748c7c4a89bfd5f"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-25T13:08:47.504Z",
+      "expiresAt": "2026-12-25T13:23:47.504Z"
     }
   ]
 }
