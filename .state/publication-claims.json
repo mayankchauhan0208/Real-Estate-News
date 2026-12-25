@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T07:40:10.663Z",
+  "updatedAt": "2026-12-25T07:40:13.399Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23289,7 +23289,7 @@
     },
     {
       "claimId": "b2db2f6c-59c8-4aab-907b-8145e24bb8e2",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndmwnzk=/ashar-group-reports-inr-1-300-crore-in-bookings-across-two-thane-residential-projects",
         "title-city:ashar group reports inr 1 300 crore in bookings across two thane residential projects|thane",
@@ -23310,7 +23310,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-25T07:40:10.663Z",
-      "expiresAt": "2026-12-25T07:55:10.663Z"
+      "expiresAt": "2026-12-25T07:55:10.663Z",
+      "finalizedAt": "2026-12-25T07:40:13.399Z"
     }
   ]
 }
