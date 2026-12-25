@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T07:40:13.399Z",
+  "updatedAt": "2026-12-25T07:40:22.671Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23312,6 +23312,31 @@
       "claimedAt": "2026-12-25T07:40:10.663Z",
       "expiresAt": "2026-12-25T07:55:10.663Z",
       "finalizedAt": "2026-12-25T07:40:13.399Z"
+    },
+    {
+      "claimId": "c7059fdc-1a06-45d0-bb3e-811cdbd35ed9",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/divyansh-india-health-camp-construction-workers",
+        "title-city:divyansh india holds free health camp for workers|ghaziabad",
+        "dedupe:60db07f10f33ba9e0493f4428cb3c917258b07af3e3b7dc84b56e88384132fc7",
+        "dedupe:26547534dcfddc7842c2713f2082950b89616da6b2e36e732b3b1e968bed7e99",
+        "dedupe:ac5c30144437d65849f0d7dd75b74f80199e79caead41c7cfd0d84dae2f0af53",
+        "dedupe:4fafcb731aa31c3194ddece88a91b9a58672a1ea9cc82bd8cc320c129bd5ea4f",
+        "dedupe:e3f92fa787228bd5535030ebb53ba4fd4e893a2572796e62414112bc5426d438",
+        "dedupe:c34cf5b3ed9f7ffc8d89a6a8f692083620b5ad7a01e8e1b15b56d5a29902b63b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ghaziabad",
+      "canonicalEventCity": "ghaziabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ghaziabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-25T07:40:22.671Z",
+      "expiresAt": "2026-12-25T07:55:22.671Z"
     }
   ]
 }
