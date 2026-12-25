@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T01:15:40.163Z",
+  "updatedAt": "2026-12-25T03:24:38.054Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23260,6 +23260,31 @@
       "claimedAt": "2026-12-25T01:15:37.720Z",
       "expiresAt": "2026-12-25T01:30:37.720Z",
       "finalizedAt": "2026-12-25T01:15:40.163Z"
+    },
+    {
+      "claimId": "29ddb5ea-8589-4847-846e-71927cec127f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/delhi-news/nbcc-raises-1-892cr-in-e-auction-of-premium-flats-in-delhi-101798137445324.html",
+        "title-city:nbcc raises 1 892cr in e auction of premium flats in delhi|new_delhi",
+        "dedupe:7fbc56146fd1af08ce2cf425bd2caa8e848f0a4caaa76201dba18a79402674db",
+        "dedupe:c00cbedcd5d50ba98dd90321810cbf31ec24747e4e12c509ab2d5c72c42e9de8",
+        "dedupe:14651cedd97858e5741c8579bb3231a608ad68105e4f32672174b00d90f903e3",
+        "dedupe:a0dcfb93725ee7b81e204ba2b5b17ad3df85e40f98b2cdf4100a3f9effce0733",
+        "dedupe:6f825dcce4f28d4e08f661b5e2f23cf25e8e0e0c1d9d1a87883dccfe17e957eb",
+        "dedupe:e0237534c09c6c152825b0cc9ca48b46dbf295a833dd584519b846743ccaaab5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-25T03:24:38.054Z",
+      "expiresAt": "2026-12-25T03:39:38.054Z"
     }
   ]
 }
