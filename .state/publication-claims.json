@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T13:08:49.632Z",
+  "updatedAt": "2026-12-25T14:09:31.577Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23366,6 +23366,31 @@
       "claimedAt": "2026-12-25T13:08:47.504Z",
       "expiresAt": "2026-12-25T13:23:47.504Z",
       "finalizedAt": "2026-12-25T13:08:49.632Z"
+    },
+    {
+      "claimId": "85f01206-84b6-46b2-83e7-570b690d429e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndm2mjy=/indigo-ventures-invests-in-nuplay-ai-to-expand-agentic-ai-adoption-across-airline-operations",
+        "title-city:indigo ventures invests in nuplay ai to expand agentic ai adoption across airline operations|bangalore",
+        "dedupe:3b37006a6ef37bafb41bd0e470750c25a8ad0d8d999e738e727cdc116815bd19",
+        "dedupe:31bcab7a1ea07bdff60c14fdc3109f10af752c0b4271c8cf6ab5f378412efe67",
+        "dedupe:b5d834e09ff5d212cb6cc19f35a1b35444231152e32cd4af64872f7c5d3c9954",
+        "dedupe:fbde94fded0c6377bddd8ff5018f982bf2f2d5b4bdefc871b5d9b9f4e2121170",
+        "dedupe:ef3a8abd355d477329986dd9ace832ecdaecdc24093753854c693ee8ec0562a6",
+        "dedupe:977996a4c7a5f1ded9fe8badb5d43b1ef954371586f6be582d594209e204f0a4"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-25T14:09:31.577Z",
+      "expiresAt": "2026-12-25T14:24:31.577Z"
     }
   ]
 }
