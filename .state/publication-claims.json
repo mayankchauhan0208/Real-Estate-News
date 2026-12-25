@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T01:15:37.720Z",
+  "updatedAt": "2026-12-25T01:15:40.163Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23240,7 +23240,7 @@
     },
     {
       "claimId": "3747d01d-f762-41f2-b4f1-52d46a4de5aa",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndm1nzg=/chennai-builder-harinarayanan-developers-enters-housing-with-48-unit-infinipark-near-tambaram-targets-1-000-apartments-in-five-years",
         "title-city:chennai builder harinarayanan developers enters housing with 48 unit infinipark near tambaram targets 1 000|chennai",
@@ -23258,7 +23258,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-25T01:15:37.720Z",
-      "expiresAt": "2026-12-25T01:30:37.720Z"
+      "expiresAt": "2026-12-25T01:30:37.720Z",
+      "finalizedAt": "2026-12-25T01:15:40.163Z"
     }
   ]
 }
