@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T11:54:07.987Z",
+  "updatedAt": "2026-12-26T16:11:41.944Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23677,6 +23677,31 @@
       "claimedAt": "2026-12-26T11:54:05.231Z",
       "expiresAt": "2026-12-26T12:09:05.231Z",
       "finalizedAt": "2026-12-26T11:54:07.987Z"
+    },
+    {
+      "claimId": "4bfcf6c6-9d3c-43ea-963d-a76eebbe0377",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/mumbais-next-property-hotspots-may-not-be-near-metro-stations-how-small-roads-and-bridges-could-change-the-game/articleshow/137055248.cms",
+        "title-city:mumbai s next property hotspots may not be near metro stations how small roads and bridges could change the game|mumbai",
+        "dedupe:0222e0db87cfe9e2cc68a6cae581ecbbf3fc40458832b00d2f0cff47c2aa87d9",
+        "dedupe:42b179e0c7434eefa8f7f8ae34eab3524cf270c9f1c5917cce9775da44a6413c",
+        "dedupe:9382cd49ae6d23a6d8b313d07308f039c7fe278dcba86de703dcbebb40232a56",
+        "dedupe:8da6572c507859041a09eed8c09e76536ae136d7c995e2cd3a6b6cc2bee9ee50",
+        "dedupe:6ff340d922be008a1e4d880629972508f375bc7216f4b1343dfeec54f522c031",
+        "dedupe:bb3af7a548db3fddf4be67096c1d283e4ab59ec26203a55ac698742511eef5e8"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T16:11:41.944Z",
+      "expiresAt": "2026-12-26T16:26:41.944Z"
     }
   ]
 }
