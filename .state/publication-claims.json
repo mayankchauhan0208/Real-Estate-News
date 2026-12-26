@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:00:17.177Z",
+  "updatedAt": "2026-12-26T03:10:20.806Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23444,6 +23444,31 @@
       "claimedAt": "2026-12-26T01:00:14.857Z",
       "expiresAt": "2026-12-26T01:15:14.857Z",
       "finalizedAt": "2026-12-26T01:00:17.177Z"
+    },
+    {
+      "claimId": "92a008e0-cf4e-4ac3-83c4-5713030bb20c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/noida-news/land-allotment-schemes-launched-in-gb-nagar-101798221755582.html",
+        "title-city:land allotment schemes launched in gb nagar|noida",
+        "dedupe:de0f1300a663d01ef38dc31040242a503a7baf307ae2b517694e23848d3d002a",
+        "dedupe:239efbc553e30ec74ab908c1ff22339531167ff7bd2b83792dc545e98f1a0eb6",
+        "dedupe:0187a6d5fb4dcfca3973f616d22fb5aeaf37b27464164dcd3be5fc7b185cff2f",
+        "dedupe:aea4d694a0df4984abfafeff6cde37b4b48eafe528094c32eea8e1de39d22e76",
+        "dedupe:ee21c24499602d5bb2587480399efad135a0c22d3667ffdefda1d8483498d647",
+        "dedupe:95f2bb43f793cfd355bfd01651e6c79df2c37df2f09f67e5bfdf67dca199a721"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T03:10:20.806Z",
+      "expiresAt": "2026-12-26T03:25:20.806Z"
     }
   ]
 }
