@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T20:45:06.551Z",
+  "updatedAt": "2026-12-26T01:00:14.857Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23418,6 +23418,31 @@
       "claimedAt": "2026-12-25T20:45:04.059Z",
       "expiresAt": "2026-12-25T21:00:04.059Z",
       "finalizedAt": "2026-12-25T20:45:06.551Z"
+    },
+    {
+      "claimId": "3e51fefb-fafe-4466-8839-80d42ffc837c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndm2nty=/kolkata-s-top-10-developers-hold-inr-43-036-crore-residential-pipeline-for-2027-2032-cre-matrix",
+        "title-city:kolkata s top 10 developers hold inr 43 036 crore residential pipeline for 2027 2032 cre matrix|kolkata",
+        "dedupe:68ff8470c0385bcc4b62717fa1c4df41f1ab12d63b8e44f621e1f0f8f541d07e",
+        "dedupe:5cb0f2d65b0a4acf957e2200a6339a600f2ddffd4e6a200b363c5ca8a6aa1273",
+        "dedupe:4f9cf0616a1872cc032eadbdde057a9f90fbf522ad9d32876d14f05f42d535ec",
+        "dedupe:965139e8d5f4863136ba14dc531dcd39623a921fe0c9bc74bb219d8ddb4c809f",
+        "dedupe:b0f48daec94e0726205b37e3d145e25ccc1153f83ae72b8074be3258086dfe40",
+        "dedupe:eda8dcfddc8d075b92e1ffcb0b3b8acd289770cea1c93797d2a712077136a881"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T01:00:14.857Z",
+      "expiresAt": "2026-12-26T01:15:14.857Z"
     }
   ]
 }
