@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T09:42:11.884Z",
+  "updatedAt": "2026-12-26T11:54:05.231Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23654,6 +23654,28 @@
       "claimedAt": "2026-12-26T09:42:09.512Z",
       "expiresAt": "2026-12-26T09:57:09.512Z",
       "finalizedAt": "2026-12-26T09:42:11.884Z"
+    },
+    {
+      "claimId": "89944a6d-f04f-45e8-912c-1eb77598d2eb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndm2oty=/connplex-cinemas-launches-gameplex-gaming-and-entertainment-centres-starting-with-mundra-in-gujarat-and-hapur-in-up",
+        "title-city:connplex cinemas launches gameplex gaming and entertainment centres starting with mundra in gujarat and hapur in up|gujarat",
+        "dedupe:aef48ac4803a7845135fa42345c5d0ddb52ff8bcd18fcb48b046fad6d7d81153",
+        "dedupe:424c8452fb096e890e8ac1ec37f4c68867d5a9d629f0c20dd15741d7a9fc6b98",
+        "dedupe:855af0e5805fd6cee3e6efb6f68d522629cf6c5ddda7549fd8eec3f7a30f549c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "gujarat",
+      "canonicalEventCity": "gujarat",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "gujarat"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T11:54:05.231Z",
+      "expiresAt": "2026-12-26T12:09:05.231Z"
     }
   ]
 }
