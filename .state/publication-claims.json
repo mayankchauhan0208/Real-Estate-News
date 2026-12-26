@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T06:27:12.553Z",
+  "updatedAt": "2026-12-26T06:27:22.988Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23547,6 +23547,60 @@
       "claimedAt": "2026-12-26T06:27:10.152Z",
       "expiresAt": "2026-12-26T06:42:10.152Z",
       "finalizedAt": "2026-12-26T06:27:12.553Z"
+    },
+    {
+      "claimId": "ab67a3bd-5399-4f26-bf41-c1ea86ebb5ad",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/mumbai-real-estate-reliance-adani-jsw-godrej-properties-expand-presence-through-redevelopment-and-land-deals-in-2026-101798261223858.html",
+        "title-city:mumbai real estate reliance adani jsw godrej properties expand presence through redevelopment and land deals in 2026|navi_mumbai",
+        "dedupe:a28dadcaf3d29cca297acb7c035471e087c28eb5aa0ad65ddafa8a64a8963538",
+        "dedupe:3c5589a3735986f9378b8165903a634e113f855de7c54fc6e1e304dbdea6fbae",
+        "dedupe:9ecdd3719b6ed9b217aa2962d43c247899968a674fbc620a7817266e1dda3565",
+        "dedupe:6df94c2c4f378d8678f52b66191c88df5204296d83b8ffd2f1e3b63d63122f16",
+        "dedupe:1fa13255900074238872cd4fb844b5350ab764b3e4d21884431ec64a456f0067",
+        "dedupe:e326bdaa5d2f3cf5075cb7dd1a323eee26a3df3781e8e254d3501640851dd0a9"
+      ],
+      "semanticIdentity": {
+        "city": "navi_mumbai",
+        "canonicalEventCity": "navi_mumbai",
+        "normalizedBuilder": "godrej-properties",
+        "normalizedProject": "",
+        "canonicalEventType": "land-acquisition",
+        "builder": "godrej-properties",
+        "project": "",
+        "eventType": "land-acquisition",
+        "numericAnchors": [
+          "101:acre",
+          "10:number",
+          "11000:crore",
+          "165:acre",
+          "2.5:acre",
+          "2025:number",
+          "2026:number",
+          "20:number",
+          "26:number",
+          "42:number",
+          "50:acre",
+          "51:number",
+          "6000:crore",
+          "73.89:acre",
+          "8:million sq ft",
+          "956:crore"
+        ],
+        "canonicalEventFingerprint": "godrej-properties|navi_mumbai|land-acquisition|101:acre,10:number,11000:crore",
+        "semanticClusterId": "cluster:ab950e9ded3c76ada9ae2aca"
+      },
+      "publishedCity": "navi_mumbai",
+      "canonicalEventCity": "navi_mumbai",
+      "canonicalEventFingerprint": "godrej-properties|navi_mumbai|land-acquisition|101:acre,10:number,11000:crore",
+      "semanticClusterId": "cluster:ab950e9ded3c76ada9ae2aca",
+      "city": [
+        "navi_mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T06:27:22.988Z",
+      "expiresAt": "2026-12-26T06:42:22.988Z"
     }
   ]
 }
