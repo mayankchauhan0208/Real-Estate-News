@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:00:14.857Z",
+  "updatedAt": "2026-12-26T01:00:17.177Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23421,7 +23421,7 @@
     },
     {
       "claimId": "3e51fefb-fafe-4466-8839-80d42ffc837c",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndm2nty=/kolkata-s-top-10-developers-hold-inr-43-036-crore-residential-pipeline-for-2027-2032-cre-matrix",
         "title-city:kolkata s top 10 developers hold inr 43 036 crore residential pipeline for 2027 2032 cre matrix|kolkata",
@@ -23442,7 +23442,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-26T01:00:14.857Z",
-      "expiresAt": "2026-12-26T01:15:14.857Z"
+      "expiresAt": "2026-12-26T01:15:14.857Z",
+      "finalizedAt": "2026-12-26T01:00:17.177Z"
     }
   ]
 }
