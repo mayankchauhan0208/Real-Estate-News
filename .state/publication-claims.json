@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T16:11:44.228Z",
+  "updatedAt": "2026-12-26T23:39:35.051Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23703,6 +23703,32 @@
       "claimedAt": "2026-12-26T16:11:41.944Z",
       "expiresAt": "2026-12-26T16:26:41.944Z",
       "finalizedAt": "2026-12-26T16:11:44.228Z"
+    },
+    {
+      "claimId": "81e680b9-d6d3-4fd3-a73c-e34cf67ccd36",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndm3mze=/madhya-pradesh-plans-inr-20-000-crore-investment-in-jabalpur-with-2-500-acre-industrial-belt-500-mw-data-centre-and-logistics-park",
+        "title-city:madhya pradesh plans inr 20 000 crore investment in jabalpur with 2 500 acre industrial belt 500 mw data centre and|jabalpur",
+        "dedupe:70a4941d5949de9ddcbe390774de55f46248ec5bea1a8ce028989e760f321cf7",
+        "dedupe:e89f8ce5a34f084d9db26d3afdfac2f53ead1ede820085bed916a94976048833",
+        "dedupe:1c923c540e3b4e00ef315aef321d057baefd8771dcc4d0b1eca2b04cb32bf1ff",
+        "dedupe:1f0e9c38f3319c4cd7899f773105740ac2237d4e6eced2ffcc36eb43ba391957",
+        "dedupe:madhya pradesh plans jabalpur acre industrial belt mw data centre|scale:500-acre|jabalpur",
+        "dedupe:31efcccfe463bbce01e130a8fe563c7fa010c3bdb3fb8e5305d1786e83bbd155",
+        "dedupe:f0ab6619286cddd1cab2a02f518c63eaf8b008af00a30816d780e75b3b9d139c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "jabalpur",
+      "canonicalEventCity": "jabalpur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "jabalpur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T23:39:35.051Z",
+      "expiresAt": "2026-12-26T23:54:35.051Z"
     }
   ]
 }
