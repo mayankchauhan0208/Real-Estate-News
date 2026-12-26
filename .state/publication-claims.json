@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T07:28:57.396Z",
+  "updatedAt": "2026-12-26T07:28:59.673Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23605,7 +23605,7 @@
     },
     {
       "claimId": "cdf516bc-de56-43b2-b0e5-5cc6e1672526",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndm2nzk=/himachal-cabinet-approves-underground-utility-duct-policy-2026-bans-valley-side-construction-above-road-level-on-key-shimla-roads",
         "title-city:himachal cabinet approves underground utility duct policy 2026 bans valley side construction above road level on|shimla",
@@ -23626,7 +23626,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-26T07:28:57.396Z",
-      "expiresAt": "2026-12-26T07:43:57.396Z"
+      "expiresAt": "2026-12-26T07:43:57.396Z",
+      "finalizedAt": "2026-12-26T07:28:59.673Z"
     }
   ]
 }
