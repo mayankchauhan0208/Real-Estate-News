@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T05:18:12.446Z",
+  "updatedAt": "2026-12-26T05:18:15.047Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23499,7 +23499,7 @@
     },
     {
       "claimId": "d1379b22-263b-43e1-a3e4-ff0576ad6a75",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndm2njk=/casio-opens-first-exclusive-store-in-ludhiana",
         "title-city:casio opens first exclusive store in ludhiana|ludhiana",
@@ -23520,7 +23520,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-26T05:18:12.446Z",
-      "expiresAt": "2026-12-26T05:33:12.446Z"
+      "expiresAt": "2026-12-26T05:33:12.446Z",
+      "finalizedAt": "2026-12-26T05:18:15.047Z"
     }
   ]
 }
