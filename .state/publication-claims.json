@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T05:18:15.047Z",
+  "updatedAt": "2026-12-26T06:27:10.152Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23522,6 +23522,30 @@
       "claimedAt": "2026-12-26T05:18:12.446Z",
       "expiresAt": "2026-12-26T05:33:12.446Z",
       "finalizedAt": "2026-12-26T05:18:15.047Z"
+    },
+    {
+      "claimId": "e991d31a-4910-4774-8cde-20c464e23da3",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://constructionworld.in/latest-construction-news/real-estate-news/motwani-constructions-explores-cultural-luxury-housing-in-bhubaneswar/102390",
+        "title-city:motwani constructions explores cultural luxury housing in bhubaneswar|bhubaneswar",
+        "dedupe:196170e35524271f22d1ccfa2482c4af9f130773a4f1f7fc0a5708e996b2d29e",
+        "dedupe:3badf39f5523710a9379db99d2c384b5fecfd87e6316af72c90561746c1bd067",
+        "dedupe:51a433db90fe5ea5e6c72302d67eb9aa9a6c6c2c36ea9d2c555524a757b9693b",
+        "dedupe:c1b875007bbfcc7d8b4acd55e2f3548262dcbd1a364d15f4f3ab83967053e8e8",
+        "dedupe:5600728d7b49dc4194f0543fca34b2469d64d0306adf6ba1f40efa4d3f3d4204"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bhubaneswar",
+      "canonicalEventCity": "bhubaneswar",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bhubaneswar"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T06:27:10.152Z",
+      "expiresAt": "2026-12-26T06:42:10.152Z"
     }
   ]
 }
