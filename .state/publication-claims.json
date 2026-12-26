@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T06:27:22.988Z",
+  "updatedAt": "2026-12-26T06:27:25.843Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23550,7 +23550,7 @@
     },
     {
       "claimId": "ab67a3bd-5399-4f26-bf41-c1ea86ebb5ad",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/real-estate/mumbai-real-estate-reliance-adani-jsw-godrej-properties-expand-presence-through-redevelopment-and-land-deals-in-2026-101798261223858.html",
         "title-city:mumbai real estate reliance adani jsw godrej properties expand presence through redevelopment and land deals in 2026|navi_mumbai",
@@ -23600,7 +23600,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-26T06:27:22.988Z",
-      "expiresAt": "2026-12-26T06:42:22.988Z"
+      "expiresAt": "2026-12-26T06:42:22.988Z",
+      "finalizedAt": "2026-12-26T06:27:25.843Z"
     }
   ]
 }
