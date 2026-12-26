@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T03:10:23.636Z",
+  "updatedAt": "2026-12-26T04:14:44.443Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23470,6 +23470,31 @@
       "claimedAt": "2026-12-26T03:10:20.806Z",
       "expiresAt": "2026-12-26T03:25:20.806Z",
       "finalizedAt": "2026-12-26T03:10:23.636Z"
+    },
+    {
+      "claimId": "f30f9184-419d-442a-a70b-f5472d870cc2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/wework-india-inks-464-crore-deal-with-amgen-technology-for-3-13-lakh-sq-ft-in-hyderabad/137052588",
+        "title-city:wework india inks 464 crore deal with amgen technology for 3 13 lakh sq ft in hyderabad|hyderabad",
+        "dedupe:1a641c0ad17aad60e466d93fef15c457bab46aea9dfe5f2d72c79ea79d176afd",
+        "dedupe:0a7a70c6816a03cdd9bcb0a02f3633b9e3f5d2ff7f2d5b7e5a7b95e0d5430824",
+        "dedupe:c0d296965803f948e2368252a02581bcd8eba500d2ec3ef75f0310946d777528",
+        "dedupe:wework india inks deal amgen technology hyderabad|amount:464-crore|hyderabad",
+        "dedupe:d0fca9026ccc703534fd09a93084a8a930b3996d61afd5402eb4b7d96a450bbf",
+        "dedupe:d62c3ff1152055f3757cd5cb111c659dd3b0707537da74b05920e0af6fb1e3d2"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-26T04:14:44.443Z",
+      "expiresAt": "2026-12-26T04:29:44.443Z"
     }
   ]
 }
