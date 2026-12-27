@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T13:44:33.895Z",
+  "updatedAt": "2026-12-27T13:44:36.203Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23838,7 +23838,7 @@
     },
     {
       "claimId": "c434a496-c3cf-42c0-b5c1-952dc670d322",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/infrastructure/construction-boom-puts-bengalurus-groundwater-under-pressure/137082730",
         "title-city:construction boom puts bengaluru s groundwater under pressure|bangalore",
@@ -23858,7 +23858,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-27T13:44:33.895Z",
-      "expiresAt": "2026-12-27T13:59:33.895Z"
+      "expiresAt": "2026-12-27T13:59:33.895Z",
+      "finalizedAt": "2026-12-27T13:44:36.203Z"
     }
   ]
 }
