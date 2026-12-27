@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T13:44:36.203Z",
+  "updatedAt": "2026-12-27T15:57:32.216Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23860,6 +23860,31 @@
       "claimedAt": "2026-12-27T13:44:33.895Z",
       "expiresAt": "2026-12-27T13:59:33.895Z",
       "finalizedAt": "2026-12-27T13:44:36.203Z"
+    },
+    {
+      "claimId": "130808d0-6846-494d-8116-dc18a02fad42",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/explained-how-bengalurus-new-edrc-/-etdr-exchange-allows-landowners-to-sell-development-rights-online/articleshow/137084611.cms",
+        "title-city:explained how bengaluru s new edrc etdr exchange allows landowners to sell development rights online|bangalore",
+        "dedupe:b1d5034adac8c3296ce014d0a5c7cc3557493a8c264d5756cd77bfa5d75f0782",
+        "dedupe:f793f24044a42b89a4f62c27adbb4140aef01f9ef7ee4de6075e3c5b2fa3378b",
+        "dedupe:ea8cf6b34e3b2615b20d006c8ecbca6023ec045a982aeba27b08c3f875e2804f",
+        "dedupe:6077b2782ce71becdc3ddc71c41cb607f370f96ef1cc84aa1a831b2b257d2dd1",
+        "dedupe:5bd383f1d4a4ca33e2ac4a0c155bce68b3fee416806b831ee8361bcbc028fb0e",
+        "dedupe:c477504abfcd9c197c9d7cb95b3c16d994e5a8755bfe3fd9747034bf29eb1c6b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-27T15:57:32.216Z",
+      "expiresAt": "2026-12-27T16:12:32.216Z"
     }
   ]
 }
