@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T06:12:14.588Z",
+  "updatedAt": "2026-12-27T06:12:16.711Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23759,7 +23759,7 @@
     },
     {
       "claimId": "cfc530c4-d7ef-4404-8bae-17e057190216",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndm3ntm=/wework-india-plans-2-874-desk-expansion-with-inr-48-crore-bengaluru-investment",
         "title-city:wework india plans 2 874 desk expansion with inr 48 crore bengaluru investment|bangalore",
@@ -23781,7 +23781,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-27T06:12:14.588Z",
-      "expiresAt": "2026-12-27T06:27:14.588Z"
+      "expiresAt": "2026-12-27T06:27:14.588Z",
+      "finalizedAt": "2026-12-27T06:12:16.711Z"
     }
   ]
 }
