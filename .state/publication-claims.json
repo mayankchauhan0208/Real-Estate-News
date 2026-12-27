@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T23:39:37.266Z",
+  "updatedAt": "2026-12-27T02:55:21.967Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23730,6 +23730,31 @@
       "claimedAt": "2026-12-26T23:39:35.051Z",
       "expiresAt": "2026-12-26T23:54:35.051Z",
       "finalizedAt": "2026-12-26T23:39:37.266Z"
+    },
+    {
+      "claimId": "deb1361f-c732-46d6-9ecb-967852e54fb9",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/others/delhi-cm-announces-2-4l-annual-aid-to-senior-citizen-centres-101798310054615.html",
+        "title-city:delhi cm announces 2 4l annual aid to senior citizen centres|new_delhi",
+        "dedupe:25530cca2355611f7215df97a931e33436144909b9308a8c7c9968dbc0620283",
+        "dedupe:da575f9cc9e95df0ad8fa53e6ecbe6da75a5bd38e22e9e53bf05fde9f3155412",
+        "dedupe:322876af7bf672cbd0e66f3d8a9aa42e61d2e510750c489c6d88ff69ae6ffcab",
+        "dedupe:05a466042d316051c56a1b7b0f8298122bd39077e8a8c782d8eea7460b76eec3",
+        "dedupe:03f2484f64ff4e35206c36032cd04133a956a9f7a1f012bd5f2f15123acfcf9d",
+        "dedupe:528bf7774947826220cbf35fe5cd19118358ef9bf6676f42702f4f1e7ded14ca"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-27T02:55:21.967Z",
+      "expiresAt": "2026-12-27T03:10:21.967Z"
     }
   ]
 }
