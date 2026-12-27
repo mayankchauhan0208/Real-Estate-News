@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T06:12:16.711Z",
+  "updatedAt": "2026-12-27T07:15:25.651Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23783,6 +23783,31 @@
       "claimedAt": "2026-12-27T06:12:14.588Z",
       "expiresAt": "2026-12-27T06:27:14.588Z",
       "finalizedAt": "2026-12-27T06:12:16.711Z"
+    },
+    {
+      "claimId": "3f4b82c0-10c3-4cde-8890-83b3e1ca0bdb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/delhi-news/capitals-inauguration-site-to-get-new-life-new-delhi-s-1911-birthplace-still-awaits-promised-revival-101798353373148.html",
+        "title-city:capital s inauguration site to get new life new delhi s 1911 birthplace still awaits promised revival|new_delhi",
+        "dedupe:ba336ccfc9a314aa80a34d230d757b3656aa549c4570081f1bbf506a67d04a4e",
+        "dedupe:d337450174d0d538a18993a3d7d5ac3cc5123baf437f43a2411e3294605f9bc6",
+        "dedupe:2ff0dcbc249a615eb7539d259d75c09a5480725acff3c63076c730328ec4587a",
+        "dedupe:513e710f3750e84672034637e907d098dddad1f4630ee3ea2007673dd28b0308",
+        "dedupe:4201ffa756ac1ee276722c06ea87b105a2c7a8cb032e5526ddff320cf23d34be",
+        "dedupe:0fe99ad17d9b6c224d4818d742845621414e15b7050d4d1be4b77817c9c6dd48"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-27T07:15:25.651Z",
+      "expiresAt": "2026-12-27T07:30:25.651Z"
     }
   ]
 }
