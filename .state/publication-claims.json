@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T07:15:28.189Z",
+  "updatedAt": "2026-12-27T11:36:09.590Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23809,6 +23809,31 @@
       "claimedAt": "2026-12-27T07:15:25.651Z",
       "expiresAt": "2026-12-27T07:30:25.651Z",
       "finalizedAt": "2026-12-27T07:15:28.189Z"
+    },
+    {
+      "claimId": "89b9ceb7-efc9-480e-a4d6-e9da71f4e952",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://outlookmoney.com/invest/housing-sales-fall-eight-per-cent-across-top-nine-cities-in-q4-2026-delhi-ncr-kolkata-see-biggest-drops",
+        "title-city:housing sales fall eight per cent across top nine cities in q4 2026 delhi ncr kolkata see biggest drops|kolkata",
+        "dedupe:462525542f73af43cc67a30c3a146118d51fa6495fa4045fc9b98140e09cb3d0",
+        "dedupe:3cb0b9bd0c71860367d6328003948e6378bb95d85f264668ab1913add5e95b9a",
+        "dedupe:4fa50bb1b8ddec7433040be2dac319e78777a9498dc555a4e36cde82e547c6c2",
+        "dedupe:17fe8b179c307602f7c688d5dd52370259161066f01dd468f83551b09c2c1170",
+        "dedupe:4f06638ebd2fb284f2f8f4bcfc57000bdf2c80e22074e79fe04424b6f1495075",
+        "dedupe:ba586a2d55e91964c540ca32ff25dfcf5cefc234a47faa4276443c55223c9c58"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-27T11:36:09.590Z",
+      "expiresAt": "2026-12-27T11:51:09.590Z"
     }
   ]
 }
