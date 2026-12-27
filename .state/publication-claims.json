@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T11:36:12.037Z",
+  "updatedAt": "2026-12-27T13:44:33.895Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23835,6 +23835,30 @@
       "claimedAt": "2026-12-27T11:36:09.590Z",
       "expiresAt": "2026-12-27T11:51:09.590Z",
       "finalizedAt": "2026-12-27T11:36:12.037Z"
+    },
+    {
+      "claimId": "c434a496-c3cf-42c0-b5c1-952dc670d322",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/infrastructure/construction-boom-puts-bengalurus-groundwater-under-pressure/137082730",
+        "title-city:construction boom puts bengaluru s groundwater under pressure|bangalore",
+        "dedupe:3f0100f3a141e188b4d436b4f383912dbbc379c9650fb84da211e6143da5aa4a",
+        "dedupe:074295465f367979ff27e88c80b6a600e89ad8ff22ddc0fdc07b23a7c7574ebf",
+        "dedupe:dbde9c8007537f6653195af4a49a4201d72baf1f9e29186305b53028eeab5b1f",
+        "dedupe:3da9c075129a738dfc5b44c362e3e3e9efee6b20278f9bb76ba107bd4b2bf456",
+        "dedupe:d06a0430c12c2f246ce3c68b4cace02ae96b960311ac469cd629e93d00d2a2cc"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-27T13:44:33.895Z",
+      "expiresAt": "2026-12-27T13:59:33.895Z"
     }
   ]
 }
