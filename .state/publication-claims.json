@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T14:36:54.187Z",
+  "updatedAt": "2026-12-28T23:13:11.654Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24120,6 +24120,31 @@
       "claimedAt": "2026-12-28T14:36:51.737Z",
       "expiresAt": "2026-12-28T14:51:51.737Z",
       "finalizedAt": "2026-12-28T14:36:54.187Z"
+    },
+    {
+      "claimId": "63aedfae-5961-46f8-a8ac-6c253fa3016f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndm5otc=/lohia-worldspace-to-invest-inr-1-100-crore-in-two-housing-projects-ultra-luxury-homes-in-delhi-s-kirti-nagar-and-10-acre-project-in-lucknow",
+        "title-city:lohia worldspace to invest inr 1 100 crore in two housing projects ultra luxury homes in delhi s kirti nagar and|new_delhi",
+        "dedupe:055377afe961bce7f6f9a233c521e750406398f9341202a76fe0c5ed7bf81cf6",
+        "dedupe:c566ff485d9ab6d86658ff97799103bf36d38b164d533ca1bd6ee9e788144df8",
+        "dedupe:d56c44636ff3574123e181d335e9aed31b883a5f68a1086479338d20aaae526a",
+        "dedupe:32bdc08870b922da1e48f0fd93ba1147d2b9c83bd30c36684bb681693f9ac3a3",
+        "dedupe:46f1954dd5a49e1dd570d3b5cca270a0355cba24a9b6d76744fe748a73b8d027",
+        "dedupe:0f9b1a5f2a4564f6c19c93d8b0bd616efc2c57e3df0a0af493d6c8aaf90cc228"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T23:13:11.654Z",
+      "expiresAt": "2026-12-28T23:28:11.654Z"
     }
   ]
 }
