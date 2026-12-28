@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T09:13:17.673Z",
+  "updatedAt": "2026-12-28T09:13:20.098Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23967,7 +23967,7 @@
     },
     {
       "claimId": "194e14cb-26e0-4298-a1a7-4b997cf116b0",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://infra.economictimes.indiatimes.com/news/aviation/spicejet-in-talks-with-investors-awaiting-eclgs-funds-no-shutdown-plans-ajay-singh-to-staff/137103184",
         "title-city:spicejet in talks with investors awaiting eclgs funds no shutdown plans ajay singh to staff|gurugram",
@@ -23987,7 +23987,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-28T09:13:17.673Z",
-      "expiresAt": "2026-12-28T09:28:17.673Z"
+      "expiresAt": "2026-12-28T09:28:17.673Z",
+      "finalizedAt": "2026-12-28T09:13:20.098Z"
     }
   ]
 }
