@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T11:20:30.466Z",
+  "updatedAt": "2026-12-28T12:22:38.079Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24041,6 +24041,31 @@
       "claimedAt": "2026-12-28T11:20:27.459Z",
       "expiresAt": "2026-12-28T11:35:27.459Z",
       "finalizedAt": "2026-12-28T11:20:30.466Z"
+    },
+    {
+      "claimId": "1fbb8c0e-395b-48ee-a7f9-3b330a19706e",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/commercial/dev-accelerator-to-invest-25-crore-to-add-70419-sq-ft-workspace-in-bengaluru/137106032",
+        "title-city:dev accelerator to invest 25 crore to add 70 419 sq ft workspace in bengaluru|bangalore",
+        "dedupe:6c3c58b92a69bc6c3051dfaab599d2a70009116a8cd3e9378d950fc576f11e61",
+        "dedupe:46f485d728c9d9a9a4ce2227cb73bb2ff2f11dc2def0c39949c7f22203bc565e",
+        "dedupe:0454af52aebee7107911d4a40faa9f347bbd95f140c728296e42c82e2527cb04",
+        "dedupe:dev accelerator add workspace bengaluru|scale:419-sqft|amount:25-crore|bangalore",
+        "dedupe:78b47ad8b7af6b830416b0c83aa29f456b6b4f3d12d4954d38ce8754fc72232f",
+        "dedupe:16ac0b2a2a94601c63c7af1d3fcb9885fae604a7b23a0f067591e894d4091a87"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T12:22:38.079Z",
+      "expiresAt": "2026-12-28T12:37:38.079Z"
     }
   ]
 }
