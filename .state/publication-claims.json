@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T09:13:20.098Z",
+  "updatedAt": "2026-12-28T09:13:29.179Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23989,6 +23989,31 @@
       "claimedAt": "2026-12-28T09:13:17.673Z",
       "expiresAt": "2026-12-28T09:28:17.673Z",
       "finalizedAt": "2026-12-28T09:13:20.098Z"
+    },
+    {
+      "claimId": "4a11cd3e-b2eb-4b86-81ff-f057cee3c2d5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tribuneindia.com/news/advertorial-disclaimer/yamuna-expressways-inr-36867-crore-investment-pipeline-signals-new-opportunities-for-ncr-real-estate",
+        "title-city:yamuna expressway s inr 36 867 crore investment pipeline signals new opportunities for ncr real estate|noida",
+        "dedupe:cfadc8c2aa7ef9707e99ee77b204aeffdaef884e7aec6b9318df74e74cdc4df8",
+        "dedupe:4a65b5d7f1283ea1e60af67251206bb4d7c6a7f5612255b1c0caf32fdd003eed",
+        "dedupe:7d3d74d821b53e783a1aa90bfca873d9f45e8c8c72834c283c4371a1177678f7",
+        "dedupe:1ab37c1acf6068db6bc05d5dea2d281489b539357176d48a84c5a8bd923501a6",
+        "dedupe:ff321ecf928ba8740dc4d071946caa50495e611406489cde51dda6c532d748c0",
+        "dedupe:852c0fcd83f16afd9c81fd1885967a36d3ad197ff29edb153c1fdc6f55491fed"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T09:13:29.179Z",
+      "expiresAt": "2026-12-28T09:28:29.179Z"
     }
   ]
 }
