@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T12:22:40.810Z",
+  "updatedAt": "2026-12-28T13:27:56.505Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24067,6 +24067,32 @@
       "claimedAt": "2026-12-28T12:22:38.079Z",
       "expiresAt": "2026-12-28T12:37:38.079Z",
       "finalizedAt": "2026-12-28T12:22:40.810Z"
+    },
+    {
+      "claimId": "67e8d160-06c3-4148-860a-5982db091cc2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/black-opal-consultants-rs-750-crore-sales-fy27",
+        "title-city:black opal consultants limited achieves sale of real estate worth 750 crore for fy 2026 27|noida",
+        "dedupe:31cddae278cb67a1ab95c997f3239b500c55d7891cc04007c1e9762cad029075",
+        "dedupe:111f74d468cb336094a08f023be6ba32b3461a865f7970dac2656e8cba396050",
+        "dedupe:8092e3838ff9ef7a80510e66619d82b8594e027c667fca17cae000f648f89082",
+        "dedupe:d871337581e11da7532af88e55a2a1d088d1a082bc9edb3f3ee23370354ecab6",
+        "dedupe:black opal consultants limited achieves sale real estate worth fy|amount:750-crore|noida",
+        "dedupe:cfca9807dfb6586ba6462a15656ca6b1864088aed891f9df3c29562830a88bf1",
+        "dedupe:d75ac11abacc929f92b8a26e47709f0a2022d4a121c9cc77e04f2ca87c64eb57"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T13:27:56.505Z",
+      "expiresAt": "2026-12-28T13:42:56.505Z"
     }
   ]
 }
