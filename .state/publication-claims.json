@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T14:36:51.737Z",
+  "updatedAt": "2026-12-28T14:36:54.187Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24097,7 +24097,7 @@
     },
     {
       "claimId": "ceab32eb-dd03-43b9-aae5-bb7b3ddc4bdb",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://business-standard.com/industry/news/institutional-capital-cools-on-delhi-ncr-s-overheated-housing-market-126122801026_1.html",
         "title-city:institutional capital cools on delhi ncr s overheated housing market|noida",
@@ -24118,7 +24118,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-28T14:36:51.737Z",
-      "expiresAt": "2026-12-28T14:51:51.737Z"
+      "expiresAt": "2026-12-28T14:51:51.737Z",
+      "finalizedAt": "2026-12-28T14:36:54.187Z"
     }
   ]
 }
