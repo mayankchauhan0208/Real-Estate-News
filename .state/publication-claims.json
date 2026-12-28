@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T11:20:27.459Z",
+  "updatedAt": "2026-12-28T11:20:30.466Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24018,7 +24018,7 @@
     },
     {
       "claimId": "f4d0fd7b-57e3-4787-9082-8a6e59368933",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://tribuneindia.com/news/business/simpliigence-an-ai-and-automation-consulting-partner-for-enterprise-applications-projects-200-revenue-growth-for-2027-2-2",
         "title-city:simpliigence an ai and automation consulting partner for enterprise applications projects 200 revenue growth for|bangalore",
@@ -24039,7 +24039,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-28T11:20:27.459Z",
-      "expiresAt": "2026-12-28T11:35:27.459Z"
+      "expiresAt": "2026-12-28T11:35:27.459Z",
+      "finalizedAt": "2026-12-28T11:20:30.466Z"
     }
   ]
 }
