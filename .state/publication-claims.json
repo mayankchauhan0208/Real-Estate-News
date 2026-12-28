@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T15:57:34.611Z",
+  "updatedAt": "2026-12-28T04:53:22.419Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23886,6 +23886,31 @@
       "claimedAt": "2026-12-27T15:57:32.216Z",
       "expiresAt": "2026-12-27T16:12:32.216Z",
       "finalizedAt": "2026-12-27T15:57:34.611Z"
+    },
+    {
+      "claimId": "6c837354-d00d-4745-9649-0065ea14574a",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hilifebuilders.in/trusted-builder-thrissur-real-estate",
+        "title-city:how to choose a trusted builder in thrissur a family q and a guide|thrissur",
+        "dedupe:d1bc460c26fc7297f3ef0765d3295778d5d825bd953faef3669af2a16718bee5",
+        "dedupe:f67897dd282807898f710d43ea7526078bd2b1a5719760c5f5152b05d5d52d6e",
+        "dedupe:61e02cd3a8716fc849bdcbb301a8939bd8480f67a8b66cadfcb0bfa02f63cf13",
+        "dedupe:08619ad69d8738a7d6d6771251447b0609f3e75e9325d45717aaed898b8a4b36",
+        "dedupe:6303f65741801df89d712e5b0f79e3eae183203bc304107500543cd99b4488ea",
+        "dedupe:af9a363a90dd1c1b6e901b0e47daefc98301d1a37b4de82f61fdab6fd85161d5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "thrissur",
+      "canonicalEventCity": "thrissur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "thrissur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T04:53:22.419Z",
+      "expiresAt": "2026-12-28T05:08:22.419Z"
     }
   ]
 }
