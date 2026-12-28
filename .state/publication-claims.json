@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T07:07:40.799Z",
+  "updatedAt": "2026-12-28T07:07:43.073Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23941,7 +23941,7 @@
     },
     {
       "claimId": "8e3abd9d-1397-4dc7-b184-a231461c952b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://amarujala.com/delhi-ncr/faridabad/proposals-for-the-beautification-of-the-maha-shiva-temple-have-been-approved-faridabad-news-c-26-1-fbd1023-89201-2026-12-28",
         "title-city:faridabad news मह श व म द र क स दर य करण क प रस त व क म ल म ज र|faridabad",
@@ -23962,7 +23962,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-28T07:07:40.799Z",
-      "expiresAt": "2026-12-28T07:22:40.799Z"
+      "expiresAt": "2026-12-28T07:22:40.799Z",
+      "finalizedAt": "2026-12-28T07:07:43.073Z"
     }
   ]
 }
