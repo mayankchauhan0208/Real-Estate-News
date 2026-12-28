@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T13:27:58.955Z",
+  "updatedAt": "2026-12-28T14:36:51.737Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24094,6 +24094,31 @@
       "claimedAt": "2026-12-28T13:27:56.505Z",
       "expiresAt": "2026-12-28T13:42:56.505Z",
       "finalizedAt": "2026-12-28T13:27:58.955Z"
+    },
+    {
+      "claimId": "ceab32eb-dd03-43b9-aae5-bb7b3ddc4bdb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/institutional-capital-cools-on-delhi-ncr-s-overheated-housing-market-126122801026_1.html",
+        "title-city:institutional capital cools on delhi ncr s overheated housing market|noida",
+        "dedupe:2f84525357275ed94035cadce4477a1b68a0464e6778395f363753e70b4800fa",
+        "dedupe:7b0449ce96799e1db5e1a6a684fddb96948c4d45f658d115927831ce62a55e62",
+        "dedupe:3f359b956105930486bf50520c5266f7223d5caaa790012a1d2568e833cc1c42",
+        "dedupe:534d51835192c91764cc08639ea58c22ad489adaa077b52cc7d50e8b279532c7",
+        "dedupe:6b3f1a6d0ee60ebee5bcf5bbb432602669beb343a5fcb6df5111ae6c76118d8b",
+        "dedupe:55ec52f176b0ba7aa9a1fb81f6a8c8f8461fcaf9a0b03c61bde4e17ca0d2459e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T14:36:51.737Z",
+      "expiresAt": "2026-12-28T14:51:51.737Z"
     }
   ]
 }
