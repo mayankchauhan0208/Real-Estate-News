@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T04:53:25.563Z",
+  "updatedAt": "2026-12-28T07:07:28.904Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -23912,6 +23912,31 @@
       "claimedAt": "2026-12-28T04:53:22.419Z",
       "expiresAt": "2026-12-28T05:08:22.419Z",
       "finalizedAt": "2026-12-28T04:53:25.563Z"
+    },
+    {
+      "claimId": "e7ba8c25-72e7-44a3-8139-9d08872d5c2c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://business-standard.com/industry/news/pe-investment-in-realty-sector-falls-20-to-2-82-bn-in-2026-knight-frank-126122800248_1.html",
+        "title-city:pe investment in realty sector falls 20 to 2 82 bn in 2026 knight frank|mumbai",
+        "dedupe:3f136e4d864dc18ccc953de33be2b9e25b9b94ef12490db2178636cc48f1d702",
+        "dedupe:b7c8610fc7468430c1f7e5824a421407d662cd88ce4b083b71cd224d5845fa04",
+        "dedupe:0a77576870485d45887351b8498dcd79a797bb4eba3a039eb13e0d55d534f524",
+        "dedupe:db763c4ebb2f62f84df9659f4c0418d8261a99a963c10a60ac67c25cec489209",
+        "dedupe:e66e653ad3d40b0ce6a1b8a29347b37d7233078a0f777efbe5186a370f0adcc5",
+        "dedupe:27e13e4937ac13bc91ff611a7647da5859f1901b59502f75972782e662b0281e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-28T07:07:28.904Z",
+      "expiresAt": "2026-12-28T07:22:28.904Z"
     }
   ]
 }
