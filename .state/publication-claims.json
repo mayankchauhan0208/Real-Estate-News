@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T13:27:56.505Z",
+  "updatedAt": "2026-12-28T13:27:58.955Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24070,7 +24070,7 @@
     },
     {
       "claimId": "67e8d160-06c3-4148-860a-5982db091cc2",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/black-opal-consultants-rs-750-crore-sales-fy27",
         "title-city:black opal consultants limited achieves sale of real estate worth 750 crore for fy 2026 27|noida",
@@ -24092,7 +24092,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-28T13:27:56.505Z",
-      "expiresAt": "2026-12-28T13:42:56.505Z"
+      "expiresAt": "2026-12-28T13:42:56.505Z",
+      "finalizedAt": "2026-12-28T13:27:58.955Z"
     }
   ]
 }
