@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T15:18:09.808Z",
+  "updatedAt": "2026-12-29T16:22:15.701Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24352,6 +24352,31 @@
       "claimedAt": "2026-12-29T15:18:06.781Z",
       "expiresAt": "2026-12-29T15:33:06.781Z",
       "finalizedAt": "2026-12-29T15:18:09.808Z"
+    },
+    {
+      "claimId": "35992e18-bcce-463f-bc8a-75d9829894d7",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndqwode=/himachal-pradesh-bans-new-construction-in-shimla-s-green-and-core-areas-allows-30-approved-projects-to-proceed",
+        "title-city:himachal pradesh bans new construction in shimla s green and core areas allows 30 approved projects to proceed|shimla",
+        "dedupe:8a36cbaadb1cb9c70bc4fdb8d1ce1bd9b59165970383291f79f11e8b2b051613",
+        "dedupe:46cb158ce5efe0e3ef42758a43e05c8dbcbbe1ef7addf008fd32eedd91296d27",
+        "dedupe:7ddc2a988079e8df97ec844085af167344ebabe17baee43f58ae87a904cd6498",
+        "dedupe:cc5ab905893c688e5c4474a0dfc0d2af5a293c74e32aee14564549dbfd19ad10",
+        "dedupe:ddb5d6d0d7f6411a10d4fa8a5dfd20e1fe68d7a11c53630861e5d5ffa0a2e959",
+        "dedupe:6ed778013390fa67648b3f545dfae2d6c32da35b25aedce9fc0c5e75c29e227a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "shimla",
+      "canonicalEventCity": "shimla",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "shimla"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T16:22:15.701Z",
+      "expiresAt": "2026-12-29T16:37:15.701Z"
     }
   ]
 }
