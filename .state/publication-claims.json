@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T03:33:34.043Z",
+  "updatedAt": "2026-12-29T04:34:16.640Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24172,6 +24172,30 @@
       "claimedAt": "2026-12-29T03:33:31.052Z",
       "expiresAt": "2026-12-29T03:48:31.052Z",
       "finalizedAt": "2026-12-29T03:33:34.043Z"
+    },
+    {
+      "claimId": "1850ce97-744f-4588-b287-c42f5b9b9db5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/kolkata-civic-body-clears-four-high-rise-projects-including-a-g44-tower-planned-for-chowringhee/137127189",
+        "title-city:kolkata civic body clears four high rise projects including a g 44 tower planned for chowringhee|kolkata",
+        "dedupe:78656434ba1197749435eb7a8682c9a5e98bdfd0f088bc00d7bc1ddbda7b4b4d",
+        "dedupe:4673f03097d50ed55a20deb411ec96cc1fc3f8bcc133a6d84116757ca52d4791",
+        "dedupe:4762c990f9fa5219a781b26014630f780cab069b27cd26ce464356101b36339f",
+        "dedupe:027c5bc687800977a5f66241e020d2fea290ce9fc12f40fab404dfe10cf306bb",
+        "dedupe:36dab3f789769b9a45ae25f23f28a2c7ac2cb8336c35e2a7bf3412590773c4b9"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kolkata",
+      "canonicalEventCity": "kolkata",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kolkata"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T04:34:16.640Z",
+      "expiresAt": "2026-12-29T04:49:16.640Z"
     }
   ]
 }
