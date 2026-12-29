@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T23:13:14.381Z",
+  "updatedAt": "2026-12-29T03:33:31.052Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24146,6 +24146,31 @@
       "claimedAt": "2026-12-28T23:13:11.654Z",
       "expiresAt": "2026-12-28T23:28:11.654Z",
       "finalizedAt": "2026-12-28T23:13:14.381Z"
+    },
+    {
+      "claimId": "ca586e08-41c5-46b9-a3d9-03de8372ab27",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://indianexpress.com/article/cities/pune/nearly-a-decade-after-closure-bahinabai-chaudhary-zoo-in-pimpri-chinchwad-awaits-central-zoo-authority-approval-11024362",
+        "title-city:a decade and a rs 44 crore plan later pune s bahinabai chaudhary zoo remains a work in progress|pune",
+        "dedupe:ff33bbf0531dcb0641522c9671773279266ea66ce2146207b433c68d02255872",
+        "dedupe:2d1b6c442a5f07b4ad84798ef29252bc182e9f7c62fda1ad759c124e61e4531b",
+        "dedupe:1086868aa44b8e8221a81289e5f96927d8bd0280ab15ce51e0c2fde7289b2553",
+        "dedupe:a690fb407f9a0cc6b4a9b32d600a53f822b90fff7dfe56b6be0bd991ddd61416",
+        "dedupe:6013cf15a855f6525a478e7eba087e03905eff95b99fbf07b7718e157d801718",
+        "dedupe:42fbace725225d37a2a6e4ddb7eccf1067849bf8aca7360b8aff8c16248071ce"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "pune",
+      "canonicalEventCity": "pune",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "pune"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T03:33:31.052Z",
+      "expiresAt": "2026-12-29T03:48:31.052Z"
     }
   ]
 }
