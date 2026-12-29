@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T12:06:34.202Z",
+  "updatedAt": "2026-12-29T12:06:45.028Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24300,6 +24300,31 @@
       "claimedAt": "2026-12-29T12:06:30.953Z",
       "expiresAt": "2026-12-29T12:21:30.953Z",
       "finalizedAt": "2026-12-29T12:06:34.202Z"
+    },
+    {
+      "claimId": "953b2a24-34e1-46ae-a023-96fc570895a2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://gulshangroup.com/retail-space-for-lease-in-noida",
+        "title-city:retail space for lease in noida investment and rental income|noida",
+        "dedupe:d20aebe39067ab17a21c5b3773eeb45a544e3b819cac0c81eda28714f298a976",
+        "dedupe:ef8a8eb1a73f3c4d698790fba70be04afa09098114feeead2de5f70a3ac37654",
+        "dedupe:fc61cc14c70d6d040aad5f25812939c8602f6bd294f2e4f24500ec9de0533216",
+        "dedupe:adea9db22a1b2d10d9eb0ea5fff37879239b6a640af10c8276feee97b930a271",
+        "dedupe:11a0ae91b9eedf2308f9691b21246be26ec31ff2719ded7f8c7d5842c6ffdb5f",
+        "dedupe:4f58afe821cfbc3f22889024651f5c01a6c91365926e5b666cd1bd08737082f8"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T12:06:45.028Z",
+      "expiresAt": "2026-12-29T12:21:45.028Z"
     }
   ]
 }
