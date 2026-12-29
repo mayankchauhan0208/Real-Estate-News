@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T04:34:20.290Z",
+  "updatedAt": "2026-12-29T04:34:31.204Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24197,6 +24197,31 @@
       "claimedAt": "2026-12-29T04:34:16.640Z",
       "expiresAt": "2026-12-29T04:49:16.640Z",
       "finalizedAt": "2026-12-29T04:34:20.290Z"
+    },
+    {
+      "claimId": "1252c079-fdd4-48a7-9aab-2761691a74a2",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/yearender-2026-noida-gets-major-metro-push-supreme-court-intervention-brings-relief-to-sports-city-projects-101798513827385.html",
+        "title-city:year ender 2026 noida gets major metro push supreme court intervention brings relief to sports city projects|noida",
+        "dedupe:770a1daac65de4e7ff75ad770f45746e65266b49f66ba3c6d35773aeec22aae5",
+        "dedupe:d6058c8d97d5f8c2f4864457b44ab7685a751e620f8951633f36344730517a34",
+        "dedupe:6f2edbf2d588d06cf9d398f71c1378f8f557cd9bc555718bba7748f929320c2a",
+        "dedupe:aceeba2ce4f79ac4969b3522a3a46992e228293ff9ce2d92a799cd021a96f2fb",
+        "dedupe:5e31829c8eebcd7cecd15c0dd69fde9722b84d371301585174657c4cda8a5d75",
+        "dedupe:2e13e9b2f5eb2fb42bb1104a14b157718c4fd03220e936ec1b1ce7fecdc79dfb"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T04:34:31.204Z",
+      "expiresAt": "2026-12-29T04:49:31.204Z"
     }
   ]
 }
