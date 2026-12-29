@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T05:34:03.003Z",
+  "updatedAt": "2026-12-29T05:34:05.606Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24226,7 +24226,7 @@
     },
     {
       "claimId": "a6b7a9ef-d416-4963-8987-3eb28f88b5fb",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/infrastructure/haryana-speeds-up-new-sectors-to-offer-affordable-plots-in-jind-and-sirsa/137127242",
         "title-city:haryana speeds up new sectors to offer affordable plots in jind and sirsa|gurugram",
@@ -24246,7 +24246,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-29T05:34:03.003Z",
-      "expiresAt": "2026-12-29T05:49:03.003Z"
+      "expiresAt": "2026-12-29T05:49:03.003Z",
+      "finalizedAt": "2026-12-29T05:34:05.606Z"
     }
   ]
 }
