@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T20:51:03.329Z",
+  "updatedAt": "2026-12-29T22:51:09.595Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24431,6 +24431,31 @@
       "claimedAt": "2026-12-29T20:51:00.123Z",
       "expiresAt": "2026-12-29T21:06:00.123Z",
       "finalizedAt": "2026-12-29T20:51:03.329Z"
+    },
+    {
+      "claimId": "f9708ee7-e9a7-4f5d-ad15-bceebe1bd89c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndqwotk=/noida-authority-puts-nine-it-plots-up-for-e-bids-greater-noida-to-auction-16-sites",
+        "title-city:noida authority puts nine it plots up for e bids greater noida to auction 16 sites|noida",
+        "dedupe:dbe2945afa4e337897842b36cc65bd59cc5b6169d8d4cc43a7396fd2a5f1cf02",
+        "dedupe:ec377ffda0b78ea882ff798e678c4c165f462501874fdb470d6d77fde43e7ee4",
+        "dedupe:493bffc00b239ed625bba9118bdb6836eb19f8d520044542a141cd2a18db63a4",
+        "dedupe:37bd88e254484f50eb1958796cad157e6161e72e250893009e464c9561d54c9c",
+        "dedupe:06f5300583ebf240fa473fe8244ed15c90d80a2734145eaf1f131bbcdb2505dd",
+        "dedupe:923b584aeec401a226cd2ff6ef4c0f0ff85302d52522f5adff351de524b05316"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T22:51:09.595Z",
+      "expiresAt": "2026-12-29T23:06:09.595Z"
     }
   ]
 }
