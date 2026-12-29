@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T20:51:00.123Z",
+  "updatedAt": "2026-12-29T20:51:03.329Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24407,7 +24407,7 @@
     },
     {
       "claimId": "b144e2b0-a38d-49a8-9e00-31c9e1791d06",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://tribuneindia.com/news/business/how-can-a-inr-5-lakh-personal-loan-be-disbursed-within-60-minutes-after-approval-in-delhi-6-steps-explained",
         "title-city:how can a inr 5 lakh personal loan be disbursed within 60 minutes after approval in delhi 6 steps explained|new_delhi",
@@ -24429,7 +24429,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-29T20:51:00.123Z",
-      "expiresAt": "2026-12-29T21:06:00.123Z"
+      "expiresAt": "2026-12-29T21:06:00.123Z",
+      "finalizedAt": "2026-12-29T20:51:03.329Z"
     }
   ]
 }
