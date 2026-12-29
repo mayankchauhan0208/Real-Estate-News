@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T16:22:18.749Z",
+  "updatedAt": "2026-12-29T16:22:29.829Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24378,6 +24378,31 @@
       "claimedAt": "2026-12-29T16:22:15.701Z",
       "expiresAt": "2026-12-29T16:37:15.701Z",
       "finalizedAt": "2026-12-29T16:22:18.749Z"
+    },
+    {
+      "claimId": "08ac8dac-f4b1-4ea7-8891-4459f3327a99",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/hyderabad-homebuyers-green-spaces-sustainable-living",
+        "title-city:hyd home buyers vote for green spaces|hyderabad",
+        "dedupe:5890c837ce71f2a18767a09a9545f67186bc509509e3fcea15a7d238eb826028",
+        "dedupe:79bfb9100cc2fcc87ff87df299bcecf6c6d9bfc2e6539e995123becdd824367a",
+        "dedupe:9eb5c5ac1d0a990236c8eea2399e11d413692ab928f65002c8c0d66757972ea5",
+        "dedupe:32328c4391ba1c6b48bfc060fa26aad42099bb9e50c31e8990f4d08ba066d549",
+        "dedupe:53fc34a07e4361d5672806625e2cdb05096db35a8f6c9f9ac084d7c8f8b0c719",
+        "dedupe:b659a21b6ad629f39cce96d6af6f5f370de126533a8da535f121e2c1dde11eec"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T16:22:29.829Z",
+      "expiresAt": "2026-12-29T16:37:29.829Z"
     }
   ]
 }
