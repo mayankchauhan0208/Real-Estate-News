@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T10:58:23.943Z",
+  "updatedAt": "2026-12-29T12:06:30.953Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24274,6 +24274,31 @@
       "claimedAt": "2026-12-29T10:58:21.247Z",
       "expiresAt": "2026-12-29T11:13:21.247Z",
       "finalizedAt": "2026-12-29T10:58:23.943Z"
+    },
+    {
+      "claimId": "32b12a32-4179-4f4e-8cb2-f04ae8f39ebb",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynxt.com/trends/2026-12-29/amitabh-bachchan-leads-2026-mumbai-celebrity-rental-rankings-with-33-lakh-monthly-commercial-property-income",
+        "title-city:bollywood celebrities earning the highest rental income in 2026|mumbai",
+        "dedupe:60817ebd62c5d6ceacdc76a69d8fe672f0d4199830b5984c824ee3271296fcef",
+        "dedupe:6968d403a05f31de897bb24f42b29ccdc162ab4d6a15a2a83ab73beea07a2b10",
+        "dedupe:df85456e97451588b326a6e7b69bae409ac109ce567d99d3edf1ae13c3e54d09",
+        "dedupe:3166e4a0352d3e95665c0f3d70697ddc903cb09b60f3b5133211e4a9a14f5a85",
+        "dedupe:94fd2979324a4e16dc0e8bf25129ba9b4974f9402ed904999206d15fd65d9276",
+        "dedupe:aa6f407d0960e8dadb69a40cdab43120a0189284d56c7927584a03f68788b1ce"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T12:06:30.953Z",
+      "expiresAt": "2026-12-29T12:21:30.953Z"
     }
   ]
 }
