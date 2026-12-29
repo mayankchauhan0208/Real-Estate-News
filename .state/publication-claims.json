@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T12:06:48.096Z",
+  "updatedAt": "2026-12-29T15:18:06.781Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24326,6 +24326,31 @@
       "claimedAt": "2026-12-29T12:06:45.028Z",
       "expiresAt": "2026-12-29T12:21:45.028Z",
       "finalizedAt": "2026-12-29T12:06:48.096Z"
+    },
+    {
+      "claimId": "7015c285-2fe6-4527-9b8b-4ddd5189b68c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/hyderabad-cinema-halls-technology-upgrade-celebrity-investments-premium-screens",
+        "title-city:cinema halls embrace tech upgrade|hyderabad",
+        "dedupe:8c7c74987f8129c08b83d653044faebb35431b06f398a641fa207d0ef8ed4222",
+        "dedupe:178fc36d9887ddba1d15f04e560af59ad7b8ecdb08b25c86d802b48974cbed03",
+        "dedupe:b13b5a44b0cf8cc067f77fcce2292a28560c5fd02b944ac7ae225018ad4277f8",
+        "dedupe:4134eb417d5c0ee243d617117cdc41f6827d458366462f8a910dc46932c573f8",
+        "dedupe:595c4d47b4487a4c0f329e1eaca481883a5251559c26da38de1f45fa58615177",
+        "dedupe:4f0fee0a4c574eaedae2d0756d0d3c44064b5af1d3605c518506fe4450e38fea"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-29T15:18:06.781Z",
+      "expiresAt": "2026-12-29T15:33:06.781Z"
     }
   ]
 }
