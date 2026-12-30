@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T09:36:41.200Z",
+  "updatedAt": "2026-12-30T09:36:43.786Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24537,7 +24537,7 @@
     },
     {
       "claimId": "a7af2488-b6f4-4bd5-adf2-378a12a30190",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/mrg-group-rs-450-crore-sales-2026-target-2027",
         "title-city:mrg group records rs 450 crore in cumulative sales in 2026 targets rs 1 000 crore in 2027|gurugram",
@@ -24559,7 +24559,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-30T09:36:41.200Z",
-      "expiresAt": "2026-12-30T09:51:41.200Z"
+      "expiresAt": "2026-12-30T09:51:41.200Z",
+      "finalizedAt": "2026-12-30T09:36:43.786Z"
     }
   ]
 }
