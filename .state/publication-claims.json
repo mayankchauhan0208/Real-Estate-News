@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T08:31:01.463Z",
+  "updatedAt": "2026-12-30T08:31:11.870Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24506,6 +24506,33 @@
       "claimedAt": "2026-12-30T08:30:58.638Z",
       "expiresAt": "2026-12-30T08:45:58.638Z",
       "finalizedAt": "2026-12-30T08:31:01.463Z"
+    },
+    {
+      "claimId": "d516fa31-1189-4eb8-86da-1417f3414bdf",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/b62-studios-three-commercial-units-bandra-west",
+        "title-city:aditya dhar s b62 studios leases three commercial units in bandra west for rs 15 79 crore|mumbai",
+        "dedupe:fffb8d03027a2570fb767ef7148b334710d0f8728e9fe2dcd1976cebb2b72a28",
+        "dedupe:8ccd3e7b404b9c6b4b75463bb433d90833c92bd54512c41d4b842ef49f9642ff",
+        "dedupe:92941bf025941fe57a2ec8e23c996b06926cdd2d4c252ed638fb2a055c5ac1aa",
+        "dedupe:4feaa07e869d07ef03822996a22d60e396ace2d93d57e3cc0aa481553346e3b3",
+        "dedupe:aditya dhar s b62 studios leases three commercial units bandra west|amount:15.79-crore|mumbai",
+        "dedupe:571c6e8b712aeb86eb3ebc9890530519e5f5d2f684bdf54ec392c09c8428b958",
+        "dedupe:90b0c59ec7f2dec25fcf8d2e88a08073239e7324b3c0a5ad12b855f05dd149ad",
+        "dedupe:d2458fdaf4000b0350cf035899594e4cc04dc2db2bad5b972f282e8700530afd"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-30T08:31:11.870Z",
+      "expiresAt": "2026-12-30T08:46:11.870Z"
     }
   ]
 }
