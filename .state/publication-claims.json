@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T08:30:58.638Z",
+  "updatedAt": "2026-12-30T08:31:01.463Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24483,7 +24483,7 @@
     },
     {
       "claimId": "09748dbe-ebe2-43f8-a55f-35d847d92494",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/luxury-housing-2026-buyer-preferences-2027",
         "title-city:india s luxury housing market evolves in 2026 as buyer preferences shape 2027 outlook|gurugram",
@@ -24504,7 +24504,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-30T08:30:58.638Z",
-      "expiresAt": "2026-12-30T08:45:58.638Z"
+      "expiresAt": "2026-12-30T08:45:58.638Z",
+      "finalizedAt": "2026-12-30T08:31:01.463Z"
     }
   ]
 }
