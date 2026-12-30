@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T18:16:16.151Z",
+  "updatedAt": "2026-12-30T18:16:19.185Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24590,7 +24590,7 @@
     },
     {
       "claimId": "ab0de25d-2f81-4716-8cec-657cedbc33e4",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://proppuls.in/open-plots-attract-buyers-across-hyderabads-growth-corridors",
         "title-city:open plots attract buyers across hyderabad s growth corridors|hyderabad",
@@ -24611,7 +24611,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-30T18:16:16.151Z",
-      "expiresAt": "2026-12-30T18:31:16.151Z"
+      "expiresAt": "2026-12-30T18:31:16.151Z",
+      "finalizedAt": "2026-12-30T18:16:19.185Z"
     }
   ]
 }
