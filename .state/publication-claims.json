@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T09:36:54.175Z",
+  "updatedAt": "2026-12-30T09:36:56.393Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24564,7 +24564,7 @@
     },
     {
       "claimId": "03cf888f-d9d3-4ad9-92ff-a18fe4e3598f",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realtynmore.com/ramky-pm-mitra-textile-park-lucknow",
         "title-city:ramky infrastructure to develop rs 1 947 crore pm mitra mega textile park in lucknow|lucknow",
@@ -24585,7 +24585,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-30T09:36:54.175Z",
-      "expiresAt": "2026-12-30T09:51:54.175Z"
+      "expiresAt": "2026-12-30T09:51:54.175Z",
+      "finalizedAt": "2026-12-30T09:36:56.393Z"
     }
   ]
 }
