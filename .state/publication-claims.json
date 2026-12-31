@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T16:57:34.076Z",
+  "updatedAt": "2026-12-31T18:01:45.596Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24952,6 +24952,31 @@
       "claimedAt": "2026-12-31T16:57:31.472Z",
       "expiresAt": "2026-12-31T17:12:31.472Z",
       "finalizedAt": "2026-12-31T16:57:34.076Z"
+    },
+    {
+      "claimId": "ef9f0cf3-256e-460f-af77-a146130c9d76",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndqyndg=/chennai-s-first-gcc-ac-bus-shelter-near-anna-square-reaches-85--completion",
+        "title-city:chennai s first gcc ac bus shelter near anna square reaches 85 completion|chennai",
+        "dedupe:34142a1db0052f9657f1c93b9b3c309eb6d36589d0f71ed045a66570af3dd3ed",
+        "dedupe:2caf42a1b7c12d6f55ea9b96342cb64aecd4040620b33c89b1c84a93b38346d1",
+        "dedupe:d35b8c27ca994f800cbe725193b9af9394ac258fbbf79bf7ca4d3d76f03109cf",
+        "dedupe:db92bd25c1363f204cc1dace25c15f28a7a572af7e4aa8c76611cabdf1d6e2a1",
+        "dedupe:16948f233138e7b2fffc94cc4ea4f738d063d5634e51a16cfcd133cd4f70c6dd",
+        "dedupe:7a94bf858d4b460244daae3b2b401bd4feba846558f631c7750c11426d1112f5"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T18:01:45.596Z",
+      "expiresAt": "2026-12-31T18:16:45.596Z"
     }
   ]
 }
