@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T00:41:26.805Z",
+  "updatedAt": "2026-12-31T02:47:39.454Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24639,6 +24639,31 @@
       "claimedAt": "2026-12-31T00:41:24.230Z",
       "expiresAt": "2026-12-31T00:56:24.230Z",
       "finalizedAt": "2026-12-31T00:41:26.805Z"
+    },
+    {
+      "claimId": "d691620b-d7ba-4d80-b428-e8a235d58bdf",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/noida-news/greater-noida-new-design-for-pari-chowk-approved-work-to-be-fasttracked-101798654083652.html",
+        "title-city:greater noida new design for pari chowk approved work to be fast tracked|noida",
+        "dedupe:8bd2cad1b5f82b0aafda90a7dfb01f085a16c5316cb149f829448da344a89919",
+        "dedupe:32730d4ba81574442e57b1c99c61ce18eb450303fa3b468860fa279ec29f5865",
+        "dedupe:b4c1e6bd2e0d3133ea00bb62bf90dbf0cf8e61d9456a97343c4c6eb1bcc63be5",
+        "dedupe:4f42b5b17c243bcd2d3b0e1822c5550706db543c51322a5ed7d37da25ee0d238",
+        "dedupe:dc2e34391f0143bab594c2bcab7cf6db62445cb1d2de7919fa51bc9c310d7b9a",
+        "dedupe:fca6ac981c2daa51f380688b65c101cee18657953165038cdf93abed4b8c8907"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T02:47:39.454Z",
+      "expiresAt": "2026-12-31T03:02:39.454Z"
     }
   ]
 }
