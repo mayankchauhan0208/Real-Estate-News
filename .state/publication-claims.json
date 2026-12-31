@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T16:57:31.472Z",
+  "updatedAt": "2026-12-31T16:57:34.076Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24929,7 +24929,7 @@
     },
     {
       "claimId": "0a3b6eea-d3b0-47db-b193-3c1303324c72",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/noida-news/ebuses-fares-reduced-for-passengers-in-gautam-budh-nagar-101798734500843.html",
         "title-city:e buses fares reduced for passengers in gautam budh nagar|noida",
@@ -24950,7 +24950,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-31T16:57:31.472Z",
-      "expiresAt": "2026-12-31T17:12:31.472Z"
+      "expiresAt": "2026-12-31T17:12:31.472Z",
+      "finalizedAt": "2026-12-31T16:57:34.076Z"
     }
   ]
 }
