@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T09:18:23.437Z",
+  "updatedAt": "2026-12-31T09:18:33.077Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24722,6 +24722,78 @@
       "claimedAt": "2026-12-31T09:18:20.923Z",
       "expiresAt": "2026-12-31T09:33:20.923Z",
       "finalizedAt": "2026-12-31T09:18:23.437Z"
+    },
+    {
+      "claimId": "44ed7dd5-18ed-4070-8659-c68bf54f9fd9",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://cnbctv18.com/real-estate/india-property-market-2026-mumbai-14-year-registration-high-premium-homes-20063469.htm",
+        "title-city:from mumbai s 14 year registration high to premium homes what defined india s property market in 2026|mumbai",
+        "dedupe:1b8273fb15b42ce3060db2072c0cc61f18de37ae6258f5bd6f1106467f27fd39",
+        "dedupe:6a9a92082f382c93232b58eaeb12b2f44ab00f517e5e94859cda639f3dcf2080",
+        "dedupe:604a784ace1f8b47ea8697bc1b6c160d8add1ce299465b74b7e6840df8507373",
+        "dedupe:41f22d06e663efc2abd54d849ffe93411847e6ac442e59e49724db95c066e84f",
+        "dedupe:f0d0fd75b1f84d3e65673997f45ac33533ed35949b070cfe04a0d8be05deb6f3",
+        "dedupe:168172c503fc43f0f51001221022ef9ca467963f8602b3dfc551c096cb38530a"
+      ],
+      "semanticIdentity": {
+        "city": "mumbai",
+        "canonicalEventCity": "mumbai",
+        "normalizedBuilder": "elan",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "elan",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "10:number",
+          "11.4:number",
+          "11:number",
+          "13500:number",
+          "14.04:number",
+          "14035:crore",
+          "14:number",
+          "158044:number",
+          "17310:number",
+          "2021:number",
+          "2025:number",
+          "2026:number",
+          "2028:number",
+          "20:number",
+          "22:lakh",
+          "25000:units",
+          "30000:crore",
+          "32:number",
+          "33.6:number",
+          "36.9:number",
+          "4.06:lakh",
+          "4.2:number",
+          "4.58:lakh",
+          "4500:number",
+          "47:number",
+          "5.01:lakh",
+          "5.2:number",
+          "5.90:lakh",
+          "5:number",
+          "63:number",
+          "85:lakh",
+          "85:number",
+          "8:number",
+          "92000:crore"
+        ],
+        "canonicalEventFingerprint": "elan|mumbai|residential-sale|10:number,11.4:number,11:number",
+        "semanticClusterId": "cluster:a4bd8557b8d6ac0a248b2d87"
+      },
+      "publishedCity": "mumbai",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "elan|mumbai|residential-sale|10:number,11.4:number,11:number",
+      "semanticClusterId": "cluster:a4bd8557b8d6ac0a248b2d87",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T09:18:33.077Z",
+      "expiresAt": "2026-12-31T09:33:33.077Z"
     }
   ]
 }
