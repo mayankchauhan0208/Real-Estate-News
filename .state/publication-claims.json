@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T09:18:33.077Z",
+  "updatedAt": "2026-12-31T09:18:35.481Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24725,7 +24725,7 @@
     },
     {
       "claimId": "44ed7dd5-18ed-4070-8659-c68bf54f9fd9",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://cnbctv18.com/real-estate/india-property-market-2026-mumbai-14-year-registration-high-premium-homes-20063469.htm",
         "title-city:from mumbai s 14 year registration high to premium homes what defined india s property market in 2026|mumbai",
@@ -24793,7 +24793,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-31T09:18:33.077Z",
-      "expiresAt": "2026-12-31T09:33:33.077Z"
+      "expiresAt": "2026-12-31T09:33:33.077Z",
+      "finalizedAt": "2026-12-31T09:18:35.481Z"
     }
   ]
 }
