@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T09:18:35.481Z",
+  "updatedAt": "2026-12-31T10:23:07.149Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24795,6 +24795,31 @@
       "claimedAt": "2026-12-31T09:18:33.077Z",
       "expiresAt": "2026-12-31T09:33:33.077Z",
       "finalizedAt": "2026-12-31T09:18:35.481Z"
+    },
+    {
+      "claimId": "df32402b-0a34-4e75-a39c-325d56b16a32",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://in.esr.com/newsroom/blogs/why-hosur-is-becoming-indias-ev-manufacturing-capital",
+        "title-city:industrial and logistics parks in india|hosur",
+        "dedupe:c19b1f561c0f898f3a81983c11e7bbdc20e0acead5ab1d2640341c3aa912d86b",
+        "dedupe:a410a950f8bbf789b6f238f1170efdf88751c46d0ca34231adb491dd50c06cd6",
+        "dedupe:f8ef112d1f70b3ac5fc8dc08179d79f8d541df3a1afb29e0ce0d67d6f1c0a027",
+        "dedupe:7a8fcf101c945b01b5580737f0daebf30ad02d515a1efc80fc1617e33283d3d0",
+        "dedupe:76064e8bfd0603de0fb8be420d192e1937017455c2c0ef196f535c9f56e847d7",
+        "dedupe:95e55e3d898114937bce48efbad4afe36cf7069d78c8314bc9ad7964216a08f0"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hosur",
+      "canonicalEventCity": "hosur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hosur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T10:23:07.149Z",
+      "expiresAt": "2026-12-31T10:38:07.149Z"
     }
   ]
 }
