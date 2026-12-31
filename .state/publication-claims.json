@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T10:23:09.709Z",
+  "updatedAt": "2026-12-31T11:30:00.731Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24821,6 +24821,33 @@
       "claimedAt": "2026-12-31T10:23:07.149Z",
       "expiresAt": "2026-12-31T10:38:07.149Z",
       "finalizedAt": "2026-12-31T10:23:09.709Z"
+    },
+    {
+      "claimId": "6777209e-d7a8-46f6-8abb-3e5912411319",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/real-estate/linkedin-leases-6-55-lakh-sq-ft-office-space-in-bengaluru-for-390-crore-over-five-years-101798713631601.html",
+        "title-city:linkedin leases 6 55 lakh sq ft office space in bengaluru for 390 crore over five years|bangalore",
+        "dedupe:2aecf9daa41749151d99b407549c003930d60da28099e6458f3d6582b495b8a6",
+        "dedupe:613030f7861be0405717d442824d67f3043d393828939f8310a5c01a28396271",
+        "dedupe:1598945662eaa1105910ea80efd5882e63bd959c49604202de8637dda36c13d8",
+        "dedupe:fdc8a75db94850cd6b886f4086e70914cb4f70bad905f4eb64c5bec58363b9d6",
+        "dedupe:linkedin leases office space bengaluru five years|amount:390-crore|bangalore",
+        "dedupe:c0b9dc166840aad626d05f7f4d52e22764739fc8c9bf5f099f160167e46f998e",
+        "dedupe:f68f3b65ef8764616b501bc795085e288f41e28361e3c070bf66bd6d0fed3684",
+        "dedupe:bba1111ee6a00fd2db4e5acef7558bb0204e7ab12ffe3289f11e9710bd9db30a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T11:30:00.731Z",
+      "expiresAt": "2026-12-31T11:45:00.731Z"
     }
   ]
 }
