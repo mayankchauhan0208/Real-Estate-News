@@ -6,6 +6,7 @@ press **Run workflow**, and paste its link and city code. The next hourly run ap
 
 | Story | City code | Link | Why it is waiting |
 |---|---|---|---|
+| தவெக அரசின் மெத்தனப் போக்கால் தாமதமாகும் 14 நெடுஞ்சாலைத் திட்டங்கள்: திமுக | `chennai` | `https://www.dinamani.com/tamilnadu/2026/Dec/31/14-national-highway-projects-worth-7846-crore-missed-their-deadlines-in-just-7-months-of-the-tvk-government-in-tamil-nadu` | review: source requires editorial approval |
 | Neemuch News: नीमच में चीतों का संरक्षण और औद्योगिक निवेश से नई पहचान | `neemuch` | `https://www.patrika.com/neemuch-news/neemuch-cheetah-conservation-industrial-investment-identity-21375817` | review: source requires editorial approval; filter 3: negative/crime/utility concern news |
 | ರಕ್ಷಣಾ ಮತ್ತು ಏರೋಸ್ಪೇಸ್ ಪಾರ್ಕ್ನ 3ನೇ ಹಂತಕ್ಕೆ ಭೂ ಸ್ವಾಧೀನ: ಉತ್ತರ ಬೆಂಗಳೂರಿನ ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಮೇಲೆ ಬೀರಬಹುದಾದ ಪರಿಣಾಮಗಳು | `bangalore` | `https://vijaykarnataka.com/real-estate/phase-3-defence-aerospace-park-impact-on-north-bengaluru-real-estate/articleshow/137190211.cms` | review: source requires editorial approval; filter 3: negative/crime/utility concern news |
 | मेरठ में न्यू टाउनशिप के लिए 130.63 हेक्टेयर जमीन के अधिग्रहण की प्रक्रिया शुरू, पहले फेज में 11 हजार प्लॉट | `meerut` | `https://www.jagran.com/uttar-pradesh/meerut-city-meerut-new-township-land-acquisition-begins-for-130-hectares-40487094.html` | review: source requires editorial approval |
