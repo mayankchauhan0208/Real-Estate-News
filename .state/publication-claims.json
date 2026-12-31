@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T15:54:39.526Z",
+  "updatedAt": "2026-12-31T15:54:42.003Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24877,7 +24877,7 @@
     },
     {
       "claimId": "28ba2444-1d6d-46b9-a4ba-5414e18ee881",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://economictimes.indiatimes.com/industry/services/property-/-cstruction/mumbai-property-market-scales-new-high-in-2026-with-1-58-lakh-registrations/articleshow/137203818.cms",
         "title-city:mumbai property market scales new high in 2026 with 1 58 lakh registrations|mumbai",
@@ -24898,7 +24898,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-31T15:54:39.526Z",
-      "expiresAt": "2026-12-31T16:09:39.526Z"
+      "expiresAt": "2026-12-31T16:09:39.526Z",
+      "finalizedAt": "2026-12-31T15:54:42.003Z"
     }
   ]
 }
