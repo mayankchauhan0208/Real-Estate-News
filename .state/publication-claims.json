@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T15:54:42.003Z",
+  "updatedAt": "2026-12-31T16:57:17.770Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24900,6 +24900,31 @@
       "claimedAt": "2026-12-31T15:54:39.526Z",
       "expiresAt": "2026-12-31T16:09:39.526Z",
       "finalizedAt": "2026-12-31T15:54:42.003Z"
+    },
+    {
+      "claimId": "a7643f3e-e623-4d61-a7b4-7b150df89e9c",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/delhi-news/as-chill-rises-in-delhi-night-shelters-try-to-fill-housing-gap-101798734442768.html",
+        "title-city:as chill rises in delhi night shelters try to fill housing gap|new_delhi",
+        "dedupe:0776962fa217b5b790e70c39f43f174a96c5ac968640128e91a0ef8e6a8cfa47",
+        "dedupe:4fe478e263a658ca3b793b08561c9b5a7ed0ec60f6df9f440b3fe49c9e02449a",
+        "dedupe:18d404092f7dfb0c9e53fd808a4d50cedbd4e0c86f05d0d066e89df0fef5f5c4",
+        "dedupe:35054d1c41198a96968a505be131f3fbcfb63f1a85d1164b3ed8d1440ab894df",
+        "dedupe:4e331fa3744dad0caa7640ac3598563f081d79e763f704a94bd25e5ac9d30f70",
+        "dedupe:d80035459847f940cc596538db20a17f8e701057c280632838aa3d6bc73720ed"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "new_delhi",
+      "canonicalEventCity": "new_delhi",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "new_delhi"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T16:57:17.770Z",
+      "expiresAt": "2026-12-31T17:12:17.770Z"
     }
   ]
 }
