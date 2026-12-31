@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T11:30:03.186Z",
+  "updatedAt": "2026-12-31T12:35:05.472Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24849,6 +24849,30 @@
       "claimedAt": "2026-12-31T11:30:00.731Z",
       "expiresAt": "2026-12-31T11:45:00.731Z",
       "finalizedAt": "2026-12-31T11:30:03.186Z"
+    },
+    {
+      "claimId": "531bcb77-ad15-4b9d-916f-9a53d1cf85e7",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/residential/kanpur-development-body-approves-housing-projects-plans-for-7000-unsold-flats-and-kit-plots/137194659",
+        "title-city:kanpur development body approves housing projects plans for 7 000 unsold flats and kit plots|kanpur",
+        "dedupe:c2c6f276ac80bda88c0e431205a0e32fc838f6fca32b6e543b424fe2fe938dbb",
+        "dedupe:fac5cb213710764ef9c13d22b7bb8add9826472de51e0cc5b7292dca56a51ef3",
+        "dedupe:73442ba14b1d87640aa398d20e36f9738ec9b1401d06240fac46f116587cfa77",
+        "dedupe:97742bdd2b11356cebbb6e037011073cb9cb1690e867620e2074ef4127f65410",
+        "dedupe:a5922a52009b852e6f7f34cc95b00f99347002bf01bfffadb2ffed4ecf2f48ca"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kanpur",
+      "canonicalEventCity": "kanpur",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kanpur"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T12:35:05.472Z",
+      "expiresAt": "2026-12-31T12:50:05.472Z"
     }
   ]
 }
