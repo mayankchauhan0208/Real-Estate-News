@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T02:47:41.878Z",
+  "updatedAt": "2026-12-31T09:18:20.923Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24665,6 +24665,62 @@
       "claimedAt": "2026-12-31T02:47:39.454Z",
       "expiresAt": "2026-12-31T03:02:39.454Z",
       "finalizedAt": "2026-12-31T02:47:41.878Z"
+    },
+    {
+      "claimId": "c5d1a45e-daa4-4ba7-ab8d-4c84ac40eed7",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://outlookmoney.com/personal-finance/gurugrams-luxury-housing-market-looks-beyond-golf-course-road",
+        "title-city:gurugram s luxury housing market looks beyond golf course road|gurugram",
+        "dedupe:d5c929275a2996a7c47581a3e7f6db3b1563595a584323913d889b7686bd351d",
+        "dedupe:3fc8fecb29bb51d3fea51e17aa083737060d7178a17f88c058564c0ef9a44d16",
+        "dedupe:2243aa439811f9948d0f6fcf950cde2aaf493315408c3bc86a5ff483c230edca",
+        "dedupe:b83f867e6ad73b2fb4eeefe4d2baca4a1bd6c5e097d1cf1c09cae267b3af90ca",
+        "dedupe:372fcfa5bc25eb0fbb1dd3f84dea5d53258bd3d429bd700409a54bfcaccfe86a",
+        "dedupe:5a5b6a3a24bd897a39926789d084a8f98a4e8065a579be167ad9df4ace7abd09"
+      ],
+      "semanticIdentity": {
+        "city": "gurugram",
+        "canonicalEventCity": "gurugram",
+        "normalizedBuilder": "godrej-properties",
+        "normalizedProject": "",
+        "canonicalEventType": "residential-sale",
+        "builder": "godrej-properties",
+        "project": "",
+        "eventType": "residential-sale",
+        "numericAnchors": [
+          "10.5:acre",
+          "10:crore",
+          "18:number",
+          "1:number",
+          "2024:number",
+          "2025:number",
+          "2026:number",
+          "24855:number",
+          "31:number",
+          "3319:crore",
+          "37899:number",
+          "379:number",
+          "44:number",
+          "48:number",
+          "52.5:number",
+          "63:number",
+          "693:crore",
+          "75:number"
+        ],
+        "canonicalEventFingerprint": "godrej-properties|gurugram|residential-sale|10.5:acre,10:crore,18:number",
+        "semanticClusterId": "cluster:e32db800dc5a4fd7d85eabc5"
+      },
+      "publishedCity": "gurugram",
+      "canonicalEventCity": "gurugram",
+      "canonicalEventFingerprint": "godrej-properties|gurugram|residential-sale|10.5:acre,10:crore,18:number",
+      "semanticClusterId": "cluster:e32db800dc5a4fd7d85eabc5",
+      "city": [
+        "gurugram"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2026-12-31T09:18:20.923Z",
+      "expiresAt": "2026-12-31T09:33:20.923Z"
     }
   ]
 }
