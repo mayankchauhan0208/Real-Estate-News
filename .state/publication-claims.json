@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T00:41:24.230Z",
+  "updatedAt": "2026-12-31T00:41:26.805Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24616,7 +24616,7 @@
     },
     {
       "claimId": "a629136e-3b38-4aaa-b21e-ae979a262f58",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndqxodc=/ghaziabad-gda-offers-landowners-50--undeveloped-land-under-new-pooling-option",
         "title-city:ghaziabad gda offers landowners 50 undeveloped land under new pooling option|ghaziabad",
@@ -24637,7 +24637,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2026-12-31T00:41:24.230Z",
-      "expiresAt": "2026-12-31T00:56:24.230Z"
+      "expiresAt": "2026-12-31T00:56:24.230Z",
+      "finalizedAt": "2026-12-31T00:41:26.805Z"
     }
   ]
 }
