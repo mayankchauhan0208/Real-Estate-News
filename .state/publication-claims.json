@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T05:46:51.019Z",
+  "updatedAt": "2027-01-01T10:03:04.799Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25132,6 +25132,31 @@
       "claimedAt": "2027-01-01T05:46:48.496Z",
       "expiresAt": "2027-01-01T06:01:48.496Z",
       "finalizedAt": "2027-01-01T05:46:51.019Z"
+    },
+    {
+      "claimId": "755cb1c4-7ad3-4cd4-863f-8d7d0578ab68",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realtynmore.com/omaxe-rockkking-basssh-2026-new-chandigarh",
+        "title-city:omaxe concludes three day musical event in new chandigarh says press release|chandigarh",
+        "dedupe:0b4a73fee1dd9c093c8cab32accd947c9332b4cb761b27232d094d639fe8182b",
+        "dedupe:bed560265a94b5e25448691835442938a699a51f720308812007a73d3e9cefea",
+        "dedupe:f5c2254ab83e29992eaa88cad4b813433e1715f4e6257dcb9c3465d1136db7b3",
+        "dedupe:fd3d50883285feed5d36a797fc2684ea540a5e6309e6c48ebfb75aafe59e0945",
+        "dedupe:d75a7d523905879fea4b65f23ceef324e9e52858721b069ccd08f2628606aaa3",
+        "dedupe:b4114ed159948e7242e306171989fc49ee11c45951d84b3f414edc475987a3cd"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chandigarh",
+      "canonicalEventCity": "chandigarh",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chandigarh"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-01T10:03:04.799Z",
+      "expiresAt": "2027-01-01T10:18:04.799Z"
     }
   ]
 }
