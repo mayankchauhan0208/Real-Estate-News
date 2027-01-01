@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T01:29:24.637Z",
+  "updatedAt": "2027-01-01T01:29:27.208Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -24981,7 +24981,7 @@
     },
     {
       "claimId": "968b78f9-b88a-4555-90a0-6a271aa1b4d2",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndqynza=/bhubaneswar-based-dn-group-marks-23-years-in-real-estate-plans-two-more-five-star-hotels-in-gopalpur-and-bhubaneswar",
         "title-city:bhubaneswar based dn group marks 23 years in real estate plans two more five star hotels in gopalpur and bhubaneswar|bhubaneswar",
@@ -25002,7 +25002,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T01:29:24.637Z",
-      "expiresAt": "2027-01-01T01:44:24.637Z"
+      "expiresAt": "2027-01-01T01:44:24.637Z",
+      "finalizedAt": "2027-01-01T01:29:27.208Z"
     }
   ]
 }
