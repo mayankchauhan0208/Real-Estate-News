@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T16:34:52.350Z",
+  "updatedAt": "2027-01-01T16:34:55.003Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25213,7 +25213,7 @@
     },
     {
       "claimId": "502dd9db-cf52-44ff-bef0-bcc17b5b8d35",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/lucknow-news/affordable-wedding-venues-in-focus-lmc-plans-13-halls-across-lucknow-101798817733173.html",
         "title-city:affordable wedding venues in focus lmc plans 13 halls across lucknow|lucknow",
@@ -25234,7 +25234,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T16:34:52.350Z",
-      "expiresAt": "2027-01-01T16:49:52.350Z"
+      "expiresAt": "2027-01-01T16:49:52.350Z",
+      "finalizedAt": "2027-01-01T16:34:55.003Z"
     }
   ]
 }
