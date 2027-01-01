@@ -6,6 +6,7 @@ press **Run workflow**, and paste its link and city code. The next hourly run ap
 
 | Story | City code | Link | Why it is waiting |
 |---|---|---|---|
+| 28 KM बाईपास, 120 करोड़ का विश्राम गृह और महाभारत थीम पर चौक... नए साल 2027 में बदलेगी कुरुक्षेत्र की तस्वीर | `kurukshetra` | `https://www.jagran.com/haryana/kurukshetra-28-km-120-2027-40487799.html` | review: source requires editorial approval |
 | नए साल में GDA का बड़ा तोहफा... 'मधुबन शक्ति' को RERA से हरी झंडी, 5 जनवरी से करें आवेदन | `none` | `https://www.jagran.com/uttar-pradesh/ghaziabad-rera-approved-gda-madhuvan-shakti-scheme-registration-opens-40487746.html` | review: source requires editorial approval; filter 5: no allowed city match; filter 17: local quality judge rejected article (weak city evid |
 | JDA New Housing Scheme : नए साल में जोधपुर की जनता को बड़ी सौगात, वेद कुंज आवासीय योजना 20 जनवरी को होगी लांच | `jodhpur` | `https://www.patrika.com/jodhpur-news/jodhpur-development-authority-new-housing-scheme-ved-kunj-will-be-launched-on-20-january-21382058` | review: source requires editorial approval; filter 3: negative/crime/utility concern news |
 | छ. संभाजीनगरला मिळणार तीन दिशांनी नवीन रेल्वे कनेक्टिव्हिटी! चाळीसगावचा डीपीआर तयार, बीड व अहिल्यानगरचे सर्वेक्षण पूर्ण! | `ahmednagar` | `https://www.lokmat.com/chhatrapati-sambhajinagar/chhatrapati-sambhajinagar-to-get-new-rail-connectivity-from-3-directions-chalisgaon-dpr-ready-beed-ahilyanagar-field-surveys-completed-a320/` | review: source requires editorial approval |
