@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T04:40:35.781Z",
+  "updatedAt": "2027-01-01T04:40:38.294Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25084,7 +25084,7 @@
     },
     {
       "claimId": "3640b36d-fbff-4ba7-a9e7-2995a95f499d",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/residential/delhi-development-body-records-its-highest-annual-housing-sales-in-decade-12310-flats-sold-in-2026/137215223",
         "title-city:delhi development body records its highest annual housing sales in decade 12 310 flats sold in 2026|new_delhi",
@@ -25104,7 +25104,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T04:40:35.781Z",
-      "expiresAt": "2027-01-01T04:55:35.781Z"
+      "expiresAt": "2027-01-01T04:55:35.781Z",
+      "finalizedAt": "2027-01-01T04:40:38.294Z"
     }
   ]
 }
