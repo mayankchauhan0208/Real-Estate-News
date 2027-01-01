@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T04:40:38.294Z",
+  "updatedAt": "2027-01-01T05:46:48.496Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25106,6 +25106,31 @@
       "claimedAt": "2027-01-01T04:40:35.781Z",
       "expiresAt": "2027-01-01T04:55:35.781Z",
       "finalizedAt": "2027-01-01T04:40:38.294Z"
+    },
+    {
+      "claimId": "e9801387-5cc5-4740-b320-52001b1c6893",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndqyodm=/aarone-group-signs-marriott-to-bring-courtyard-by-marriott-hotel-with-over-120-keys-to-rajpur-road-in-dehradun-as-part-of-mixed-use-project-aarone-oasis",
+        "title-city:aarone group signs marriott to bring courtyard by marriott hotel with over 120 keys to rajpur road in dehradun as|dehradun",
+        "dedupe:b0ce14d89baa6feba4ecf656d49597caf3783946e843f47a20c22e237172086b",
+        "dedupe:cdb723c07c6c5995022611ba2e80117587b3bb6a36f372e726b5ef1d765bb234",
+        "dedupe:3335082c826caeb5a7ce266f53eef4fe71508d5438340e0aab329528b0916d81",
+        "dedupe:155fdd1473102782e3f0bbf1b8b847ea9bba983830f8aa15c6cda6fd91c64f8a",
+        "dedupe:c6b5da3f399408863e00d00786ce25970cf33445ffb5f4f6f7aea734fc8ddfea",
+        "dedupe:7f895c8ff8496c38154d48e874d490c7fc85e942b8e849a3604343da786ce11e"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "dehradun",
+      "canonicalEventCity": "dehradun",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "dehradun"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-01T05:46:48.496Z",
+      "expiresAt": "2027-01-01T06:01:48.496Z"
     }
   ]
 }
