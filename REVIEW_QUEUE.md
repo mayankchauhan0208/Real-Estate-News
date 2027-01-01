@@ -6,6 +6,7 @@ press **Run workflow**, and paste its link and city code. The next hourly run ap
 
 | Story | City code | Link | Why it is waiting |
 |---|---|---|---|
+| Bikaner: आबादी बसी, परिवार बसे… रिकॉर्ड में जमीन आज भी भट्टा | `bikaner` | `https://www.patrika.com/bikaner-news/bikaner-settled-families-land-records-discrepancy-21389708` | review: source requires editorial approval |
 | Jodhpur News: श्मशान भूमि पर चली जेडीए का पीला पंजा, कब्र से बाहर निकल आई हड्डियां | `jodhpur` | `https://www.patrika.com/jodhpur-news/jodhpur-jda-demolition-bones-found-cremation-ground-21390692` | review: source requires editorial approval; filter 3: negative/crime/utility concern news |
 | यमुना सिटी में निवेश की रफ्तार दोगुनी, 98 औद्योगिक भूखंडों से आए 22,080 करोड़; 34 हजार रोजगार की उम्मीद | `noida` | `https://www.jagran.com/uttar-pradesh/noida-yeida-2026-industrial-investment-22080-crore-98-plots-34000-jobs-40487858.html` | review: source requires editorial approval |
 | ग्रेटर नोएडा में किसानों को बड़ी राहत, 6 प्रतिशत आबादी भूखंड के लिए जमीन खरीदेगा प्राधिकरण | `noida` | `https://www.jagran.com/uttar-pradesh/noida-greater-noida-authority-to-buy-land-for-6-percent-farmers-plots-40487839.html` | review: source requires editorial approval |
