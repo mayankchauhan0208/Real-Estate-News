@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T04:40:23.391Z",
+  "updatedAt": "2027-01-01T04:40:25.674Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25059,7 +25059,7 @@
     },
     {
       "claimId": "23f75cc1-92b7-4860-b625-ba8809f7cd8f",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/infrastructure/mmrda-plans-four-economic-hubs-across-74-villages-in-thane-and-raigad/137215423",
         "title-city:mmrda plans four economic hubs across 74 villages in thane and raigad|navi_mumbai",
@@ -25079,7 +25079,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T04:40:23.391Z",
-      "expiresAt": "2027-01-01T04:55:23.391Z"
+      "expiresAt": "2027-01-01T04:55:23.391Z",
+      "finalizedAt": "2027-01-01T04:40:25.674Z"
     }
   ]
 }
