@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T02:33:40.915Z",
+  "updatedAt": "2027-01-01T03:33:56.181Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25030,6 +25030,31 @@
       "claimedAt": "2027-01-01T02:33:38.482Z",
       "expiresAt": "2027-01-01T02:48:38.482Z",
       "finalizedAt": "2027-01-01T02:33:40.915Z"
+    },
+    {
+      "claimId": "cd67cb32-519e-423b-9295-fc8a26198ae8",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/chandigarh-news/chandigarh-housing-board-revises-public-dealing-timings-101798746859220.html",
+        "title-city:chandigarh housing board revises public dealing timings|chandigarh",
+        "dedupe:f33419b25df7ca6ad4c30367ae0f2837a4d6fbec7d1a213bdbe568d98cba057e",
+        "dedupe:b79a445b50f632c1f832f10878e8a14e135c721f4ff15be4e9559986c7a835c0",
+        "dedupe:21b4e0bedfd453d483bd82ea395d602b129a766b0547335ee6401dabf3b812f0",
+        "dedupe:8a76c9893c9a1505b1e13a9d8d715352817d51f3e327f89f444ce64efc0d767d",
+        "dedupe:226cfbd1895b092bf14987a876ec4e7ea131ab9feb64b5aefab816b8fa4a7c61",
+        "dedupe:63f42900463c412a6cdca71e50cd60e441f0ad5cb34f26b08447ff10593c9e58"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chandigarh",
+      "canonicalEventCity": "chandigarh",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chandigarh"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-01T03:33:56.181Z",
+      "expiresAt": "2027-01-01T03:48:56.181Z"
     }
   ]
 }
