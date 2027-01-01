@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T03:33:56.181Z",
+  "updatedAt": "2027-01-01T03:33:58.776Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25033,7 +25033,7 @@
     },
     {
       "claimId": "cd67cb32-519e-423b-9295-fc8a26198ae8",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/cities/chandigarh-news/chandigarh-housing-board-revises-public-dealing-timings-101798746859220.html",
         "title-city:chandigarh housing board revises public dealing timings|chandigarh",
@@ -25054,7 +25054,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T03:33:56.181Z",
-      "expiresAt": "2027-01-01T03:48:56.181Z"
+      "expiresAt": "2027-01-01T03:48:56.181Z",
+      "finalizedAt": "2027-01-01T03:33:58.776Z"
     }
   ]
 }
