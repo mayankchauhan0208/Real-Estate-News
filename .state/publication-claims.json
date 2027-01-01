@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T02:33:38.482Z",
+  "updatedAt": "2027-01-01T02:33:40.915Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25007,7 +25007,7 @@
     },
     {
       "claimId": "d82b28da-2a98-457b-9deb-89140310eb12",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://livehindustan.com/ncr/delhi-building-clearance-to-cost-up-to-rs-30000-in-private-inspection-fees-under-new-mcd-rules-201798765758869.html",
         "title-city:द ल ल म मक न बनव न पर बढ ग खर च न र म ण क ज च क द न ह ग 30 हज र र पय तक|delhi",
@@ -25028,7 +25028,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T02:33:38.482Z",
-      "expiresAt": "2027-01-01T02:48:38.482Z"
+      "expiresAt": "2027-01-01T02:48:38.482Z",
+      "finalizedAt": "2027-01-01T02:33:40.915Z"
     }
   ]
 }
