@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T10:03:07.526Z",
+  "updatedAt": "2027-01-01T15:29:13.630Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25158,6 +25158,31 @@
       "claimedAt": "2027-01-01T10:03:04.799Z",
       "expiresAt": "2027-01-01T10:18:04.799Z",
       "finalizedAt": "2027-01-01T10:03:07.526Z"
+    },
+    {
+      "claimId": "4051bd69-ddd4-487d-b5f9-01976ed08653",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://propnewstime.com/latestnewsstories/ndqzmje=/nashik-metropolitan-region-mandates-wider-roads-and-paved-access-in-new-layouts",
+        "title-city:nashik metropolitan region mandates wider roads and paved access in new layouts|nashik",
+        "dedupe:cd6017d60e58e3b08912561e00365bf63b9a324f0218b52f533ac91933003104",
+        "dedupe:97d32c22ebd422c9d5ddcb73a5a585385be02b1feb23ceccd5206244344174d3",
+        "dedupe:b68da7ee38525d7c5c4501c27c913f237b5afd5cb9fe304a913346ecb5f77b0f",
+        "dedupe:7064bf0f5b5bdf72876561540eb2a917925663b29207df7cac67a208343b57ca",
+        "dedupe:747883b3e90726cd78ae74b0b5523af1b0d127255f6311ef32e0fbf4be2269de",
+        "dedupe:17014cf41a50ea748561083ec7b6421e0ba68f6cfa16fbc9b969c206d04b8b96"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "nashik",
+      "canonicalEventCity": "nashik",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "nashik"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-01T15:29:13.630Z",
+      "expiresAt": "2027-01-01T15:44:13.630Z"
     }
   ]
 }
