@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T15:29:26.142Z",
+  "updatedAt": "2027-01-01T15:29:28.526Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25187,7 +25187,7 @@
     },
     {
       "claimId": "8c1538b1-692c-4ee5-93e3-75df7cd2be74",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://hindustantimes.com/real-estate/bmrda-app-helps-homebuyers-verify-layout-approvals-in-bengaluru-region-101798814115115.html",
         "title-city:bmrda app helps homebuyers verify layout approvals in bengaluru region|bangalore",
@@ -25208,7 +25208,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-01T15:29:26.142Z",
-      "expiresAt": "2027-01-01T15:44:26.142Z"
+      "expiresAt": "2027-01-01T15:44:26.142Z",
+      "finalizedAt": "2027-01-01T15:29:28.526Z"
     }
   ]
 }
