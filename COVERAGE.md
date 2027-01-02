@@ -1,38 +1,38 @@
 # City coverage
 
-Updated 2027-01-02 11:05 UTC after the latest news run.
+Updated 2027-01-02 12:09 UTC after the latest news run.
 316 cities are live; 54 had at least one story in the last 30 days and 262 had none.
 "Sources" counts the admin-panel sources assigned to each city that returned items in their latest check, out of all assigned.
 
 | City | State | Code | Stories, 7 days | Stories, 30 days | Last story | Sources working |
 |---|---|---|---|---|---|---|
-| Greater Noida | Uttar Pradesh | `noida` | 10 | 39 | 2027-01-02 | 78/102 |
-| Bengaluru | Karnataka | `bangalore` | 11 | 30 | 2027-01-02 | 33/42 |
-| Mumbai | Maharashtra | `mumbai` | 7 | 30 | 2027-01-02 | 39/58 |
-| Gurgaon | Haryana | `gurugram` | 6 | 23 | 2026-12-31 | 37/54 |
-| New Delhi | Delhi | `new_delhi` | 7 | 20 | 2027-01-02 | 24/32 |
-| Hyderabad | Telangana | `hyderabad` | 3 | 18 | 2026-12-30 | 21/38 |
-| Pune | Maharashtra | `pune` | 1 | 9 | 2026-12-29 | 35/43 |
+| Greater Noida | Uttar Pradesh | `noida` | 10 | 39 | 2027-01-02 | 77/102 |
+| Bengaluru | Karnataka | `bangalore` | 11 | 30 | 2027-01-02 | 32/42 |
+| Mumbai | Maharashtra | `mumbai` | 7 | 30 | 2027-01-02 | 38/58 |
+| Gurgaon | Haryana | `gurugram` | 6 | 22 | 2026-12-31 | 36/54 |
+| New Delhi | Delhi | `new_delhi` | 8 | 21 | 2027-01-02 | 24/32 |
+| Hyderabad | Telangana | `hyderabad` | 4 | 19 | 2027-01-02 | 22/38 |
+| Pune | Maharashtra | `pune` | 1 | 9 | 2026-12-29 | 34/43 |
 | Chandigarh | Chandigarh | `chandigarh` | 3 | 7 | 2027-01-02 | 6/9 |
 | Chennai | Tamil Nadu | `chennai` | 1 | 7 | 2026-12-31 | 25/35 |
 | Ghaziabad | Uttar Pradesh | `ghaziabad` | 1 | 7 | 2026-12-31 | 9/12 |
 | Kolkata | West Bengal | `kolkata` | 2 | 6 | 2026-12-29 | 11/17 |
-| Faridabad | Haryana | `faridabad` | 1 | 4 | 2026-12-28 | 39/53 |
-| Thrissur | Kerala | `thrissur` | 1 | 4 | 2026-12-28 | 4/8 |
-| Thane | Maharashtra | `thane` | 0 | 4 | 2026-12-25 | 6/6 |
+| Faridabad | Haryana | `faridabad` | 1 | 4 | 2026-12-28 | 38/53 |
+| Thrissur | Kerala | `thrissur` | 1 | 4 | 2026-12-28 | 3/8 |
+| Thane | Maharashtra | `thane` | 0 | 4 | 2026-12-25 | 5/6 |
 | Lucknow | Uttar Pradesh | `lucknow` | 3 | 4 | 2027-01-02 | 12/14 |
-| Gujarat | Gujarat | `gujarat` | 1 | 3 | 2026-12-26 | 4/11 |
-| Mysuru | Karnataka | `mysore` | 0 | 3 | 2026-12-20 | 4/6 |
-| Navi Mumbai | Maharashtra | `navi_mumbai` | 1 | 3 | 2027-01-01 | 7/14 |
+| Gujarat | Gujarat | `gujarat` | 0 | 3 | 2026-12-26 | 4/11 |
+| Mysuru | Karnataka | `mysore` | 0 | 3 | 2026-12-20 | 3/6 |
+| Navi Mumbai | Maharashtra | `navi_mumbai` | 1 | 3 | 2027-01-01 | 6/14 |
 | Bhubaneswar | Odisha | `bhubaneswar` | 1 | 3 | 2027-01-01 | 7/10 |
 | Puri | Odisha | `puri` | 0 | 3 | 2026-12-20 | 2/5 |
-| Ludhiana | Punjab | `ludhiana` | 0 | 3 | 2026-12-26 | 4/10 |
+| Ludhiana | Punjab | `ludhiana` | 0 | 3 | 2026-12-26 | 3/10 |
 | Visakhapatnam | Andhra Pradesh | `visakhapatnam` | 0 | 2 | 2026-12-24 | 7/10 |
 | Patna | Bihar | `patna` | 0 | 2 | 2026-12-20 | 7/10 |
 | Shimla | Himachal Pradesh | `shimla` | 1 | 2 | 2026-12-29 | 2/5 |
-| Kochi | Kerala | `kochi` | 1 | 2 | 2027-01-02 | 9/18 |
-| Nagpur | Maharashtra | `nagpur` | 0 | 2 | 2026-12-23 | 6/11 |
-| Nashik | Maharashtra | `nashik` | 1 | 2 | 2027-01-01 | 5/9 |
+| Kochi | Kerala | `kochi` | 1 | 2 | 2027-01-02 | 8/18 |
+| Nagpur | Maharashtra | `nagpur` | 0 | 2 | 2026-12-23 | 4/11 |
+| Nashik | Maharashtra | `nashik` | 1 | 2 | 2027-01-01 | 3/9 |
 | Jaipur | Rajasthan | `jaipur` | 0 | 2 | 2026-12-23 | 6/13 |
 | Kanpur | Uttar Pradesh | `kanpur` | 2 | 2 | 2027-01-02 | 5/8 |
 | Dehradun | Uttarakhand | `dehradun` | 1 | 2 | 2027-01-01 | 5/7 |
@@ -48,23 +48,23 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Kurukshetra | Haryana | `kurukshetra` | 1 | 1 | 2027-01-02 | 4/6 |
 | Sonipat | Haryana | `sonipat` | 0 | 1 | 2026-12-21 | 5/7 |
 | Udupi | Karnataka | `udupi` | 0 | 1 | 2026-12-11 | 2/4 |
-| Kozhikode | Kerala | `calicut` | 0 | 1 | 2026-12-22 | 3/7 |
-| Bhopal | Madhya Pradesh | `bhopal` | 0 | 1 | 2026-12-09 | 6/9 |
-| Jabalpur | Madhya Pradesh | `jabalpur` | 1 | 1 | 2026-12-26 | 4/6 |
-| Rewa | Madhya Pradesh | `rewa` | 0 | 1 | 2026-12-22 | 4/6 |
-| Kalyan-Dombivli | Maharashtra | `kalyan_dombivli` | 0 | 1 | 2026-12-23 | 6/6 |
-| Mohali | Punjab | `mohali` | 0 | 1 | 2026-12-20 | 6/10 |
+| Kozhikode | Kerala | `calicut` | 0 | 1 | 2026-12-22 | 2/7 |
+| Bhopal | Madhya Pradesh | `bhopal` | 0 | 1 | 2026-12-09 | 5/9 |
+| Jabalpur | Madhya Pradesh | `jabalpur` | 1 | 1 | 2026-12-26 | 3/6 |
+| Rewa | Madhya Pradesh | `rewa` | 0 | 1 | 2026-12-22 | 3/6 |
+| Kalyan-Dombivli | Maharashtra | `kalyan_dombivli` | 0 | 1 | 2026-12-23 | 5/6 |
+| Mohali | Punjab | `mohali` | 0 | 1 | 2026-12-20 | 5/10 |
 | Nagaur | Rajasthan | `nagaur` | 0 | 1 | 2026-12-10 | 4/6 |
 | Hosur | Tamil Nadu | `hosur` | 1 | 1 | 2026-12-31 | 3/5 |
-| Vellore | Tamil Nadu | `vellore` | 0 | 1 | 2026-12-23 | 3/6 |
-| Suryapet | Telangana | `suryapet` | 0 | 1 | 2026-12-21 | 4/12 |
+| Vellore | Tamil Nadu | `vellore` | 0 | 1 | 2026-12-23 | 2/6 |
+| Suryapet | Telangana | `suryapet` | 0 | 1 | 2026-12-21 | 3/12 |
 | Mathura | Uttar Pradesh | `mathura` | 0 | 1 | 2026-12-07 | 6/8 |
 | Moradabad | Uttar Pradesh | `moradabad` | 0 | 1 | 2026-12-14 | 5/7 |
-| Diglipur | Andaman and Nicobar Islands | `diglipur` | 0 | 0 | never | 4/4 |
-| Hut Bay | Andaman and Nicobar Islands | `hut_bay` | 0 | 0 | never | 4/4 |
-| Mayabunder | Andaman and Nicobar Islands | `mayabunder` | 0 | 0 | never | 4/4 |
-| Rangat | Andaman and Nicobar Islands | `rangat` | 0 | 0 | never | 4/4 |
-| Sri Vijaya Puram | Andaman and Nicobar Islands | `sri_vijaya_puram` | 0 | 0 | never | 4/4 |
+| Diglipur | Andaman and Nicobar Islands | `diglipur` | 0 | 0 | never | 3/4 |
+| Hut Bay | Andaman and Nicobar Islands | `hut_bay` | 0 | 0 | never | 3/4 |
+| Mayabunder | Andaman and Nicobar Islands | `mayabunder` | 0 | 0 | never | 3/4 |
+| Rangat | Andaman and Nicobar Islands | `rangat` | 0 | 0 | never | 3/4 |
+| Sri Vijaya Puram | Andaman and Nicobar Islands | `sri_vijaya_puram` | 0 | 0 | never | 3/4 |
 | Anantapur | Andhra Pradesh | `anantapur` | 0 | 0 | never | 3/6 |
 | Bhimavaram | Andhra Pradesh | `bhimavaram` | 0 | 0 | never | 3/6 |
 | Chittoor | Andhra Pradesh | `chittoor` | 0 | 0 | never | 3/6 |
@@ -81,12 +81,12 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Vijayawada | Andhra Pradesh | `vijayawada` | 0 | 0 | 2026-10-07 | 3/6 |
 | Vizianagaram | Andhra Pradesh | `vizianagaram` | 0 | 0 | never | 3/6 |
 | West Godavari | Andhra Pradesh | `west_godavari` | 0 | 0 | never | 3/6 |
-| Itanagar | Arunachal Pradesh | `itanagar` | 0 | 0 | never | 6/6 |
-| Naharlagun | Arunachal Pradesh | `naharlagun` | 0 | 0 | never | 6/6 |
-| Namsai | Arunachal Pradesh | `namsai` | 0 | 0 | never | 6/6 |
-| Pasighat | Arunachal Pradesh | `pasighat` | 0 | 0 | never | 6/6 |
-| Tawang | Arunachal Pradesh | `tawang` | 0 | 0 | never | 6/6 |
-| Ziro | Arunachal Pradesh | `ziro` | 0 | 0 | never | 6/6 |
+| Itanagar | Arunachal Pradesh | `itanagar` | 0 | 0 | never | 5/6 |
+| Naharlagun | Arunachal Pradesh | `naharlagun` | 0 | 0 | never | 5/6 |
+| Namsai | Arunachal Pradesh | `namsai` | 0 | 0 | never | 5/6 |
+| Pasighat | Arunachal Pradesh | `pasighat` | 0 | 0 | never | 5/6 |
+| Tawang | Arunachal Pradesh | `tawang` | 0 | 0 | never | 5/6 |
+| Ziro | Arunachal Pradesh | `ziro` | 0 | 0 | never | 5/6 |
 | Dibrugarh | Assam | `dibrugarh` | 0 | 0 | never | 2/5 |
 | Golaghat | Assam | `golaghat` | 0 | 0 | never | 2/5 |
 | Guwahati | Assam | `guwahati` | 0 | 0 | 2026-11-30 | 5/10 |
@@ -110,7 +110,7 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Rajnandgaon | Chhattisgarh | `rajnandgaon` | 0 | 0 | never | 4/6 |
 | Silvassa | Dadra and Nagar Haveli and Daman and Diu | `silvassa` | 0 | 0 | never | 3/5 |
 | Delhi NCR | Delhi | `delhi_ncr` | 0 | 0 | never | 28/37 |
-| Goa Panaji | Goa | `panaji` | 0 | 0 | never | 3/4 |
+| Goa Panaji | Goa | `panaji` | 0 | 0 | never | 2/4 |
 | Banaskantha | Gujarat | `banaskantha` | 0 | 0 | never | 2/5 |
 | Bardoli | Gujarat | `bardoli` | 0 | 0 | never | 2/5 |
 | Bharuch | Gujarat | `bharuch` | 0 | 0 | never | 2/5 |
@@ -118,43 +118,43 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Dholera | Gujarat | `dholera` | 0 | 0 | 2026-10-22 | 3/6 |
 | Junagadh | Gujarat | `junagadh` | 0 | 0 | never | 3/6 |
 | Kalol | Gujarat | `kalol` | 0 | 0 | never | 2/5 |
-| Kheda | Gujarat | `kheda` | 0 | 0 | never | 2/5 |
-| Kutch | Gujarat | `kutch` | 0 | 0 | never | 2/5 |
-| Navsari | Gujarat | `navsari` | 0 | 0 | never | 2/5 |
-| Patan | Gujarat | `patan` | 0 | 0 | never | 2/5 |
-| Rajkot | Gujarat | `rajkot` | 0 | 0 | never | 5/9 |
+| Kheda | Gujarat | `kheda` | 0 | 0 | never | 1/5 |
+| Kutch | Gujarat | `kutch` | 0 | 0 | never | 1/5 |
+| Navsari | Gujarat | `navsari` | 0 | 0 | never | 1/5 |
+| Patan | Gujarat | `patan` | 0 | 0 | never | 1/5 |
+| Rajkot | Gujarat | `rajkot` | 0 | 0 | never | 4/9 |
 | Sabarkantha | Gujarat | `sabarkantha` | 0 | 0 | never | 2/5 |
 | Surat | Gujarat | `surat` | 0 | 0 | 2026-10-14 | 8/13 |
 | Surendranagar | Gujarat | `surendranagar` | 0 | 0 | never | 2/5 |
 | Valsad | Gujarat | `valsad` | 0 | 0 | never | 2/5 |
-| Vapi | Gujarat | `vapi` | 0 | 0 | never | 2/5 |
+| Vapi | Gujarat | `vapi` | 0 | 0 | never | 1/5 |
 | Ambala | Haryana | `ambala` | 0 | 0 | never | 4/6 |
-| Karnal | Haryana | `karnal` | 0 | 0 | never | 4/6 |
+| Karnal | Haryana | `karnal` | 0 | 0 | never | 3/6 |
 | Palwal | Haryana | `palwal` | 0 | 0 | 2026-12-01 | 4/6 |
 | Panchkula | Haryana | `panchkula` | 0 | 0 | 2026-11-25 | 4/7 |
-| Panipat | Haryana | `panipat` | 0 | 0 | 2026-11-22 | 5/7 |
+| Panipat | Haryana | `panipat` | 0 | 0 | 2026-11-22 | 4/7 |
 | Rewari | Haryana | `rewari` | 0 | 0 | 2026-11-17 | 4/6 |
-| Rohtak | Haryana | `rohtak` | 0 | 0 | 2026-11-08 | 4/6 |
+| Rohtak | Haryana | `rohtak` | 0 | 0 | 2026-11-08 | 3/6 |
 | Yamunanagar | Haryana | `yamunanagar` | 0 | 0 | 2026-11-07 | 4/6 |
 | Baddi | Himachal Pradesh | `baddi` | 0 | 0 | never | 4/4 |
 | Dharamshala | Himachal Pradesh | `dharamshala` | 0 | 0 | never | 5/5 |
 | Kullu | Himachal Pradesh | `kullu` | 0 | 0 | never | 5/5 |
-| Mandi | Himachal Pradesh | `mandi` | 0 | 0 | never | 4/4 |
+| Mandi | Himachal Pradesh | `mandi` | 0 | 0 | never | 3/4 |
 | Solan | Himachal Pradesh | `solan` | 0 | 0 | never | 3/5 |
-| Anantnag | Jammu and Kashmir | `anantnag` | 0 | 0 | never | 5/5 |
-| Baramulla | Jammu and Kashmir | `baramulla` | 0 | 0 | never | 5/5 |
-| Jammu | Jammu and Kashmir | `jammu` | 0 | 0 | never | 6/6 |
-| Kathua | Jammu and Kashmir | `kathua` | 0 | 0 | never | 5/5 |
-| Srinagar | Jammu and Kashmir | `srinagar` | 0 | 0 | never | 6/6 |
+| Anantnag | Jammu and Kashmir | `anantnag` | 0 | 0 | never | 4/5 |
+| Baramulla | Jammu and Kashmir | `baramulla` | 0 | 0 | never | 4/5 |
+| Jammu | Jammu and Kashmir | `jammu` | 0 | 0 | never | 5/6 |
+| Kathua | Jammu and Kashmir | `kathua` | 0 | 0 | never | 4/5 |
+| Srinagar | Jammu and Kashmir | `srinagar` | 0 | 0 | never | 5/6 |
 | Udhampur | Jammu and Kashmir | `udhampur` | 0 | 0 | never | 5/5 |
-| Dhanbad | Jharkhand | `dhanbad` | 0 | 0 | never | 3/6 |
-| Jamshedpur | Jharkhand | `jamshedpur` | 0 | 0 | never | 4/7 |
-| Ranchi | Jharkhand | `ranchi` | 0 | 0 | 2026-10-14 | 4/8 |
-| Belgaum | Karnataka | `belgaum` | 0 | 0 | never | 2/4 |
-| Hubballi-Dharwad | Karnataka | `hubli` | 0 | 0 | never | 2/4 |
-| Mangaluru | Karnataka | `mangalore` | 0 | 0 | 2026-10-31 | 6/10 |
-| Ernakulam | Kerala | `ernakulam` | 0 | 0 | never | 4/8 |
-| Palakkad | Kerala | `palakkad` | 0 | 0 | never | 3/7 |
+| Dhanbad | Jharkhand | `dhanbad` | 0 | 0 | never | 2/6 |
+| Jamshedpur | Jharkhand | `jamshedpur` | 0 | 0 | never | 3/7 |
+| Ranchi | Jharkhand | `ranchi` | 0 | 0 | 2026-10-14 | 3/8 |
+| Belgaum | Karnataka | `belgaum` | 0 | 0 | never | 1/4 |
+| Hubballi-Dharwad | Karnataka | `hubli` | 0 | 0 | never | 1/4 |
+| Mangaluru | Karnataka | `mangalore` | 0 | 0 | 2026-10-31 | 5/10 |
+| Ernakulam | Kerala | `ernakulam` | 0 | 0 | never | 3/8 |
+| Palakkad | Kerala | `palakkad` | 0 | 0 | never | 2/7 |
 | Thiruvananthapuram | Kerala | `trivandrum` | 0 | 0 | never | 4/8 |
 | Drass | Ladakh | `drass` | 0 | 0 | never | 4/4 |
 | Kargil | Ladakh | `kargil` | 0 | 0 | never | 4/4 |
@@ -171,64 +171,64 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Burhanpur | Madhya Pradesh | `burhanpur` | 0 | 0 | never | 4/6 |
 | Chhindwara | Madhya Pradesh | `chhindwara` | 0 | 0 | never | 4/6 |
 | Damoh | Madhya Pradesh | `damoh` | 0 | 0 | never | 4/6 |
-| Dewas | Madhya Pradesh | `dewas` | 0 | 0 | never | 4/6 |
-| Gwalior | Madhya Pradesh | `gwalior` | 0 | 0 | never | 4/6 |
-| Indore | Madhya Pradesh | `indore` | 0 | 0 | 2026-11-18 | 8/11 |
+| Dewas | Madhya Pradesh | `dewas` | 0 | 0 | never | 3/6 |
+| Gwalior | Madhya Pradesh | `gwalior` | 0 | 0 | never | 3/6 |
+| Indore | Madhya Pradesh | `indore` | 0 | 0 | 2026-11-18 | 7/11 |
 | Khandwa | Madhya Pradesh | `khandwa` | 0 | 0 | never | 4/6 |
 | Khargone | Madhya Pradesh | `khargone` | 0 | 0 | never | 4/6 |
 | Mandsaur | Madhya Pradesh | `mandsaur` | 0 | 0 | never | 4/6 |
 | Neemuch | Madhya Pradesh | `neemuch` | 0 | 0 | never | 4/6 |
-| Ratlam | Madhya Pradesh | `ratlam` | 0 | 0 | never | 4/6 |
-| Sagar | Madhya Pradesh | `sagar` | 0 | 0 | never | 4/6 |
-| Satna | Madhya Pradesh | `satna` | 0 | 0 | never | 4/6 |
+| Ratlam | Madhya Pradesh | `ratlam` | 0 | 0 | never | 3/6 |
+| Sagar | Madhya Pradesh | `sagar` | 0 | 0 | never | 3/6 |
+| Satna | Madhya Pradesh | `satna` | 0 | 0 | never | 3/6 |
 | Sehore | Madhya Pradesh | `sehore` | 0 | 0 | 2026-11-04 | 4/6 |
 | Seoni | Madhya Pradesh | `seoni` | 0 | 0 | never | 4/6 |
-| Ujjain | Madhya Pradesh | `ujjain` | 0 | 0 | 2026-11-12 | 4/6 |
-| Ahmednagar | Maharashtra | `ahmednagar` | 0 | 0 | never | 4/6 |
-| Akola | Maharashtra | `akola` | 0 | 0 | never | 4/6 |
-| Amravati | Maharashtra | `amravati` | 0 | 0 | never | 4/6 |
-| Aurangabad | Maharashtra | `aurangabad` | 0 | 0 | 2026-11-16 | 4/7 |
+| Ujjain | Madhya Pradesh | `ujjain` | 0 | 0 | 2026-11-12 | 3/6 |
+| Ahmednagar | Maharashtra | `ahmednagar` | 0 | 0 | never | 3/6 |
+| Akola | Maharashtra | `akola` | 0 | 0 | never | 3/6 |
+| Amravati | Maharashtra | `amravati` | 0 | 0 | never | 3/6 |
+| Aurangabad | Maharashtra | `aurangabad` | 0 | 0 | 2026-11-16 | 2/7 |
 | Beed | Maharashtra | `beed` | 0 | 0 | never | 4/6 |
 | Chandrapur | Maharashtra | `chandrapur` | 0 | 0 | never | 4/6 |
 | Dhule | Maharashtra | `dhule` | 0 | 0 | never | 4/6 |
-| Jalgaon | Maharashtra | `jalgaon` | 0 | 0 | never | 4/6 |
+| Jalgaon | Maharashtra | `jalgaon` | 0 | 0 | never | 3/6 |
 | Jalna | Maharashtra | `jalna` | 0 | 0 | never | 4/6 |
-| Kolhapur | Maharashtra | `kolhapur` | 0 | 0 | never | 4/6 |
+| Kolhapur | Maharashtra | `kolhapur` | 0 | 0 | never | 2/6 |
 | Latur | Maharashtra | `latur` | 0 | 0 | never | 4/6 |
-| Nanded | Maharashtra | `nanded` | 0 | 0 | never | 4/6 |
+| Nanded | Maharashtra | `nanded` | 0 | 0 | never | 3/6 |
 | Osmanabad | Maharashtra | `osmanabad` | 0 | 0 | never | 4/6 |
 | Palghar | Maharashtra | `palghar` | 0 | 0 | never | 3/5 |
 | Raigad | Maharashtra | `raigad` | 0 | 0 | never | 4/10 |
 | Ratnagiri | Maharashtra | `ratnagiri` | 0 | 0 | never | 4/6 |
 | Sangli | Maharashtra | `sangli` | 0 | 0 | never | 4/6 |
 | Sindhudurg | Maharashtra | `sindhudurg` | 0 | 0 | never | 4/6 |
-| Solapur | Maharashtra | `solapur` | 0 | 0 | never | 4/6 |
+| Solapur | Maharashtra | `solapur` | 0 | 0 | never | 2/6 |
 | Wardha | Maharashtra | `wardha` | 0 | 0 | never | 3/5 |
 | Yavatmal | Maharashtra | `yavatmal` | 0 | 0 | never | 4/6 |
-| Bishnupur | Manipur | `bishnupur` | 0 | 0 | never | 6/6 |
-| Churachandpur | Manipur | `churachandpur` | 0 | 0 | never | 6/6 |
-| Imphal | Manipur | `imphal` | 0 | 0 | never | 7/7 |
-| Kakching | Manipur | `kakching` | 0 | 0 | never | 6/6 |
-| Senapati | Manipur | `senapati` | 0 | 0 | never | 6/6 |
-| Thoubal | Manipur | `thoubal` | 0 | 0 | never | 6/6 |
-| Baghmara | Meghalaya | `baghmara` | 0 | 0 | never | 6/6 |
-| Jowai | Meghalaya | `jowai` | 0 | 0 | never | 6/6 |
-| Nongpoh | Meghalaya | `nongpoh` | 0 | 0 | never | 6/6 |
-| Shillong | Meghalaya | `shillong` | 0 | 0 | never | 7/7 |
-| Tura | Meghalaya | `tura` | 0 | 0 | never | 6/6 |
-| Williamnagar | Meghalaya | `williamnagar` | 0 | 0 | never | 5/6 |
-| Aizawl | Mizoram | `aizawl` | 0 | 0 | never | 6/6 |
-| Champhai | Mizoram | `champhai` | 0 | 0 | never | 6/6 |
-| Kolasib | Mizoram | `kolasib` | 0 | 0 | never | 6/6 |
-| Lunglei | Mizoram | `lunglei` | 0 | 0 | never | 6/6 |
-| Saitual | Mizoram | `saitual` | 0 | 0 | never | 6/6 |
-| Serchhip | Mizoram | `serchhip` | 0 | 0 | never | 6/6 |
-| Chumoukedima | Nagaland | `chumoukedima` | 0 | 0 | never | 6/6 |
-| Dimapur | Nagaland | `dimapur` | 0 | 0 | never | 6/6 |
-| Kohima | Nagaland | `kohima` | 0 | 0 | never | 6/6 |
-| Mokokchung | Nagaland | `mokokchung` | 0 | 0 | never | 6/6 |
-| Tuensang | Nagaland | `tuensang` | 0 | 0 | never | 6/6 |
-| Wokha | Nagaland | `wokha` | 0 | 0 | never | 6/6 |
+| Bishnupur | Manipur | `bishnupur` | 0 | 0 | never | 4/6 |
+| Churachandpur | Manipur | `churachandpur` | 0 | 0 | never | 4/6 |
+| Imphal | Manipur | `imphal` | 0 | 0 | never | 5/7 |
+| Kakching | Manipur | `kakching` | 0 | 0 | never | 4/6 |
+| Senapati | Manipur | `senapati` | 0 | 0 | never | 4/6 |
+| Thoubal | Manipur | `thoubal` | 0 | 0 | never | 4/6 |
+| Baghmara | Meghalaya | `baghmara` | 0 | 0 | never | 5/6 |
+| Jowai | Meghalaya | `jowai` | 0 | 0 | never | 5/6 |
+| Nongpoh | Meghalaya | `nongpoh` | 0 | 0 | never | 5/6 |
+| Shillong | Meghalaya | `shillong` | 0 | 0 | never | 6/7 |
+| Tura | Meghalaya | `tura` | 0 | 0 | never | 5/6 |
+| Williamnagar | Meghalaya | `williamnagar` | 0 | 0 | never | 4/6 |
+| Aizawl | Mizoram | `aizawl` | 0 | 0 | never | 4/6 |
+| Champhai | Mizoram | `champhai` | 0 | 0 | never | 4/6 |
+| Kolasib | Mizoram | `kolasib` | 0 | 0 | never | 4/6 |
+| Lunglei | Mizoram | `lunglei` | 0 | 0 | never | 4/6 |
+| Saitual | Mizoram | `saitual` | 0 | 0 | never | 4/6 |
+| Serchhip | Mizoram | `serchhip` | 0 | 0 | never | 4/6 |
+| Chumoukedima | Nagaland | `chumoukedima` | 0 | 0 | never | 4/6 |
+| Dimapur | Nagaland | `dimapur` | 0 | 0 | never | 4/6 |
+| Kohima | Nagaland | `kohima` | 0 | 0 | never | 4/6 |
+| Mokokchung | Nagaland | `mokokchung` | 0 | 0 | never | 4/6 |
+| Tuensang | Nagaland | `tuensang` | 0 | 0 | never | 4/6 |
+| Wokha | Nagaland | `wokha` | 0 | 0 | never | 3/6 |
 | Balasore | Odisha | `balasore` | 0 | 0 | never | 2/4 |
 | Berhampur | Odisha | `berhampur` | 0 | 0 | never | 2/4 |
 | Cuttack | Odisha | `cuttack` | 0 | 0 | never | 2/4 |
@@ -239,12 +239,12 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Ozhukarai | Puducherry | `ozhukarai` | 0 | 0 | never | 4/5 |
 | Puducherry | Puducherry | `pondicherry` | 0 | 0 | 2026-10-23 | 3/5 |
 | Yanam | Puducherry | `yanam` | 0 | 0 | never | 4/5 |
-| Amritsar | Punjab | `amritsar` | 0 | 0 | 2026-11-27 | 5/10 |
-| Bhatinda | Punjab | `bhatinda` | 0 | 0 | never | 4/8 |
-| Hoshiarpur | Punjab | `hoshiarpur` | 0 | 0 | never | 3/7 |
-| Jalandhar | Punjab | `jalandhar` | 0 | 0 | 2026-10-28 | 3/8 |
-| Patiala | Punjab | `patiala` | 0 | 0 | never | 3/8 |
-| Sangrur | Punjab | `sangrur` | 0 | 0 | never | 3/7 |
+| Amritsar | Punjab | `amritsar` | 0 | 0 | 2026-11-27 | 4/10 |
+| Bhatinda | Punjab | `bhatinda` | 0 | 0 | never | 3/8 |
+| Hoshiarpur | Punjab | `hoshiarpur` | 0 | 0 | never | 2/7 |
+| Jalandhar | Punjab | `jalandhar` | 0 | 0 | 2026-10-28 | 2/8 |
+| Patiala | Punjab | `patiala` | 0 | 0 | never | 2/8 |
+| Sangrur | Punjab | `sangrur` | 0 | 0 | never | 2/7 |
 | Ajmer | Rajasthan | `ajmer` | 0 | 0 | never | 4/6 |
 | Alwar | Rajasthan | `alwar` | 0 | 0 | never | 5/7 |
 | Barmer | Rajasthan | `barmer` | 0 | 0 | never | 4/6 |
@@ -262,42 +262,42 @@ Updated 2027-01-02 11:05 UTC after the latest news run.
 | Sri Ganganagar | Rajasthan | `sri_ganganagar` | 0 | 0 | never | 4/6 |
 | Tonk | Rajasthan | `tonk` | 0 | 0 | never | 4/6 |
 | Udaipur | Rajasthan | `udaipur` | 0 | 0 | 2026-11-03 | 4/6 |
-| Gangtok | Sikkim | `gangtok` | 0 | 0 | never | 6/6 |
-| Gyalshing | Sikkim | `gyalshing` | 0 | 0 | never | 6/6 |
-| Mangan | Sikkim | `mangan` | 0 | 0 | never | 6/6 |
-| Namchi | Sikkim | `namchi` | 0 | 0 | never | 6/6 |
-| Rangpo | Sikkim | `rangpo` | 0 | 0 | never | 6/6 |
-| Singtam | Sikkim | `singtam` | 0 | 0 | never | 6/6 |
+| Gangtok | Sikkim | `gangtok` | 0 | 0 | never | 4/6 |
+| Gyalshing | Sikkim | `gyalshing` | 0 | 0 | never | 4/6 |
+| Mangan | Sikkim | `mangan` | 0 | 0 | never | 4/6 |
+| Namchi | Sikkim | `namchi` | 0 | 0 | never | 4/6 |
+| Rangpo | Sikkim | `rangpo` | 0 | 0 | never | 4/6 |
+| Singtam | Sikkim | `singtam` | 0 | 0 | never | 3/6 |
 | Avadi | Tamil Nadu | `avadi` | 0 | 0 | never | 3/5 |
 | Coimbatore | Tamil Nadu | `coimbatore` | 0 | 0 | never | 9/13 |
 | Cuddalore | Tamil Nadu | `cuddalore` | 0 | 0 | never | 4/6 |
 | Dindigul | Tamil Nadu | `dindigul` | 0 | 0 | 2026-11-15 | 3/6 |
-| Erode | Tamil Nadu | `erode` | 0 | 0 | never | 3/6 |
-| Karur | Tamil Nadu | `karur` | 0 | 0 | 2026-11-18 | 3/6 |
+| Erode | Tamil Nadu | `erode` | 0 | 0 | never | 2/6 |
+| Karur | Tamil Nadu | `karur` | 0 | 0 | 2026-11-18 | 2/6 |
 | Madurai | Tamil Nadu | `madurai` | 0 | 0 | 2026-11-22 | 4/7 |
-| Namakkal | Tamil Nadu | `namakkal` | 0 | 0 | never | 3/6 |
-| Pudukkottai | Tamil Nadu | `pudukkottai` | 0 | 0 | never | 3/6 |
+| Namakkal | Tamil Nadu | `namakkal` | 0 | 0 | never | 2/6 |
+| Pudukkottai | Tamil Nadu | `pudukkottai` | 0 | 0 | never | 2/6 |
 | Salem | Tamil Nadu | `salem` | 0 | 0 | never | 3/6 |
-| Tambaram | Tamil Nadu | `tambaram` | 0 | 0 | never | 3/5 |
+| Tambaram | Tamil Nadu | `tambaram` | 0 | 0 | never | 2/5 |
 | Thanjavur | Tamil Nadu | `thanjavur` | 0 | 0 | never | 3/6 |
-| Thoothukudi | Tamil Nadu | `thoothukudi` | 0 | 0 | never | 3/6 |
+| Thoothukudi | Tamil Nadu | `thoothukudi` | 0 | 0 | never | 2/6 |
 | Tiruchirappalli | Tamil Nadu | `tiruchirappalli` | 0 | 0 | 2026-10-14 | 3/5 |
-| Tirunelveli | Tamil Nadu | `tirunelveli` | 0 | 0 | never | 3/5 |
-| Tiruppur | Tamil Nadu | `tiruppur` | 0 | 0 | 2026-11-18 | 2/5 |
-| Tiruvannamalai | Tamil Nadu | `tiruvannamalai` | 0 | 0 | never | 3/6 |
+| Tirunelveli | Tamil Nadu | `tirunelveli` | 0 | 0 | never | 2/5 |
+| Tiruppur | Tamil Nadu | `tiruppur` | 0 | 0 | 2026-11-18 | 1/5 |
+| Tiruvannamalai | Tamil Nadu | `tiruvannamalai` | 0 | 0 | never | 2/6 |
 | Karimnagar | Telangana | `karimnagar` | 0 | 0 | never | 4/12 |
 | Khammam | Telangana | `khammam` | 0 | 0 | never | 4/12 |
-| Mahabubnagar | Telangana | `mahabubnagar` | 0 | 0 | never | 4/12 |
-| Mancherial | Telangana | `mancherial` | 0 | 0 | never | 4/12 |
-| Nalgonda | Telangana | `nalgonda` | 0 | 0 | never | 4/12 |
+| Mahabubnagar | Telangana | `mahabubnagar` | 0 | 0 | never | 3/12 |
+| Mancherial | Telangana | `mancherial` | 0 | 0 | never | 3/12 |
+| Nalgonda | Telangana | `nalgonda` | 0 | 0 | never | 3/12 |
 | Nizamabad | Telangana | `nizamabad` | 0 | 0 | never | 4/12 |
 | Warangal | Telangana | `warangal` | 0 | 0 | never | 4/12 |
-| Agartala | Tripura | `agartala` | 0 | 0 | 2026-10-31 | 2/5 |
-| Ambassa | Tripura | `ambassa` | 0 | 0 | never | 5/5 |
-| Belonia | Tripura | `belonia` | 0 | 0 | never | 5/5 |
-| Dharmanagar | Tripura | `dharmanagar` | 0 | 0 | never | 5/5 |
-| Kailashahar | Tripura | `kailashahar` | 0 | 0 | never | 5/5 |
-| Udaipur Tripura | Tripura | `udaipur_tripura` | 0 | 0 | never | 5/5 |
+| Agartala | Tripura | `agartala` | 0 | 0 | 2026-10-31 | 1/5 |
+| Ambassa | Tripura | `ambassa` | 0 | 0 | never | 3/5 |
+| Belonia | Tripura | `belonia` | 0 | 0 | never | 3/5 |
+| Dharmanagar | Tripura | `dharmanagar` | 0 | 0 | never | 3/5 |
+| Kailashahar | Tripura | `kailashahar` | 0 | 0 | never | 3/5 |
+| Udaipur Tripura | Tripura | `udaipur_tripura` | 0 | 0 | never | 4/5 |
 | Agra | Uttar Pradesh | `agra` | 0 | 0 | 2026-11-18 | 6/8 |
 | Aligarh | Uttar Pradesh | `aligarh` | 0 | 0 | 2026-11-17 | 5/7 |
 | Allahabad | Uttar Pradesh | `allahabad` | 0 | 0 | 2026-11-29 | 4/7 |
