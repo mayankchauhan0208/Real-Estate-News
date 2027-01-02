@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T15:23:38.187Z",
+  "updatedAt": "2027-01-02T15:23:40.852Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25690,7 +25690,7 @@
     },
     {
       "claimId": "18236f29-38c7-4b54-816e-89ea3f6a5e83",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://tamil.oneindia.com/news/chennai/fake-deeds-registered-for-your-assets-what-can-you-do-henry-explains-10-key-points-858297.html",
         "title-city:உங கள ச த த க க ப ல ப பத த ரம பத வ ச ய த வ ட ட ர கள என ன ச ய யல ம ஹ ன ற 10 வ ளக கம|chennai",
@@ -25712,7 +25712,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T15:23:38.187Z",
-      "expiresAt": "2027-01-02T15:38:38.187Z"
+      "expiresAt": "2027-01-02T15:38:38.187Z",
+      "finalizedAt": "2027-01-02T15:23:40.852Z"
     }
   ]
 }
