@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T03:14:52.674Z",
+  "updatedAt": "2027-01-02T05:17:08.937Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25262,6 +25262,30 @@
       "claimedAt": "2027-01-02T03:14:49.711Z",
       "expiresAt": "2027-01-02T03:29:49.711Z",
       "finalizedAt": "2027-01-02T03:14:52.674Z"
+    },
+    {
+      "claimId": "5d8e6ce0-03a6-4195-85c5-40139137eefd",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://realty.economictimes.indiatimes.com/news/industry/karnataka-eases-building-norms-across-bengaluru-region-raises-high-rise-threshold-to-21-metres/137239446",
+        "title-city:karnataka eases building norms across bengaluru region raises high rise threshold to 21 metres|bangalore",
+        "dedupe:711782cb7fc5947ed80f8392410c5c413742a32894c9584d828e1cddf635f69f",
+        "dedupe:38feceb5d15dd07ee6843181c2deb721abefaff89d3291f77718bfd180cada25",
+        "dedupe:0b6f43e0419aea2aa3a02888e4c0a1ec6b50e82f2e8fb5a337ec54a4fd3bd5f2",
+        "dedupe:8f306bb7ca69bc213d3bf71a251d35b5dfb0675331cd73371567b3a9f272c16f",
+        "dedupe:0b9fc024c1810254da172bb142e9cc49f602d47a860960e909c0790f35a21368"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T05:17:08.937Z",
+      "expiresAt": "2027-01-02T05:32:08.937Z"
     }
   ]
 }
