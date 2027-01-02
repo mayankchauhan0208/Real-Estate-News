@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:11:37.800Z",
+  "generatedAt": "2027-01-02T16:16:40.915Z",
   "settings": {
     "automationEnabled": true,
     "apiPushEnabled": true,
@@ -28413,8 +28413,8 @@
   ],
   "reports": [
     {
-      "name": "news-progress-2720.json",
-      "generatedAt": "2027-01-02T16:11:33.801Z",
+      "name": "news-progress-3002.json",
+      "generatedAt": "2027-01-02T16:16:39.015Z",
       "mode": "live",
       "dryRun": false,
       "sourceCount": 0,

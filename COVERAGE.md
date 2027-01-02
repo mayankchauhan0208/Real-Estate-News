@@ -1,13 +1,13 @@
 # City coverage
 
-Updated 2027-01-02 16:11 UTC after the latest news run.
+Updated 2027-01-02 16:16 UTC after the latest news run.
 316 cities are live; 54 had at least one story in the last 30 days and 262 had none.
 "Sources" counts the admin-panel sources assigned to each city that returned items in their latest check, out of all assigned.
 
 | City | State | Code | Stories, 7 days | Stories, 30 days | Last story | Sources working |
 |---|---|---|---|---|---|---|
 | Greater Noida | Uttar Pradesh | `noida` | 11 | 40 | 2027-01-02 | 0/102 |
-| Mumbai | Maharashtra | `mumbai` | 7 | 30 | 2027-01-02 | 0/58 |
+| Mumbai | Maharashtra | `mumbai` | 6 | 30 | 2027-01-02 | 0/58 |
 | Bengaluru | Karnataka | `bangalore` | 11 | 28 | 2027-01-02 | 0/42 |
 | Gurgaon | Haryana | `gurugram` | 6 | 22 | 2026-12-31 | 0/54 |
 | New Delhi | Delhi | `new_delhi` | 8 | 21 | 2027-01-02 | 0/32 |
