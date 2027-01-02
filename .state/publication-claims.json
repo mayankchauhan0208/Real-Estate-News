@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T13:19:04.919Z",
+  "updatedAt": "2027-01-02T13:19:15.340Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25660,6 +25660,32 @@
       "claimedAt": "2027-01-02T13:19:02.245Z",
       "expiresAt": "2027-01-02T13:34:02.245Z",
       "finalizedAt": "2027-01-02T13:19:04.919Z"
+    },
+    {
+      "claimId": "fcf8c90f-8193-4043-aece-10e1e98c3768",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://millenniumpost.in/delhi/more-land-to-be-bought-for-farmers-plots-689240",
+        "title-city:more land to be bought for farmers plots|noida",
+        "dedupe:b0788c89d318a5559470fcb75b7358333396de4db3cb6b1c8d1b92f7601cfb5b",
+        "dedupe:b4c5ae4aabd2fcd58eb9fe154cd3a58328ebf57b54698a5c39940a0bf76929d9",
+        "dedupe:a87f845ae493ea3028fddedec545913b6d4c5959954edc35b45f066f5b2d85c1",
+        "dedupe:432cbb649fb0ee5af809ca9e77592ecd052dddd3700360dd10656ee099caf292",
+        "dedupe:f2f88e277b23ffb6a904f442c82b8925c8c81be7bef41017e4444408e3a28944",
+        "dedupe:892385fa22a8789af8027d667da44a9e4cea697bf1b5b394aeba8aefb97f997a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "displayTitle": "More land to be bought for farmers’ plots",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T13:19:15.340Z",
+      "expiresAt": "2027-01-02T13:34:15.340Z"
     }
   ]
 }
