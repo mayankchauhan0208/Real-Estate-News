@@ -1,37 +1,38 @@
 # City coverage
 
-Updated 2027-01-02 14:23 UTC after the latest news run.
+Updated 2027-01-02 15:24 UTC after the latest news run.
 316 cities are live; 54 had at least one story in the last 30 days and 262 had none.
 "Sources" counts the admin-panel sources assigned to each city that returned items in their latest check, out of all assigned.
 
 | City | State | Code | Stories, 7 days | Stories, 30 days | Last story | Sources working |
 |---|---|---|---|---|---|---|
-| Greater Noida | Uttar Pradesh | `noida` | 11 | 40 | 2027-01-02 | 76/102 |
+| Greater Noida | Uttar Pradesh | `noida` | 11 | 40 | 2027-01-02 | 78/102 |
 | Mumbai | Maharashtra | `mumbai` | 7 | 30 | 2027-01-02 | 39/58 |
-| Bengaluru | Karnataka | `bangalore` | 11 | 29 | 2027-01-02 | 33/42 |
-| Gurgaon | Haryana | `gurugram` | 6 | 22 | 2026-12-31 | 35/54 |
-| New Delhi | Delhi | `new_delhi` | 8 | 21 | 2027-01-02 | 22/32 |
+| Bengaluru | Karnataka | `bangalore` | 11 | 28 | 2027-01-02 | 33/42 |
+| Gurgaon | Haryana | `gurugram` | 6 | 22 | 2026-12-31 | 37/54 |
+| New Delhi | Delhi | `new_delhi` | 8 | 21 | 2027-01-02 | 24/32 |
 | Hyderabad | Telangana | `hyderabad` | 4 | 19 | 2027-01-02 | 22/38 |
 | Pune | Maharashtra | `pune` | 1 | 9 | 2026-12-29 | 35/43 |
+| Chennai | Tamil Nadu | `chennai` | 2 | 8 | 2027-01-02 | 25/35 |
 | Chandigarh | Chandigarh | `chandigarh` | 3 | 7 | 2027-01-02 | 6/9 |
-| Chennai | Tamil Nadu | `chennai` | 1 | 7 | 2026-12-31 | 25/35 |
 | Ghaziabad | Uttar Pradesh | `ghaziabad` | 1 | 7 | 2026-12-31 | 9/12 |
 | Kolkata | West Bengal | `kolkata` | 2 | 6 | 2026-12-29 | 11/17 |
-| Faridabad | Haryana | `faridabad` | 1 | 4 | 2026-12-28 | 37/53 |
+| Faridabad | Haryana | `faridabad` | 1 | 4 | 2026-12-28 | 39/53 |
 | Thrissur | Kerala | `thrissur` | 1 | 4 | 2026-12-28 | 4/8 |
 | Thane | Maharashtra | `thane` | 0 | 4 | 2026-12-25 | 6/6 |
 | Lucknow | Uttar Pradesh | `lucknow` | 3 | 4 | 2027-01-02 | 12/14 |
 | Gujarat | Gujarat | `gujarat` | 0 | 3 | 2026-12-26 | 4/11 |
 | Mysuru | Karnataka | `mysore` | 0 | 3 | 2026-12-20 | 4/6 |
 | Navi Mumbai | Maharashtra | `navi_mumbai` | 1 | 3 | 2027-01-01 | 7/14 |
-| Bhubaneswar | Odisha | `bhubaneswar` | 1 | 3 | 2027-01-01 | 3/10 |
+| Bhubaneswar | Odisha | `bhubaneswar` | 1 | 3 | 2027-01-01 | 7/10 |
 | Puri | Odisha | `puri` | 0 | 3 | 2026-12-20 | 2/5 |
 | Ludhiana | Punjab | `ludhiana` | 0 | 3 | 2026-12-26 | 4/10 |
 | Visakhapatnam | Andhra Pradesh | `visakhapatnam` | 0 | 2 | 2026-12-24 | 7/10 |
 | Patna | Bihar | `patna` | 0 | 2 | 2026-12-20 | 7/10 |
 | Ahmedabad | Gujarat | `ahmedabad` | 1 | 2 | 2027-01-02 | 11/16 |
+| Sonipat | Haryana | `sonipat` | 1 | 2 | 2027-01-02 | 5/7 |
 | Shimla | Himachal Pradesh | `shimla` | 1 | 2 | 2026-12-29 | 2/5 |
-| Kochi | Kerala | `kochi` | 1 | 2 | 2027-01-02 | 9/18 |
+| Kochi | Kerala | `kochi` | 1 | 2 | 2027-01-02 | 10/18 |
 | Nagpur | Maharashtra | `nagpur` | 0 | 2 | 2026-12-23 | 6/11 |
 | Nashik | Maharashtra | `nashik` | 1 | 2 | 2027-01-01 | 5/9 |
 | Jaipur | Rajasthan | `jaipur` | 0 | 2 | 2026-12-23 | 6/13 |
@@ -46,7 +47,6 @@ Updated 2027-01-02 14:23 UTC after the latest news run.
 | Gandhinagar | Gujarat | `gandhinagar` | 0 | 1 | 2026-12-04 | 8/11 |
 | Vadodara | Gujarat | `vadodara` | 0 | 1 | 2026-12-21 | 4/8 |
 | Kurukshetra | Haryana | `kurukshetra` | 1 | 1 | 2027-01-02 | 4/6 |
-| Sonipat | Haryana | `sonipat` | 0 | 1 | 2026-12-21 | 5/7 |
 | Udupi | Karnataka | `udupi` | 0 | 1 | 2026-12-11 | 2/4 |
 | Kozhikode | Kerala | `calicut` | 0 | 1 | 2026-12-22 | 3/7 |
 | Bhopal | Madhya Pradesh | `bhopal` | 0 | 1 | 2026-12-09 | 6/9 |
@@ -109,7 +109,7 @@ Updated 2027-01-02 14:23 UTC after the latest news run.
 | Raipur | Chhattisgarh | `raipur` | 0 | 0 | 2026-10-27 | 5/8 |
 | Rajnandgaon | Chhattisgarh | `rajnandgaon` | 0 | 0 | never | 4/6 |
 | Silvassa | Dadra and Nagar Haveli and Daman and Diu | `silvassa` | 0 | 0 | never | 3/5 |
-| Delhi NCR | Delhi | `delhi_ncr` | 0 | 0 | never | 26/37 |
+| Delhi NCR | Delhi | `delhi_ncr` | 0 | 0 | never | 28/37 |
 | Goa Panaji | Goa | `panaji` | 0 | 0 | never | 2/4 |
 | Banaskantha | Gujarat | `banaskantha` | 0 | 0 | never | 2/5 |
 | Bardoli | Gujarat | `bardoli` | 0 | 0 | never | 2/5 |
