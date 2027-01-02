@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T09:59:41.848Z",
+  "updatedAt": "2027-01-02T09:59:44.397Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25531,7 +25531,7 @@
     },
     {
       "claimId": "52a2e9a2-20ec-4378-b94a-b7082d341270",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://vijaykarnataka.com/real-estate/it-employees-homebuying-interest-changing-priorities-karnataka/articleshow/137139103.cms",
         "title-city:ಐಟ ಉದ ಯ ಗ ಗಳ ಮನ ಖರ ದ ಆಸಕ ತ ಬದಲ ಗ ತ ತ ರ ವ ಬಜ ಟ ಆದ ಯತ ಮತ ತ ವಸತ ಆಯ ಕ ಗಳ|bangalore",
@@ -25553,7 +25553,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T09:59:41.848Z",
-      "expiresAt": "2027-01-02T10:14:41.848Z"
+      "expiresAt": "2027-01-02T10:14:41.848Z",
+      "finalizedAt": "2027-01-02T09:59:44.397Z"
     }
   ]
 }
