@@ -1,6 +1,6 @@
 # City coverage
 
-Updated 2027-01-02 16:16 UTC after the latest news run.
+Updated 2027-01-02 16:22 UTC after the latest news run.
 316 cities are live; 54 had at least one story in the last 30 days and 262 had none.
 "Sources" counts the admin-panel sources assigned to each city that returned items in their latest check, out of all assigned.
 
