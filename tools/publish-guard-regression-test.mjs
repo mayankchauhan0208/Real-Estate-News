@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { toAppCityCode, fromAppCityCode } from "../src/app-city-codes.js";
 import { publishGuardReason } from "../src/publish-guard.js";
-import { isNewsSearchFeedUrl, unwrapNewsSearchLink } from "../src/index.js";
+import { isNativeLanguageForCity, isNewsSearchFeedUrl, unwrapNewsSearchLink } from "../src/index.js";
 const a=(c,t,l="")=>toAppCityCode({cityCode:c,title:t,newsLink:l});
 const checks=[
  [a("bangalore","x"),"bengaluru"],[a("delhi","x"),"delhi_city"],[a("gurugram","x"),"gurugram"],[a("noida","Greater Noida authority approves 5 housing schemes"),"greater_noida"],
@@ -26,6 +26,14 @@ const checks=[
   [publishGuardReason({title:"Sukhu launches cashless health cover for 10 lakh families"}), "headline is not about real estate"],
   [publishGuardReason({title:"CPM submits docus in AKG Centre land row"}), "negative headline"],
   [publishGuardReason({title:"New row houses launched in Sector 85"}), ""],
+  [publishGuardReason({title:"लखनऊ में 2092 आवासीय प्लॉट के लिए जल्द होगा रजिस्ट्रेशन"}), ""],
+  [publishGuardReason({title:"Special TET answer key: विशेष शिक्षक पात्रता परीक्षा की उत्तरकुंजी जारी"}), "headline is not about real estate"],
+  [publishGuardReason({title:"नोएडा में अवैध निर्माण पर चला बुलडोजर"}), "negative headline"],
+  [isNativeLanguageForCity({cityCode:"lucknow",title:"लखनऊ में नई आवासीय योजना शुरू"}), true],
+  [isNativeLanguageForCity({cityCode:"chennai",title:"लखनऊ में नई आवासीय योजना शुरू"}), false],
+  [isNativeLanguageForCity({cityCode:"chennai",title:"சென்னையில் புதிய குடியிருப்பு திட்டம்"}), true],
+  [isNativeLanguageForCity({cityCode:"bangalore",title:"ಬೆಂಗಳೂರು ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಹೊಸ ಯೋಜನೆ"}), true],
+  [isNativeLanguageForCity({cityCode:"mumbai",title:"Mumbai gets new housing project"}), false],
 ];
 checks.forEach(([got, want], i) => assert.equal(got, want, `case ${i}`));
 console.log(`Publish guard and app city code regression passed: ${checks.length} cases.`);

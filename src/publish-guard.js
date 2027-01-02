@@ -30,6 +30,11 @@ const NEGATIVE = /\b(fall|falls|fell|drops? (by |\d)|dropped \d|decline|declines
 // ...unless the headline itself says the problem is over.
 const NEGATIVE_UNDONE = /\b(lift(s|ed)?|eas(es|ed)|revok\w*|resum\w*|reviv\w*|restart\w*|cleared|relief|regulari[sz]\w*|fall in (interest|home loan) rates?)\b/i;
 
+// The same checks for Hindi and Marathi headlines (Devanagari), so regional
+// stories published for their own area meet the same bar as English ones.
+const REGIONAL_OFF_TOPIC = /(परीक्षा|आंसर की|उत्तरकुंजी|भर्ती|रिजल्ट|वीआईपी नंबर|चुनाव|मतदान|अस्पताल|मौसम|बारिश|शीतलहर|हादसा|दुर्घटना|हत्या|मर्डर|क्रिकेट|फिल्म|राशिफल|ज्योतिष|मगरमच्छ|पेंशनर|लाइफ सर्टिफिकेट)/;
+const REGIONAL_NEGATIVE = /(धोखाधड़ी|ठगी|फर्जीवाड़ा|घोटाला|अवैध|अनधिकृत|फसवणूक|सील किया|सील|बुलडोजर|ध्वस्त|तोड़फोड़|अतिक्रमण|कब्जा|धरना|विरोध प्रदर्शन|गिरफ्तार|छापा|जुर्माना|फटकार)/;
+
 const MENU_PAGE = /\b(archives?|category|tag|latest news|all news)\s*$|^(leadership updates|media coverage|news ?room|blogs?)\b/i;
 
 const DEVANAGARI = /[\u0900-\u097F]/;
@@ -43,6 +48,8 @@ export function publishGuardReason(article, { backfill = false, blockHindi = fal
   for (const rule of AD_OR_GUIDE) if (rule.test(title)) return "advert, listing or buying guide";
   for (const rule of OFF_TOPIC) if (rule.test(title)) return "headline is not about real estate";
   if (NEGATIVE.test(title) && !NEGATIVE_UNDONE.test(title)) return "negative headline";
+  if (REGIONAL_OFF_TOPIC.test(title)) return "headline is not about real estate";
+  if (REGIONAL_NEGATIVE.test(title)) return "negative headline";
 
   if (!backfill && maxAgeDays > 0) {
     const published = Date.parse(article?.publishedAt || "");

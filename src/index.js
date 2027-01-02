@@ -3784,6 +3784,26 @@ function normalizeArticleUrlForDedupe(rawUrl = "") {
   }
 }
 
+// Scripts people read in each state or UT. Devanagari covers Hindi and Marathi.
+const stateScripts = {
+  "Uttar Pradesh": ["Devanagari"], "Madhya Pradesh": ["Devanagari"], "Rajasthan": ["Devanagari"],
+  "Haryana": ["Devanagari"], "Bihar": ["Devanagari"], "Jharkhand": ["Devanagari"], "Chhattisgarh": ["Devanagari"],
+  "Uttarakhand": ["Devanagari"], "Himachal Pradesh": ["Devanagari"], "Delhi": ["Devanagari"],
+  "Chandigarh": ["Devanagari", "Gurmukhi"], "Punjab": ["Gurmukhi", "Devanagari"],
+  "Jammu and Kashmir": ["Devanagari"], "Maharashtra": ["Devanagari"], "Goa": ["Devanagari"],
+  "Gujarat": ["Gujarati"], "Dadra and Nagar Haveli and Daman and Diu": ["Gujarati"],
+  "Tamil Nadu": ["Tamil"], "Puducherry": ["Tamil"], "Karnataka": ["Kannada"],
+  "Andhra Pradesh": ["Telugu"], "Telangana": ["Telugu"], "Kerala": ["Malayalam"], "Lakshadweep": ["Malayalam"],
+  "West Bengal": ["Bengali"], "Tripura": ["Bengali"], "Assam": ["Bengali"], "Odisha": ["Odia"]
+};
+const cityStateByCode = new Map(workbookCityRules.map((rule) => [rule.code, rule.state]));
+
+function isNativeLanguageForCity(article = {}) {
+  const { language, script } = detectArticleLanguage(article);
+  if (!language || language === "en" || language === "not-captured") return false;
+  return (stateScripts[cityStateByCode.get(article.cityCode)] || []).includes(script);
+}
+
 function detectArticleLanguage(article = {}) {
   const text = `${article.title || ""} ${article.description || ""} ${article.articleText || ""}`.normalize("NFKC");
   const scripts = [
@@ -7904,8 +7924,12 @@ function computeRejectionReasons(article, sentIds) {
     reasons.push("filter 18: source mode OFF");
   }
 
-  // Review-mode regional sources require an explicit editorial decision.
-  if (article.sourceMode === "ACTIVE_FOR_REVIEW" && !trustedRegionalHosts.has(articleHost(article.newsLink))) {
+  // Review-mode regional sources require an explicit editorial decision,
+  // except a story in the language of its own city's region (Hindi for a
+  // Hindi-belt city, Marathi for Maharashtra, Tamil for Tamil Nadu...), which
+  // the owner has approved for automatic publishing.
+  if (article.sourceMode === "ACTIVE_FOR_REVIEW" && !trustedRegionalHosts.has(articleHost(article.newsLink)) &&
+      !isNativeLanguageForCity(article)) {
     reasons.push("review: source requires editorial approval");
   }
 
@@ -12238,6 +12262,7 @@ export {
   articleDedupeIds,
   normalizeArticleUrlForDedupe,
   detectArticleLanguage,
+  isNativeLanguageForCity,
   isAllowedSource,
   isNegativeNews,
   classifyOfficialReraEvent,
