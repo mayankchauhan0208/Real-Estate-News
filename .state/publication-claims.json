@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T12:09:36.529Z",
+  "updatedAt": "2027-01-02T13:19:02.245Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25636,6 +25636,29 @@
       "claimedAt": "2027-01-02T12:09:34.150Z",
       "expiresAt": "2027-01-02T12:24:34.150Z",
       "finalizedAt": "2027-01-02T12:09:36.529Z"
+    },
+    {
+      "claimId": "a0cfd12d-d673-423e-9609-e037426b62d3",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://indianexpress.com/article/cities/ahmedabad/gift-connect-launched-31-gsrtc-buses-across-nine-routes-294-daily-trips-11030488",
+        "title-city:gift connect launched 31 gsrtc buses across nine routes 294 daily trips|ahmedabad",
+        "dedupe:02f7989576ccd0df590c6f3d808100823761207769eb5764c0f1337eaffb6371",
+        "dedupe:3dcdcca3af947ffb55442ed0553eb8ee5df6d949e83944a3a8bd8589e6e8a78b",
+        "dedupe:6d6f46a9f171084b08af9ecf312586ca6999b61f0d37a9da1a7ad853d3d09fc2"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "ahmedabad",
+      "displayTitle": "GIFT Connect launched: 31 GSRTC buses across nine routes, 294 daily trips",
+      "canonicalEventCity": "ahmedabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "ahmedabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T13:19:02.245Z",
+      "expiresAt": "2027-01-02T13:34:02.245Z"
     }
   ]
 }
