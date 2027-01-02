@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:54:55.023Z",
+  "updatedAt": "2027-01-02T08:55:04.117Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25420,6 +25420,32 @@
       "claimedAt": "2027-01-02T08:54:52.644Z",
       "expiresAt": "2027-01-02T09:09:52.644Z",
       "finalizedAt": "2027-01-02T08:54:55.023Z"
+    },
+    {
+      "claimId": "4227dc92-2df3-4a0c-b7ad-b20fb3f93988",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://urbanacres.in/chandigarhs-2027-infrastruct-ua437be17fbe6e11b0",
+        "title-city:chandigarh s 2027 infrastructure push faces an execution test|chandigarh",
+        "dedupe:cca96df8fb5e0f372756232c1786f8abb84effc5ba878d5bc3f9208c5d9057ae",
+        "dedupe:b5886f8d8c3a05863659cb021829d44abb952bf32892aeabc5a7cc70f5c973b2",
+        "dedupe:8d007d32d517700bee711511e49f918c9c6d4e1b4399adc80c6b339e88d9072e",
+        "dedupe:ac9dabad77854453ef70850d71fa488d1314ca6fabf4bd2a7af50993c45dc70b",
+        "dedupe:db856d013be082681e548939959969da708b1404d77655876bea3b8bfbc70cc5",
+        "dedupe:4f0b40670d317f7403032f80716b1fca9b34d358d1817db891a0b279cd33838a"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chandigarh",
+      "displayTitle": "Chandigarh’s 2027 infrastructure push faces an execution test",
+      "canonicalEventCity": "chandigarh",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chandigarh"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T08:55:04.117Z",
+      "expiresAt": "2027-01-02T09:10:04.117Z"
     }
   ]
 }
