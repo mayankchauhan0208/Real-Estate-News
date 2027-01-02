@@ -7,7 +7,7 @@
 const OFF_TOPIC = [
   /\bastrolog\w*|\bhoroscope|\bpandit\b|\bvastu tips?\b/i,
   /\bpersonal loans?\b|\bcredit cards?\b|\bgold loans?\b|\bmutual funds?\b|\bsensex\b|\bnifty\b|\bshare price\b|\bstocks? to (buy|watch)\b/i,
-  /\b(sp|bjp|congress|aap|bsp|tmc|dmk|jdu|rjd|shiv sena|ncp) (chief|leader|mla|mp|workers?)\b|\bassembly polls?\b|\belection (result|campaign)\b|\bstatewide stir\b|\bssr\b/i,
+  /\b(sp|bjp|congress|aap|bsp|tmc|dmk|jdu|rjd|shiv sena|ncp|cpm|cpi\(?m?\)?|udf|ldf) (chief|leader|mla|mp|workers?)\b|\bassembly polls?\b|\belection (result|campaign)\b|\bstatewide stir\b|\bssr\b/i,
   /\bopens? (its )?(first|new|flagship|exclusive)( \w+)? (store|showroom|outlet|boutique|restaurant|cafe)\b/i,
   /\bspicejet\b|\bindigo (airlines?|flights?)\b|\bairfares?\b|\bflight (delays?|cancell\w*)\b/i,
   /\bai (startup|adoption|consulting|platform)\b|\bagentic ai\b|\bsaas\b/i,
@@ -26,7 +26,7 @@ const AD_OR_GUIDE = [
 ];
 
 // Headlines that tell readers something went wrong or got worse.
-const NEGATIVE = /\b(fall|falls|fell|drops? (by |\d)|dropped \d|decline|declines|declined|dip|dips|slump|slumps|plunge|plunges|cools?|cooling|slowdown|slows|slowing|weakens?|under pressure|crisis|poor (living )?conditions|struggles?|stalled|scrapped|shelved|halted|bans?|banned|sealed|sealing|demolition|demolish\w*|razed|illegal|encroach\w*|collapse\w*|protest\w*|stir|fraud|scam|cheat\w*|arrest\w*|raids?|penalty|fined|remains a work in progress|still awaits)\b/i;
+const NEGATIVE = /\b(fall|falls|fell|drops? (by |\d)|dropped \d|decline|declines|declined|dip|dips|slump|slumps|plunge|plunges|cools?|cooling|slowdown|slows|slowing|weakens?|under pressure|crisis|poor (living )?conditions|struggles?|stalled|scrapped|shelved|halted|bans?|banned|sealed|sealing|demolition|demolish\w*|razed|illegal|encroach\w*|collapse\w*|protest\w*|stir|fraud|scam|cheat\w*|arrest\w*|raids?|penalty|fined|remains a work in progress|still awaits|(land|property) row|dispute|controvers\w*)\b/i;
 // ...unless the headline itself says the problem is over.
 const NEGATIVE_UNDONE = /\b(lift(s|ed)?|eas(es|ed)|revok\w*|resum\w*|reviv\w*|restart\w*|cleared|relief|regulari[sz]\w*|fall in (interest|home loan) rates?)\b/i;
 
