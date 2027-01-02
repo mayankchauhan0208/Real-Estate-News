@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:54:52.644Z",
+  "updatedAt": "2027-01-02T08:54:55.023Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25396,7 +25396,7 @@
     },
     {
       "claimId": "0422cc6b-245a-4f85-8064-27b974449ea5",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://vijaykarnataka.com/real-estate/bengaluru-real-estate-new-growth-hubs-emerging-areas-and-investment-opportunities/articleshow/137198759.cms",
         "title-city:ಬ ಗಳ ರ ರ ಯಲ ಎಸ ಟ ಟ ಬ ಳವಣ ಗ ಯ ಹ ಸ ಶಕ ತ ಕ ದ ರಗಳ ಹ ಸ ಪ ರದ ಶಗಳ ಹ ಸ ಹ ಡ ಕ ಗಳ ಹ ಸ ಸ ಧ ಯತ ಗಳ|bangalore",
@@ -25418,7 +25418,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T08:54:52.644Z",
-      "expiresAt": "2027-01-02T09:09:52.644Z"
+      "expiresAt": "2027-01-02T09:09:52.644Z",
+      "finalizedAt": "2027-01-02T08:54:55.023Z"
     }
   ]
 }
