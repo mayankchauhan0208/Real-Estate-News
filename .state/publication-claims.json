@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T11:05:28.729Z",
+  "updatedAt": "2027-01-02T11:05:31.105Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25558,7 +25558,7 @@
     },
     {
       "claimId": "3ddf91f0-5a0e-43f9-8855-0b8719b84040",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://urbanacres.in/mmr-housing-launches-rise-21-ua12380fb276f82daa",
         "title-city:mmr housing launches rise 21 as india supply hits record|mumbai",
@@ -25580,7 +25580,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T11:05:28.729Z",
-      "expiresAt": "2027-01-02T11:20:28.729Z"
+      "expiresAt": "2027-01-02T11:20:28.729Z",
+      "finalizedAt": "2027-01-02T11:05:31.105Z"
     }
   ]
 }
