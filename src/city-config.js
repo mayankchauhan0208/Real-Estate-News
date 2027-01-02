@@ -3153,7 +3153,6 @@ export const citySourceRules = [
     "urls": [
       "https://www.hindustantimes.com/topic/jammu/news",
       "https://www.dailyexcelsior.com/feed/",
-      "https://kashmirobserver.net/feed/",
       "https://www.greaterkashmir.com/",
       "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
     ]
@@ -3163,7 +3162,6 @@ export const citySourceRules = [
     "urls": [
       "https://www.hindustantimes.com/topic/srinagar/news",
       "https://www.dailyexcelsior.com/feed/",
-      "https://kashmirobserver.net/feed/",
       "https://www.greaterkashmir.com/",
       "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
     ]
@@ -3172,7 +3170,6 @@ export const citySourceRules = [
     "code": "anantnag",
     "urls": [
       "https://www.dailyexcelsior.com/feed/",
-      "https://kashmirobserver.net/feed/",
       "https://www.greaterkashmir.com/",
       "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
     ]
@@ -3181,7 +3178,6 @@ export const citySourceRules = [
     "code": "baramulla",
     "urls": [
       "https://www.dailyexcelsior.com/feed/",
-      "https://kashmirobserver.net/feed/",
       "https://www.greaterkashmir.com/",
       "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
     ]
@@ -3190,7 +3186,6 @@ export const citySourceRules = [
     "code": "kathua",
     "urls": [
       "https://www.dailyexcelsior.com/feed/",
-      "https://kashmirobserver.net/feed/",
       "https://www.greaterkashmir.com/",
       "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
     ]
@@ -3199,7 +3194,6 @@ export const citySourceRules = [
     "code": "udhampur",
     "urls": [
       "https://www.dailyexcelsior.com/feed/",
-      "https://kashmirobserver.net/feed/",
       "https://www.greaterkashmir.com/",
       "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
     ]
@@ -3207,8 +3201,6 @@ export const citySourceRules = [
   {
     "code": "leh",
     "urls": [
-      "https://ladakh.gov.in/category/news/",
-      "https://ladakh.gov.in/category/press-release/",
       "https://www.hindustantimes.com/topic/ladakh/news",
       "https://www.dailyexcelsior.com/feed/"
     ]
@@ -3216,8 +3208,6 @@ export const citySourceRules = [
   {
     "code": "kargil",
     "urls": [
-      "https://ladakh.gov.in/category/news/",
-      "https://ladakh.gov.in/category/press-release/",
       "https://www.hindustantimes.com/topic/ladakh/news",
       "https://www.dailyexcelsior.com/feed/"
     ]
@@ -3225,8 +3215,6 @@ export const citySourceRules = [
   {
     "code": "drass",
     "urls": [
-      "https://ladakh.gov.in/category/news/",
-      "https://ladakh.gov.in/category/press-release/",
       "https://www.hindustantimes.com/topic/ladakh/news",
       "https://www.dailyexcelsior.com/feed/"
     ]
@@ -3234,8 +3222,6 @@ export const citySourceRules = [
   {
     "code": "nyoma",
     "urls": [
-      "https://ladakh.gov.in/category/news/",
-      "https://ladakh.gov.in/category/press-release/",
       "https://www.hindustantimes.com/topic/ladakh/news",
       "https://www.dailyexcelsior.com/feed/"
     ]
@@ -3243,8 +3229,6 @@ export const citySourceRules = [
   {
     "code": "padum",
     "urls": [
-      "https://ladakh.gov.in/category/news/",
-      "https://ladakh.gov.in/category/press-release/",
       "https://www.hindustantimes.com/topic/ladakh/news",
       "https://www.dailyexcelsior.com/feed/"
     ]
@@ -3252,8 +3236,6 @@ export const citySourceRules = [
   {
     "code": "sankoo",
     "urls": [
-      "https://ladakh.gov.in/category/news/",
-      "https://ladakh.gov.in/category/press-release/",
       "https://www.hindustantimes.com/topic/ladakh/news",
       "https://www.dailyexcelsior.com/feed/"
     ]
@@ -3261,7 +3243,6 @@ export const citySourceRules = [
   {
     "code": "ambassa",
     "urls": [
-      "https://tripuranet.com/news/Tripura-1.html",
       "https://ukhrultimes.com/tripura",
       "https://indiatodayne.in/tripura",
       "https://eastmojo.com/tripura-news/"
@@ -3270,7 +3251,6 @@ export const citySourceRules = [
   {
     "code": "belonia",
     "urls": [
-      "https://tripuranet.com/news/Tripura-1.html",
       "https://ukhrultimes.com/tripura",
       "https://indiatodayne.in/tripura",
       "https://eastmojo.com/tripura-news/"
@@ -3279,7 +3259,6 @@ export const citySourceRules = [
   {
     "code": "dharmanagar",
     "urls": [
-      "https://tripuranet.com/news/Tripura-1.html",
       "https://ukhrultimes.com/tripura",
       "https://indiatodayne.in/tripura",
       "https://eastmojo.com/tripura-news/"
@@ -3288,7 +3267,6 @@ export const citySourceRules = [
   {
     "code": "kailashahar",
     "urls": [
-      "https://tripuranet.com/news/Tripura-1.html",
       "https://ukhrultimes.com/tripura",
       "https://indiatodayne.in/tripura",
       "https://eastmojo.com/tripura-news/"
@@ -3297,7 +3275,6 @@ export const citySourceRules = [
   {
     "code": "udaipur_tripura",
     "urls": [
-      "https://tripuranet.com/news/Tripura-1.html",
       "https://ukhrultimes.com/tripura",
       "https://indiatodayne.in/tripura",
       "https://eastmojo.com/tripura-news/"
@@ -3700,40 +3677,35 @@ export const citySourceRules = [
     "code": "diglipur",
     "urls": [
       "https://andamansheekha.com/",
-      "https://nicobartimes.com/",
-      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+      "https://nicobartimes.com/"
     ]
   },
   {
     "code": "hut_bay",
     "urls": [
       "https://andamansheekha.com/",
-      "https://nicobartimes.com/",
-      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+      "https://nicobartimes.com/"
     ]
   },
   {
     "code": "mayabunder",
     "urls": [
       "https://andamansheekha.com/",
-      "https://nicobartimes.com/",
-      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+      "https://nicobartimes.com/"
     ]
   },
   {
     "code": "rangat",
     "urls": [
       "https://andamansheekha.com/",
-      "https://nicobartimes.com/",
-      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+      "https://nicobartimes.com/"
     ]
   },
   {
     "code": "sri_vijaya_puram",
     "urls": [
       "https://andamansheekha.com/",
-      "https://nicobartimes.com/",
-      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+      "https://nicobartimes.com/"
     ]
   }
 ];
