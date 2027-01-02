@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { toAppCityCode, fromAppCityCode } from "../src/app-city-codes.js";
 import { publishGuardReason } from "../src/publish-guard.js";
+import { isNewsSearchFeedUrl, unwrapNewsSearchLink } from "../src/index.js";
 const a=(c,t,l="")=>toAppCityCode({cityCode:c,title:t,newsLink:l});
 const checks=[
  [a("bangalore","x"),"bengaluru"],[a("delhi","x"),"delhi_city"],[a("gurugram","x"),"gurugram"],[a("noida","Greater Noida authority approves 5 housing schemes"),"greater_noida"],
@@ -18,6 +19,10 @@ const checks=[
  [publishGuardReason({title:"नोएडा में नई आवासीय योजना"}),""],
  [publishGuardReason({title:"नोएडा में नई आवासीय योजना"},{blockHindi:true}),"Hindi/Devanagari headline (admin setting blocks Hindi)"],
  [publishGuardReason({title:"Airport expansion boosts Jewar land prices"}),""],
+  [unwrapNewsSearchLink("http://www.bing.com/news/apiclick.aspx?ref=FexRss&url=https%3a%2f%2fwww.hindustantimes.com%2fcities%2fgurugram-news%2fabc.html&c=1"), "https://www.hindustantimes.com/cities/gurugram-news/abc.html"],
+  [unwrapNewsSearchLink("https://www.hindustantimes.com/a.html"), "https://www.hindustantimes.com/a.html"],
+  [isNewsSearchFeedUrl("https://www.bing.com/news/search?q=noida&format=rss"), true],
+  [isNewsSearchFeedUrl("https://realty.economictimes.indiatimes.com/rss/topstories"), false],
 ];
 checks.forEach(([got, want], i) => assert.equal(got, want, `case ${i}`));
 console.log(`Publish guard and app city code regression passed: ${checks.length} cases.`);

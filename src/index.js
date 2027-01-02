@@ -8235,6 +8235,30 @@ async function reconcileRemoteSentIds() {
   return { enabled: true, fetched: ids.size, pages, ids };
 }
 
+// News-search feeds (Bing News RSS) list stories from any publisher for a
+// city query; their item links go through a click-tracking redirect.
+function isNewsSearchFeedUrl(sourceUrl = "") {
+  try {
+    const url = new URL(sourceUrl);
+    return /(^|\.)bing\.com$/i.test(url.hostname) && url.pathname.startsWith("/news/search");
+  } catch {
+    return false;
+  }
+}
+
+function unwrapNewsSearchLink(link = "") {
+  try {
+    const url = new URL(link);
+    if (/(^|\.)bing\.com$/i.test(url.hostname) && url.searchParams.get("url")) {
+      const target = new URL(url.searchParams.get("url"));
+      if (["http:", "https:"].includes(target.protocol)) return target.toString();
+    }
+  } catch {
+    // Not a URL we can unwrap; keep it as it is.
+  }
+  return link;
+}
+
 async function fetchFeed(sourceUrl, options = {}) {
   const response = await fetchWithTimeout(sourceUrl, {
     headers: {
@@ -8250,8 +8274,9 @@ async function fetchFeed(sourceUrl, options = {}) {
   const publisherLogo = pickFirst(getPublisherLogo(feed), getFallbackLogo(sourceUrl));
   const feedItems = feed.items.slice(0, getMaxItemsPerSource());
 
+  const newsSearchFeed = isNewsSearchFeedUrl(sourceUrl);
   return mapWithConcurrency(feedItems, getArticleMetadataConcurrency(), async (item) => {
-    const newsLink = item.link || item.guid;
+    const newsLink = unwrapNewsSearchLink(item.link || item.guid);
     const metadata = newsLink ? await fetchArticleMetadataWithTimeout(newsLink, {}, options) : {};
     const publishedAt = metadata.publishedAt || item.isoDate || item.pubDate || null;
     const rawArticle = {
@@ -8262,8 +8287,9 @@ async function fetchFeed(sourceUrl, options = {}) {
       articleText: stripHtml(metadata.articleText || ""),
       newsLink,
       thumbnailImage: absoluteUrl(metadata.thumbnailImage || getThumbnail(item), newsLink || sourceUrl),
-      postedBy: source,
-      postedByLogo: publisherLogo,
+      // A news-search feed is not the publisher: credit the article's own site.
+      postedBy: newsSearchFeed ? "" : source,
+      postedByLogo: newsSearchFeed ? getFallbackLogo(newsLink || sourceUrl) : publisherLogo,
       publishedAt,
       fetchedAt: new Date().toISOString()
     };
@@ -12198,6 +12224,8 @@ export {
   assertRunModeContract,
   isLikelyFeedUrl,
   getFeedFallbackPageUrl,
+  isNewsSearchFeedUrl,
+  unwrapNewsSearchLink,
   getResponseBodyMaxBytes,
   getSourceRecoveryAliases,
   rankCoveragePriorityUrls,
