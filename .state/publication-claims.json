@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T13:19:15.340Z",
+  "updatedAt": "2027-01-02T13:19:18.011Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25663,7 +25663,7 @@
     },
     {
       "claimId": "fcf8c90f-8193-4043-aece-10e1e98c3768",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://millenniumpost.in/delhi/more-land-to-be-bought-for-farmers-plots-689240",
         "title-city:more land to be bought for farmers plots|noida",
@@ -25685,7 +25685,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T13:19:15.340Z",
-      "expiresAt": "2027-01-02T13:34:15.340Z"
+      "expiresAt": "2027-01-02T13:34:15.340Z",
+      "finalizedAt": "2027-01-02T13:19:18.011Z"
     }
   ]
 }
