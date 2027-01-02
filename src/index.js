@@ -8291,7 +8291,7 @@ async function fetchFeed(sourceUrl, options = {}) {
       thumbnailImage: absoluteUrl(metadata.thumbnailImage || getThumbnail(item), newsLink || sourceUrl),
       // A news-search feed is not the publisher: credit the article's own site.
       postedBy: newsSearchFeed ? "" : source,
-      postedByLogo: newsSearchFeed ? getFallbackLogo(newsLink || sourceUrl) : publisherLogo,
+      postedByLogo: newsSearchFeed && isHttpUrl(newsLink) ? getFallbackLogo(newsLink) : publisherLogo,
       publishedAt,
       fetchedAt: new Date().toISOString()
     };
