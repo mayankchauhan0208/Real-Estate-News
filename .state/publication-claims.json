@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T15:23:40.852Z",
+  "updatedAt": "2027-01-02T15:23:51.334Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25714,6 +25714,32 @@
       "claimedAt": "2027-01-02T15:23:38.187Z",
       "expiresAt": "2027-01-02T15:38:38.187Z",
       "finalizedAt": "2027-01-02T15:23:40.852Z"
+    },
+    {
+      "claimId": "39af3619-a532-4389-94fd-64c6a0c5da86",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://jagran.com/haryana/sonipat-gohana-development-hsvp-sectors-medical-college-expansion-40489491.html",
+        "title-city:ग ह न म अब अपन घर क सपन ह ग स क र hsvp क द नए स क टर म ज ल ई तक प र ह ग क म|sonipat",
+        "dedupe:50cce41dc1149e0380ff2dc32ef7975c45fa0b8fbcaa32440c1539e581163003",
+        "dedupe:bf5ca56063e95171dd39af25b7b820678814fc09677b2caaf19fac7564d691e1",
+        "dedupe:5a3a29647547cc29043a314ffb7f80c1d644367314630826d964466692e3a249",
+        "dedupe:f110c8e0411dc0284e76dee55b265594125192199d5f47d5204b77b2490698a5",
+        "dedupe:b84c91bb36edd72a717b752819607b15cfc5e494adca86cd97270e962d9f5f2f",
+        "dedupe:c01aa15f43db0002ec13caa77dc53f202a12b4c00ba68bb10e4e2acfbf953fca"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "sonipat",
+      "displayTitle": "गोहाना में अब अपने घर का सपना होगा साकार, HSVP के दो नए सेक्टरों में जुलाई तक पूरा होगा काम",
+      "canonicalEventCity": "sonipat",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "sonipat"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T15:23:51.334Z",
+      "expiresAt": "2027-01-02T15:38:51.334Z"
     }
   ]
 }
