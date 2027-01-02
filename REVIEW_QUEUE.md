@@ -6,7 +6,7 @@ press **Run workflow**, and paste its link and city code. The next hourly run ap
 
 | Story | City code | Link | Why it is waiting |
 |---|---|---|---|
-| Alwar News: नीमराणा में 365 करोड़ से बनेगा 150 बेड का ईएसआइसी अस्पताल | `alwar` | `https://www.patrika.com/alwar-news/alwar-esic-hospital-150-beds-construction-21397378` | review: source requires editorial approval; filter 3: negative/crime/utility concern news; filter 17: local quality judge rejected article ( |
+| Massive blaze damages building at Thammanam, firefighter injured | `kochi` | `https://www.newindianexpress.com/cities/kochi/2027/Jan/02/massive-blaze-damages-building-at-thammanam-firefighter-injured` | review: source requires editorial approval; filter 3: negative/crime/utility concern news |
 | குடிசைமாற்று வாரியத்தில் வீடு வாங்கித் தருவதாக ரூ.3.21 கோடி மோசடி | `chennai` | `https://www.dinamani.com/all-editions/edition-chennai/chennai/2027/Jan/01/woman-arrested-for-rs-321-crore-fraud-involving-promises-of-providing-houses-through-the-slum-clearance-board` | review: source requires editorial approval; filter 3: negative/crime/utility concern news |
 | வீடு தேடி ரேஷன் பொருள் 3, 5ம் தேதி விநியோகம் | `cuddalore` | `https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/home-seek-ration-delivery-on-3rd-5th/4419599` | review: source requires editorial approval; filter 4: not positive target real-estate/project news; filter 1: spam/menu page; review: FULL A |
 | कानपुर में KDA ने 1400 करोड़ के 7000 फ्लैट बेचने की फिर शुरू की कवायद, दाम भी कम | `kanpur` | `https://www.jagran.com/uttar-pradesh/kanpur-city-kda-sell-7000-flats-worth-rs-1400-crore-in-kanpur-with-lower-prices-40488385.html` | review: source requires editorial approval |
