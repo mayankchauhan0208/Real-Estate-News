@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:55:42.134Z",
+  "updatedAt": "2027-01-02T09:59:41.848Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25528,6 +25528,32 @@
       "claimedAt": "2027-01-02T08:55:39.759Z",
       "expiresAt": "2027-01-02T09:10:39.759Z",
       "finalizedAt": "2027-01-02T08:55:42.134Z"
+    },
+    {
+      "claimId": "52a2e9a2-20ec-4378-b94a-b7082d341270",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://vijaykarnataka.com/real-estate/it-employees-homebuying-interest-changing-priorities-karnataka/articleshow/137139103.cms",
+        "title-city:ಐಟ ಉದ ಯ ಗ ಗಳ ಮನ ಖರ ದ ಆಸಕ ತ ಬದಲ ಗ ತ ತ ರ ವ ಬಜ ಟ ಆದ ಯತ ಮತ ತ ವಸತ ಆಯ ಕ ಗಳ|bangalore",
+        "dedupe:d26d134c2d71f7728ef18ff13ef2fe8cbf36d44236f902782d4e775c12ba1e4f",
+        "dedupe:2e683611053ae82e6299b24da785819356acf17f4e5784fa2257b02b338a609d",
+        "dedupe:3e2c3a207931ffa1123c1a82228e72058115ef3b0899440ed4fc482a3c97e4f3",
+        "dedupe:a9402dc714a24af3096eaed94678b85ab27947fbdd2042f9e75b91717f4e9e98",
+        "dedupe:5ff50166f68be0816ac39b04078524b71f3f9ecae7551e94ffed30b8cdf576c4",
+        "dedupe:7d8d51016220fdb23c2e52e74db2cdc6814b698f3934d741c04842dcc75c2e2d"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "displayTitle": "ಐಟಿ ಉದ್ಯೋಗಿಗಳ ಮನೆ ಖರೀದಿ ಆಸಕ್ತಿ : ಬದಲಾಗುತ್ತಿರುವ ಬಜೆಟ್, ಆದ್ಯತೆ ಮತ್ತು ವಸತಿ ಆಯ್ಕೆಗಳು",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T09:59:41.848Z",
+      "expiresAt": "2027-01-02T10:14:41.848Z"
     }
   ]
 }
