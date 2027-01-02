@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T09:59:44.397Z",
+  "updatedAt": "2027-01-02T11:05:28.729Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25555,6 +25555,32 @@
       "claimedAt": "2027-01-02T09:59:41.848Z",
       "expiresAt": "2027-01-02T10:14:41.848Z",
       "finalizedAt": "2027-01-02T09:59:44.397Z"
+    },
+    {
+      "claimId": "3ddf91f0-5a0e-43f9-8855-0b8719b84040",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://urbanacres.in/mmr-housing-launches-rise-21-ua12380fb276f82daa",
+        "title-city:mmr housing launches rise 21 as india supply hits record|mumbai",
+        "dedupe:9be09ee4aaedb706c5fff51b69aeeb4764e9a6161118b78ed19837f66070f5fa",
+        "dedupe:8dd2abb674a4904792eb4d49cdce3f0d37b4ac305f39c59fc4dce58fde045a8e",
+        "dedupe:53c267319c5c8b9cc3ba62f1ecd525f62f75a15f0823c611fabe9fbdcd259ec2",
+        "dedupe:33f92637f1c5cb9b73a54765372d6abd2dc23ad56864d6ac54e7d50df46e3159",
+        "dedupe:54dec066244378ae7297770f44232d1c0ce36701b3cdbc13f467e97587b6b52f",
+        "dedupe:e93b640b6c25631dcee0b4dbbf14a25a19bf19f68dea9abcbd33eb0c4863118c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "mumbai",
+      "displayTitle": "MMR housing launches rise 21% as India supply hits record",
+      "canonicalEventCity": "mumbai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "mumbai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T11:05:28.729Z",
+      "expiresAt": "2027-01-02T11:20:28.729Z"
     }
   ]
 }
