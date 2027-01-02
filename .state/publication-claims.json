@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T13:19:18.011Z",
+  "updatedAt": "2027-01-02T15:23:38.187Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25687,6 +25687,32 @@
       "claimedAt": "2027-01-02T13:19:15.340Z",
       "expiresAt": "2027-01-02T13:34:15.340Z",
       "finalizedAt": "2027-01-02T13:19:18.011Z"
+    },
+    {
+      "claimId": "18236f29-38c7-4b54-816e-89ea3f6a5e83",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://tamil.oneindia.com/news/chennai/fake-deeds-registered-for-your-assets-what-can-you-do-henry-explains-10-key-points-858297.html",
+        "title-city:உங கள ச த த க க ப ல ப பத த ரம பத வ ச ய த வ ட ட ர கள என ன ச ய யல ம ஹ ன ற 10 வ ளக கம|chennai",
+        "dedupe:2f7e05ce84bc63dd2089fd3f3f7141fd9713c695e207b8961e300f3872746213",
+        "dedupe:7201b5d520664da469d5f713cceec9b7e30974a5d3d40ec663296481627379c5",
+        "dedupe:22b8e2bbdbbd2b79dc4b76cfeab300771e9b887ac36ed3d04b5d9df989692729",
+        "dedupe:7bc43de06c1c9291fef20a63df0b350452334f71b6564d75d6c90a57a1ab18d3",
+        "dedupe:e849b59d8b9eef3793637af06c6699261ebd874b5409e13a22ab61a8df50943c",
+        "dedupe:4e37beab94b5d440535172216ac7a4889e08902e30b4c483b573ec80ad0d2f1b"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "chennai",
+      "displayTitle": "உங்கள் சொத்துக்கு போலிப் பத்திரம் பதிவு செய்துவிட்டார்களா? என்ன செய்யலாம்? ஹென்றி 10 விளக்கம்!",
+      "canonicalEventCity": "chennai",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "chennai"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T15:23:38.187Z",
+      "expiresAt": "2027-01-02T15:38:38.187Z"
     }
   ]
 }
