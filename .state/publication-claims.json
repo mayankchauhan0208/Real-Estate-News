@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:54:43.264Z",
+  "updatedAt": "2027-01-02T08:54:52.644Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25393,6 +25393,32 @@
       "claimedAt": "2027-01-02T08:54:40.931Z",
       "expiresAt": "2027-01-02T09:09:40.931Z",
       "finalizedAt": "2027-01-02T08:54:43.264Z"
+    },
+    {
+      "claimId": "0422cc6b-245a-4f85-8064-27b974449ea5",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://vijaykarnataka.com/real-estate/bengaluru-real-estate-new-growth-hubs-emerging-areas-and-investment-opportunities/articleshow/137198759.cms",
+        "title-city:ಬ ಗಳ ರ ರ ಯಲ ಎಸ ಟ ಟ ಬ ಳವಣ ಗ ಯ ಹ ಸ ಶಕ ತ ಕ ದ ರಗಳ ಹ ಸ ಪ ರದ ಶಗಳ ಹ ಸ ಹ ಡ ಕ ಗಳ ಹ ಸ ಸ ಧ ಯತ ಗಳ|bangalore",
+        "dedupe:4e4e567408b3fc513731f4b852705087f31008eb5077c6550095a74342def3d3",
+        "dedupe:4b337815664d75bcbd70e8a4061c05962f1a66c2c736001e0a3bb45a3254f893",
+        "dedupe:718a719625ee4f2556ba5204b950ed93911f7f777671e6bd86d3beb8a8637687",
+        "dedupe:7ead2668190eeb1c78df0a6458775e19e1a4d179d15eaac10e74bd759c7a044d",
+        "dedupe:b5a952b0dbc8865d6c83d4c2edb9fbb7b8d1d82999e8ae3f7f926ce8c73c08bb",
+        "dedupe:17954b2cbf3a4e3870ef8cf9c7e1c326b9bcde69839b74013d3c77fa0d3c5b04"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "displayTitle": "ಬೆಂಗಳೂರು ರಿಯಲ್ ಎಸ್ಟೇಟ್: ಬೆಳವಣಿಗೆಯ ಹೊಸ ಶಕ್ತಿ ಕೇಂದ್ರಗಳು, ಹೊಸ ಪ್ರದೇಶಗಳು, ಹೊಸ ಹೂಡಿಕೆಗಳು, ಹೊಸ ಸಾಧ್ಯತೆಗಳು",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T08:54:52.644Z",
+      "expiresAt": "2027-01-02T09:09:52.644Z"
     }
   ]
 }
