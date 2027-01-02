@@ -1,7 +1,7 @@
 {
-  "cycleId": "source-cycle-2027-01-02T07-33-14-094Z",
-  "createdAt": "2027-01-02T07:33:14.094Z",
-  "universeFingerprint": "9e8356816a8429748f20b4641c36be54db59cb0b9200e18aabe2712b974a979e",
+  "cycleId": "source-cycle-2027-01-02T08-36-19-150Z",
+  "createdAt": "2027-01-02T08:36:19.150Z",
+  "universeFingerprint": "49d00f5509f318b1adaae55ae74c81211ed4228e358f093202f3ba89244791c3",
   "sources": [
     {
       "sourceId": "source-00a0c32b225feb2f",
@@ -88,6 +88,14 @@
       "url": "https://www.hindustantimes.com/feeds/rss/cities/noida-news/rssfeed.xml"
     },
     {
+      "sourceId": "source-051994550e36c156",
+      "url": "https://www.bing.com/news/search?q=%28Serchhip%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-0573ec36210357db",
+      "url": "https://www.heraldgoa.in"
+    },
+    {
       "sourceId": "source-05b635a5599004a4",
       "url": "https://rera.assam.gov.in"
     },
@@ -104,6 +112,10 @@
       "url": "https://indianexpress.com/section/cities/hyderabad"
     },
     {
+      "sourceId": "source-06d79a79029b3bc1",
+      "url": "https://realty.economictimes.indiatimes.com/tag/guwahati"
+    },
+    {
       "sourceId": "source-071ed0189f8d3eee",
       "url": "https://www.mahindralifespaces.com/newsroom/media-resources"
     },
@@ -114,6 +126,10 @@
     {
       "sourceId": "source-07a58c03bb4ef845",
       "url": "https://www.grinfra.com/media-coverage"
+    },
+    {
+      "sourceId": "source-07bceb89f9cb84e9",
+      "url": "https://www.bing.com/news/search?q=%28%22Daman+and+Diu%22+OR+Silvassa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-0819a5254e8497cb",
@@ -156,6 +172,10 @@
       "url": "https://maxestates.in/news-and-media"
     },
     {
+      "sourceId": "source-0ba4c3ef2786d8df",
+      "url": "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-0bb8db938cd1fa9a",
       "url": "https://rera.goa.gov.in"
     },
@@ -164,8 +184,16 @@
       "url": "https://infra.economictimes.indiatimes.com/rss/lateststories"
     },
     {
+      "sourceId": "source-0c47ec47dfaadad8",
+      "url": "https://www.bing.com/news/search?q=%28Kharagpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-0c5cf4d813513ac4",
       "url": "https://realty.economictimes.indiatimes.com/rss/international"
+    },
+    {
+      "sourceId": "source-0c65f2eecd59d072",
+      "url": "https://www.hindustantimes.com/topic/purnia/news"
     },
     {
       "sourceId": "source-0c856ca9e19f0222",
@@ -202,6 +230,10 @@
     {
       "sourceId": "source-0fe593d4189e47db",
       "url": "https://mmrda.maharashtra.gov.in/en/other-services/news-and-announcements"
+    },
+    {
+      "sourceId": "source-102b2247327a30f8",
+      "url": "https://realty.economictimes.indiatimes.com/tag/bhopal"
     },
     {
       "sourceId": "source-107cf71f6fddc1f6",
@@ -288,6 +320,10 @@
       "url": "https://realty.economictimes.indiatimes.com/rss/lighting/smart-lighting"
     },
     {
+      "sourceId": "source-17b84a43a5208e49",
+      "url": "https://realty.economictimes.indiatimes.com/tag/panipat"
+    },
+    {
       "sourceId": "source-17c048a97cc5ac5a",
       "url": "https://www.jagran.com/uttar-pradesh/allahabad-city"
     },
@@ -328,6 +364,10 @@
       "url": "https://indianexpress.com/section/cities/shimla"
     },
     {
+      "sourceId": "source-19faa89f5d75d8c1",
+      "url": "https://indiatodayne.in/nagaland"
+    },
+    {
       "sourceId": "source-1a44fb9908043bb9",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3942660.cms"
     },
@@ -346,6 +386,10 @@
     {
       "sourceId": "source-1b98c129a2a3b2ce",
       "url": "https://indianexpress.com/section/cities/mumbai"
+    },
+    {
+      "sourceId": "source-1bacac505cafb5da",
+      "url": "https://www.bing.com/news/search?q=%28Thiruvananthapuram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-1c12f9f3e8732169",
@@ -380,6 +424,10 @@
       "url": "https://gccservices.chennaicorporation.gov.in"
     },
     {
+      "sourceId": "source-1e90085326f26e22",
+      "url": "https://realty.economictimes.indiatimes.com/tag/chandigarh"
+    },
+    {
       "sourceId": "source-1ea70c759f9d1cf0",
       "url": "https://www.tv9hindi.com/topic/real-estate"
     },
@@ -404,12 +452,20 @@
       "url": "https://www.rustomjee.com/newsroom"
     },
     {
+      "sourceId": "source-1fd14f60c9ee0bcc",
+      "url": "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-1ffa16e21f7f2326",
       "url": "https://www.irb.co.in/home/disclosurescorp-announcements"
     },
     {
       "sourceId": "source-201198236e76b0c3",
       "url": "https://www.lodhagroup.in/newsroom"
+    },
+    {
+      "sourceId": "source-201d1a74ed8e2921",
+      "url": "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-204365e5a2a6d436",
@@ -422,6 +478,10 @@
     {
       "sourceId": "source-2117ebe9a65bdc8e",
       "url": "https://rera.chbonline.in"
+    },
+    {
+      "sourceId": "source-21502e515d79ade3",
+      "url": "https://www.bing.com/news/search?q=%28Mandi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-215b5ca6900594b8",
@@ -462,6 +522,10 @@
     {
       "sourceId": "source-23cec5799e0f22d1",
       "url": "https://www.mindspacereit.com/investor-relations/stock-exchange-filings"
+    },
+    {
+      "sourceId": "source-2413a5faf14132a9",
+      "url": "https://realty.economictimes.indiatimes.com/tag/mohali"
     },
     {
       "sourceId": "source-243c77a78b236d97",
@@ -520,6 +584,10 @@
       "url": "https://www.hindustantimes.com/feeds/rss/real-estate/rssfeed.xml"
     },
     {
+      "sourceId": "source-270f1bfb5f801320",
+      "url": "https://realty.economictimes.indiatimes.com/tag/ranchi"
+    },
+    {
       "sourceId": "source-271ee36b0f5ede3a",
       "url": "https://bbmp.gov.in"
     },
@@ -538,6 +606,14 @@
     {
       "sourceId": "source-280e2c532da36bad",
       "url": "https://apiic.in"
+    },
+    {
+      "sourceId": "source-2833bdbef0c8db1f",
+      "url": "https://eastmojo.com/tripura-news"
+    },
+    {
+      "sourceId": "source-28a283aa30efdddc",
+      "url": "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-296ab336726884ea",
@@ -604,12 +680,28 @@
       "url": "https://apiic.in/downloads-tenders"
     },
     {
+      "sourceId": "source-2ddf3894330f4ef4",
+      "url": "https://realty.economictimes.indiatimes.com/tag/coimbatore"
+    },
+    {
+      "sourceId": "source-2e149d6c985679f5",
+      "url": "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-2e86e7b84c6a38ec",
       "url": "https://www.hindustantimes.com/topic/faridabad/news"
     },
     {
       "sourceId": "source-2eac717952b3fae9",
       "url": "https://indiainvestmentgrid.gov.in/index.jsp"
+    },
+    {
+      "sourceId": "source-2ed08b096f37849a",
+      "url": "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-2f68ea2543bedf89",
+      "url": "https://realty.economictimes.indiatimes.com/tag/delhi"
     },
     {
       "sourceId": "source-2f6c85ca35ce2928",
@@ -628,20 +720,44 @@
       "url": "https://www.omaxe.com"
     },
     {
+      "sourceId": "source-2fe2c896f5a1e3c3",
+      "url": "https://www.bing.com/news/search?q=%28Chandigarh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-2ff91013c3e17806",
       "url": "https://www.patrika.com/barmer-news"
+    },
+    {
+      "sourceId": "source-304816fb8d21f6b0",
+      "url": "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-310949f069b69909",
+      "url": "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-3160c525a501e44e",
       "url": "https://rajapushpa.in/news"
     },
     {
+      "sourceId": "source-31921896d52e2738",
+      "url": "https://indiatodayne.in/mizoram"
+    },
+    {
       "sourceId": "source-31932cee1ac3c62f",
       "url": "https://themetrorailguy.com"
     },
     {
+      "sourceId": "source-31e53ef9714c53f9",
+      "url": "https://realty.economictimes.indiatimes.com/tag/amritsar"
+    },
+    {
       "sourceId": "source-327c3687413993e0",
       "url": "https://realty.economictimes.indiatimes.com/rss/lighting/outdoor-lighting"
+    },
+    {
+      "sourceId": "source-32c7e2eb3585fc2b",
+      "url": "https://www.ifp.co.in"
     },
     {
       "sourceId": "source-32d3872ecdbd8684",
@@ -652,12 +768,28 @@
       "url": "https://www.arvindsmartspaces.com/investors/compliances"
     },
     {
+      "sourceId": "source-334315cc6ea5e330",
+      "url": "https://www.greaterkashmir.com"
+    },
+    {
+      "sourceId": "source-3368b3d1796d2818",
+      "url": "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-33aee3413fb86a4e",
+      "url": "https://www.hindustantimes.com/topic/darbhanga/news"
+    },
+    {
       "sourceId": "source-33cfeeae5d31cba2",
       "url": "https://www.rera.ap.gov.in"
     },
     {
       "sourceId": "source-34704139d625c21a",
       "url": "https://realty.economictimes.indiatimes.com/amp/tag/greater%2Bnoida"
+    },
+    {
+      "sourceId": "source-348bdec0eefc134d",
+      "url": "https://realty.economictimes.indiatimes.com/tag/bhiwadi"
     },
     {
       "sourceId": "source-349ba798a2c6913e",
@@ -676,6 +808,10 @@
       "url": "https://indianexpress.com/section/cities/thane"
     },
     {
+      "sourceId": "source-351f74bbb2d647f0",
+      "url": "https://www.hindustantimes.com/topic/jammu/news"
+    },
+    {
       "sourceId": "source-352c46d72b4c86e1",
       "url": "https://www.divyabhaskar.co.in/local/gujarat/bharuch"
     },
@@ -692,12 +828,28 @@
       "url": "https://www.anantrajlimited.com/investors"
     },
     {
+      "sourceId": "source-37b86d705ebfa87d",
+      "url": "https://www.thehansindia.com/andhra-pradesh"
+    },
+    {
       "sourceId": "source-37cfe8dd1a8d81ad",
       "url": "https://www.divyabhaskar.co.in/local/gujarat/banaskantha"
     },
     {
       "sourceId": "source-3825b5f47bfc8bd9",
       "url": "https://squarefeatindia.com/feed"
+    },
+    {
+      "sourceId": "source-38f5b03b7d0e5941",
+      "url": "https://www.hindustantimes.com/topic/imphal/news"
+    },
+    {
+      "sourceId": "source-393047356391b722",
+      "url": "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-397060e273215c1b",
+      "url": "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-3a3549f385068b82",
@@ -730,6 +882,10 @@
     {
       "sourceId": "source-3c1ae36eaa96c420",
       "url": "https://www.patrika.com/ajmer-news"
+    },
+    {
+      "sourceId": "source-3c966b0b05198dac",
+      "url": "https://realty.economictimes.indiatimes.com/tag/ludhiana"
     },
     {
       "sourceId": "source-3ca9f29a38310908",
@@ -792,6 +948,10 @@
       "url": "https://infra.economictimes.indiatimes.com/rss/videostories"
     },
     {
+      "sourceId": "source-409cd4fdccd9fea9",
+      "url": "https://realty.economictimes.indiatimes.com/tag/kochi"
+    },
+    {
       "sourceId": "source-40ad1098aaddb238",
       "url": "https://www.patrika.com/sri-ganganagar-news"
     },
@@ -806,6 +966,14 @@
     {
       "sourceId": "source-419cf990045f4785",
       "url": "https://realty.economictimes.indiatimes.com/rss/infrastructure"
+    },
+    {
+      "sourceId": "source-4222e6d76358b668",
+      "url": "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-422303d98b5744fb",
+      "url": "https://www.hindustantimes.com/topic/kullu/news"
     },
     {
       "sourceId": "source-4252d6257f7223b2",
@@ -828,8 +996,24 @@
       "url": "https://rera.kerala.gov.in/announcements"
     },
     {
+      "sourceId": "source-42faaff1b829eec7",
+      "url": "https://nicobartimes.com"
+    },
+    {
+      "sourceId": "source-433f3ed9d2b763e6",
+      "url": "https://www.bing.com/news/search?q=%28Goa+OR+%22Goa+Panaji%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-43c8db33b88841f5",
       "url": "https://realty.economictimes.indiatimes.com/rss/cement"
+    },
+    {
+      "sourceId": "source-4401bb88e2eaaa89",
+      "url": "https://www.hindustantimes.com/topic/lakshadweep/news"
+    },
+    {
+      "sourceId": "source-448aa901fc137b6b",
+      "url": "https://indiatodayne.in/sikkim"
     },
     {
       "sourceId": "source-449750cb33b4e476",
@@ -844,6 +1028,10 @@
       "url": "https://rera.telangana.gov.in/247564irgjsdghfdgfd-TG-RERA-98498dsgdgyhdfjbhy43"
     },
     {
+      "sourceId": "source-44d564c4b8b585ed",
+      "url": "https://www.hindustantimes.com/topic/manipur/news"
+    },
+    {
       "sourceId": "source-450873e093e7ff71",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2647163.cms"
     },
@@ -852,12 +1040,24 @@
       "url": "https://www.yamunaexpresswayauthority.com/hi/tender/tender-archives"
     },
     {
+      "sourceId": "source-45afea4378842970",
+      "url": "https://www.hindustantimes.com/topic/guntur/news"
+    },
+    {
       "sourceId": "source-45c1a5814d31078f",
       "url": "https://propnewstime.com/sub-category/location/Thane"
     },
     {
       "sourceId": "source-465704a9a4070ec7",
       "url": "https://indianexpress.com/section/cities/chandigarh"
+    },
+    {
+      "sourceId": "source-468898f5b9e5c0d4",
+      "url": "https://www.bing.com/news/search?q=%28%22Udaipur+Tripura%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-46ca9acbffbe8ddb",
+      "url": "https://www.dailyexcelsior.com/feed"
     },
     {
       "sourceId": "source-47574d8208910fc2",
@@ -896,8 +1096,16 @@
       "url": "https://www.yamunaexpresswayauthority.com/web"
     },
     {
+      "sourceId": "source-4a2a4fcbf3dc8dc1",
+      "url": "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-4a45757a76970f26",
       "url": "https://www.delhimetrorail.com"
+    },
+    {
+      "sourceId": "source-4aaee4b3f6a2f7b6",
+      "url": "https://www.bing.com/news/search?q=%28Williamnagar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-4b199c81f9f5bbf6",
@@ -912,6 +1120,14 @@
       "url": "https://www.businessoffood.in/category/food-service"
     },
     {
+      "sourceId": "source-4c4160c22d8bdabf",
+      "url": "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-4c7914e6b39736ca",
+      "url": "https://realty.economictimes.indiatimes.com/tag/dehradun"
+    },
+    {
       "sourceId": "source-4d3e548d441674d7",
       "url": "https://www.jagran.com/uttar-pradesh/aligarh-city"
     },
@@ -924,8 +1140,20 @@
       "url": "https://www.up-rera.in/PressRelease"
     },
     {
+      "sourceId": "source-4dad917a288c57d1",
+      "url": "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-4dc9fa3ace634eae",
       "url": "https://realty.economictimes.indiatimes.com/rss/lighting"
+    },
+    {
+      "sourceId": "source-4e0d343841e0d01f",
+      "url": "https://eastmojo.com/nagaland-news"
+    },
+    {
+      "sourceId": "source-4e1bc71abff54cc4",
+      "url": "https://www.hindustantimes.com/topic/dharamshala/news"
     },
     {
       "sourceId": "source-4e1e23280070fd54",
@@ -944,8 +1172,16 @@
       "url": "https://indianexpress.com/section/cities/lucknow"
     },
     {
+      "sourceId": "source-4ebe3226ef720314",
+      "url": "https://realty.economictimes.indiatimes.com/tag/goa"
+    },
+    {
       "sourceId": "source-4f09a8d11fdd5847",
       "url": "https://www.pppinindia.gov.in/goverment_infrastructure_projects_ppp"
+    },
+    {
+      "sourceId": "source-4f24fe986a066fc5",
+      "url": "https://realty.economictimes.indiatimes.com/tag/chennai"
     },
     {
       "sourceId": "source-4f4c673a1ff30653",
@@ -960,12 +1196,20 @@
       "url": "https://www.patrika.com/betul-news"
     },
     {
+      "sourceId": "source-5056fbdfdd0fd4c0",
+      "url": "https://realty.economictimes.indiatimes.com/tag/neemrana"
+    },
+    {
       "sourceId": "source-50efebf0421f40a2",
       "url": "https://bptpltd.com/updates"
     },
     {
       "sourceId": "source-519b21c6952ec640",
       "url": "https://www.whitelandcorporation.com"
+    },
+    {
+      "sourceId": "source-51b7e35c87370472",
+      "url": "https://realty.economictimes.indiatimes.com/tag/mathura"
     },
     {
       "sourceId": "source-522f7e3c1fe42250",
@@ -992,6 +1236,10 @@
       "url": "https://chennaidreamhomes.com/real-estate-blog"
     },
     {
+      "sourceId": "source-5385899e9e0b3cb1",
+      "url": "https://realty.economictimes.indiatimes.com/tag/rajkot"
+    },
+    {
       "sourceId": "source-53cb703dfede1cac",
       "url": "https://indianexpress.com/section/cities"
     },
@@ -1000,8 +1248,16 @@
       "url": "https://www.patrika.com/korba-news"
     },
     {
+      "sourceId": "source-548c21c943e42a31",
+      "url": "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-54f054f2236da115",
       "url": "https://indianexpress.com/section/governance"
+    },
+    {
+      "sourceId": "source-55746aa8b9803b3d",
+      "url": "https://www.bing.com/news/search?q=%28%22West+Godavari%22+OR+Guntur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-557494b3831243e1",
@@ -1028,8 +1284,24 @@
       "url": "https://cochinport.gov.in/tenders"
     },
     {
+      "sourceId": "source-56e7783539583e64",
+      "url": "https://www.bing.com/news/search?q=%28Rewari+OR+Palwal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-56f88354f5b882d4",
+      "url": "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-5726dc08021e0c75",
+      "url": "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-574f330a7a1bcdd5",
       "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-namakkal"
+    },
+    {
+      "sourceId": "source-5781c69697e2189b",
+      "url": "https://realty.economictimes.indiatimes.com/tag/navi%2Bmumbai"
     },
     {
       "sourceId": "source-57d81e5677269b74",
@@ -1040,8 +1312,16 @@
       "url": "https://rera.rajasthan.gov.in"
     },
     {
+      "sourceId": "source-588a7876ca53db19",
+      "url": "https://realty.economictimes.indiatimes.com/tag/gandhinagar"
+    },
+    {
       "sourceId": "source-5989f08d3ef07e0c",
       "url": "https://gujrera.gujarat.gov.in"
+    },
+    {
+      "sourceId": "source-59cad6b9ca8ec814",
+      "url": "https://realty.economictimes.indiatimes.com/tag/varanasi"
     },
     {
       "sourceId": "source-5a88846be889b681",
@@ -1052,8 +1332,20 @@
       "url": "https://www.hprera.in"
     },
     {
+      "sourceId": "source-5aa4d8d6ed1a1a30",
+      "url": "https://www.hindustantimes.com/topic/muzaffarpur/news"
+    },
+    {
       "sourceId": "source-5b52c28898c93fea",
       "url": "https://www.sobha.com/media-centre/press-release"
+    },
+    {
+      "sourceId": "source-5b6a14dc7fab46c2",
+      "url": "https://highlandpost.com/feed"
+    },
+    {
+      "sourceId": "source-5c6932d65aea52f1",
+      "url": "https://www.hindustantimes.com/topic/kharagpur/news"
     },
     {
       "sourceId": "source-5cadb9100c30969e",
@@ -1068,8 +1360,20 @@
       "url": "https://www.patrika.com/alwar-news"
     },
     {
+      "sourceId": "source-5df46e2132415186",
+      "url": "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-5e7d958ae056d0d7",
       "url": "https://runwalenterprises.com/load-news"
+    },
+    {
+      "sourceId": "source-5ef80a8b2240da1e",
+      "url": "https://theaizawlpost.org"
+    },
+    {
+      "sourceId": "source-5efc71e3be09fb0e",
+      "url": "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-5f22c7ce25a46e7d",
@@ -1078,6 +1382,10 @@
     {
       "sourceId": "source-5f517e663d64648c",
       "url": "https://www.bseindia.com/corporates/ann.html"
+    },
+    {
+      "sourceId": "source-5fbe259bfba6d8cf",
+      "url": "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-5fbf9303137de95b",
@@ -1094,6 +1402,10 @@
     {
       "sourceId": "source-6063a9b82f4590c5",
       "url": "https://propnewstime.com/sub-category/location/Faridabad"
+    },
+    {
+      "sourceId": "source-60f1485c98436e77",
+      "url": "https://www.bing.com/news/search?q=%28Ziro%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-611d18da1f35753a",
@@ -1116,12 +1428,20 @@
       "url": "https://credai.org/media/news-updates"
     },
     {
+      "sourceId": "source-6221fa9f667c1b9e",
+      "url": "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    },
+    {
       "sourceId": "source-6244387ece786c52",
       "url": "https://www.lokmat.com/dhule"
     },
     {
       "sourceId": "source-62c2659291f91fa7",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/8021716.cms"
+    },
+    {
+      "sourceId": "source-62c9c2fc177d59d4",
+      "url": "https://www.bing.com/news/search?q=%28Singtam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-6322957eff4596bd",
@@ -1152,6 +1472,10 @@
       "url": "https://www.bptp.com/media"
     },
     {
+      "sourceId": "source-6502a1a1d7606cef",
+      "url": "https://realty.economictimes.indiatimes.com/tag/jaipur"
+    },
+    {
       "sourceId": "source-659fb5dbb24d0b2f",
       "url": "https://upeida.up.gov.in/en/news"
     },
@@ -1176,6 +1500,10 @@
       "url": "https://infra.economictimes.indiatimes.com/rss/energy"
     },
     {
+      "sourceId": "source-678cdc136739c693",
+      "url": "https://indiatodayne.in/meghalaya"
+    },
+    {
       "sourceId": "source-67a4dd975c267e1a",
       "url": "https://shipmin.gov.in/en/highlights"
     },
@@ -1190,6 +1518,10 @@
     {
       "sourceId": "source-682aa38907aa24e2",
       "url": "https://gmda.gov.in"
+    },
+    {
+      "sourceId": "source-683ec9e18ed6926e",
+      "url": "https://indiatodayne.in/tripura"
     },
     {
       "sourceId": "source-6846479179af5fbc",
@@ -1240,8 +1572,16 @@
       "url": "https://www.magicbricks.com/news/feed"
     },
     {
+      "sourceId": "source-6b9be4ee47329de7",
+      "url": "https://realty.economictimes.indiatimes.com/tag/sonipat"
+    },
+    {
       "sourceId": "source-6bbc7f6e68be1ac7",
       "url": "https://realty.economictimes.indiatimes.com/tag/yeida"
+    },
+    {
+      "sourceId": "source-6be54a33fe5525a1",
+      "url": "https://realty.economictimes.indiatimes.com/tag/surat"
     },
     {
       "sourceId": "source-6bf1c2769f627deb",
@@ -1258,6 +1598,14 @@
     {
       "sourceId": "source-6d1427969ae0a170",
       "url": "https://www.dinamani.com/all-editions/edition-chennai/chennai"
+    },
+    {
+      "sourceId": "source-6d24ccba0d149e37",
+      "url": "https://realty.economictimes.indiatimes.com/tag/lucknow"
+    },
+    {
+      "sourceId": "source-6d37c47b9945b7c8",
+      "url": "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-6ec41eab75151214",
@@ -1292,6 +1640,10 @@
       "url": "https://vijaykarnataka.com/real-estate/articlelist/133644218.cms"
     },
     {
+      "sourceId": "source-6fd0b104d85daea1",
+      "url": "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-6ff9305fcaa38d0b",
       "url": "https://indianexpress.com/section/cities/ahmedabad"
     },
@@ -1312,6 +1664,14 @@
       "url": "https://crda.ap.gov.in"
     },
     {
+      "sourceId": "source-7081bd1f8e0d9781",
+      "url": "https://indiatodayne.in/manipur"
+    },
+    {
+      "sourceId": "source-70892e9168148ce3",
+      "url": "https://realty.economictimes.indiatimes.com/tag/mysuru"
+    },
+    {
       "sourceId": "source-70bd04a352f0a38e",
       "url": "https://www.hindustantimes.com/topic/noida-authority/news"
     },
@@ -1326,6 +1686,10 @@
     {
       "sourceId": "source-714f3f2ae96d455e",
       "url": "https://realty.economictimes.indiatimes.com/rss/hospitality"
+    },
+    {
+      "sourceId": "source-71891a79b3af60f5",
+      "url": "https://realty.economictimes.indiatimes.com/tag/ghaziabad"
     },
     {
       "sourceId": "source-71aef3f0ea554ab8",
@@ -1344,8 +1708,16 @@
       "url": "https://mcg.gov.in"
     },
     {
+      "sourceId": "source-7376248dad5dfddf",
+      "url": "https://realty.economictimes.indiatimes.com/tag/thane"
+    },
+    {
       "sourceId": "source-73786011d8a39fd1",
       "url": "https://www.unimarkgroup.com/blog"
+    },
+    {
+      "sourceId": "source-743458d5f9bd843b",
+      "url": "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-74383df0016e7ef9",
@@ -1358,6 +1730,14 @@
     {
       "sourceId": "source-74e4606d5b3ca477",
       "url": "https://www.divyabhaskar.co.in/local/gujarat/valsad"
+    },
+    {
+      "sourceId": "source-74ed39d90b5853b1",
+      "url": "https://realty.economictimes.indiatimes.com/tag/visakhapatnam"
+    },
+    {
+      "sourceId": "source-75188a4391c91128",
+      "url": "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-7571ca84763a2e61",
@@ -1388,6 +1768,10 @@
       "url": "https://www.aparnaconstructions.com/aparna-news"
     },
     {
+      "sourceId": "source-77a3cc3c6a6e64d3",
+      "url": "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-78099a96fa53a20a",
       "url": "https://propnewstime.com/sub-category/location/Kalyan"
     },
@@ -1404,12 +1788,20 @@
       "url": "https://www.eldecogroup.com/investor/eldeco-housing-industries-ltd/investor-relations"
     },
     {
+      "sourceId": "source-78f30d2c2bab972b",
+      "url": "https://www.sikkimexpress.com"
+    },
+    {
       "sourceId": "source-79364cf8f38a42ac",
       "url": "https://gujaratpost.in/rss/surat.xml"
     },
     {
       "sourceId": "source-79862cecb9e2f603",
       "url": "https://realtynmore.com/feed"
+    },
+    {
+      "sourceId": "source-79b5cc40850be06c",
+      "url": "https://realty.economictimes.indiatimes.com/tag/patna"
     },
     {
       "sourceId": "source-79cbef26a8b148a7",
@@ -1428,6 +1820,14 @@
       "url": "https://www.patrika.com/ujjain-news"
     },
     {
+      "sourceId": "source-7b51444c4a8757f9",
+      "url": "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-7b606bcb2e4be912",
+      "url": "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-7bb4633479ac14ec",
       "url": "https://www.newindianexpress.com/cities/hyderabad"
     },
@@ -1438,6 +1838,14 @@
     {
       "sourceId": "source-7c21220f9784e867",
       "url": "https://www.jagran.com/uttar-pradesh/mathura"
+    },
+    {
+      "sourceId": "source-7cc1bc00dab092ab",
+      "url": "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-7ce6db1c7d3ac67b",
+      "url": "https://www.hindustantimes.com/topic/puducherry/news"
     },
     {
       "sourceId": "source-7daead6749fa998a",
@@ -1452,8 +1860,24 @@
       "url": "https://www.sikka.in"
     },
     {
+      "sourceId": "source-7ddd36a20d55a261",
+      "url": "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-7de4a0d4038cbcc9",
+      "url": "https://arunachaltimes.in/index.php/feed"
+    },
+    {
+      "sourceId": "source-7df47ad0cdb558e3",
+      "url": "https://www.bing.com/news/search?q=%28Udupi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-7e60cc66e9aa0868",
       "url": "https://realty.economictimes.indiatimes.com/news/commercial"
+    },
+    {
+      "sourceId": "source-7ed3ac0a3effd978",
+      "url": "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-7f7ff3a4bb8e6cb7",
@@ -1484,6 +1908,10 @@
       "url": "https://www.puriconstructions.com"
     },
     {
+      "sourceId": "source-81676e1a48c3287b",
+      "url": "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-81a485c829fc1cf5",
       "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore"
     },
@@ -1496,12 +1924,24 @@
       "url": "https://www.welspunone.com/news-insights/news-articles"
     },
     {
+      "sourceId": "source-82ee51ccd14d68cc",
+      "url": "https://www.hindustantimes.com/topic/bhagalpur/news"
+    },
+    {
       "sourceId": "source-831611f37b7257df",
       "url": "https://www.bdabangalore.org"
     },
     {
       "sourceId": "source-834fd05d26c39130",
       "url": "https://www.lokmat.com/ahmadnagar"
+    },
+    {
+      "sourceId": "source-84045b3c38af33e6",
+      "url": "https://realty.economictimes.indiatimes.com/tag/thiruvananthapuram"
+    },
+    {
+      "sourceId": "source-8432a45581ab581b",
+      "url": "https://ukhrultimes.com/tripura"
     },
     {
       "sourceId": "source-8476fd3c74f90fa9",
@@ -1518,6 +1958,14 @@
     {
       "sourceId": "source-863eb658d3461096",
       "url": "https://www.jagran.com/haryana/yamunanagar"
+    },
+    {
+      "sourceId": "source-869c9fece1f8611f",
+      "url": "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-876b1b5d030aa735",
+      "url": "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-87fa9409d4efe6db",
@@ -1608,6 +2056,10 @@
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3947071.cms"
     },
     {
+      "sourceId": "source-8f09cab9d4356a3f",
+      "url": "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-8fe0cb811a983048",
       "url": "https://rera.telangana.gov.in/Home/ViewNews"
     },
@@ -1664,6 +2116,14 @@
       "url": "https://maharashtratimes.com/business/real-estate-news/articlelist/2429626.cms"
     },
     {
+      "sourceId": "source-94b2aef560cda639",
+      "url": "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-94fedb75229a6d58",
+      "url": "https://www.bing.com/news/search?q=%28Raipur+OR+Rajnandgaon%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-950e16b9fa32c53b",
       "url": "https://birlaestatesltd.com/updates"
     },
@@ -1700,8 +2160,20 @@
       "url": "https://www.dinamalar.com/news/tamil-nadu-news"
     },
     {
+      "sourceId": "source-97efc9d205686af9",
+      "url": "https://realty.economictimes.indiatimes.com/tag/madurai"
+    },
+    {
+      "sourceId": "source-98363de76b35eacb",
+      "url": "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-9880fcf17f9691c5",
       "url": "https://publish.tribuneindia.com/state/madhya-pradesh/feed"
+    },
+    {
+      "sourceId": "source-98cf878d4ee8af88",
+      "url": "https://realty.economictimes.indiatimes.com/tag/bengaluru"
     },
     {
       "sourceId": "source-98dc1aefb7d87956",
@@ -1718,6 +2190,10 @@
     {
       "sourceId": "source-99b7f42a81c5986f",
       "url": "https://rera.telangana.gov.in/586784u3y5dsgfg-TG-RERA-45678jklshihnfgsfdg"
+    },
+    {
+      "sourceId": "source-9b0726ad2a5fe676",
+      "url": "https://www.hindustantimes.com/topic/sikkim/news"
     },
     {
       "sourceId": "source-9b0adf2be83ab4e0",
@@ -1740,12 +2216,20 @@
       "url": "https://www.hindustantimes.com/topic/yamuna-expressway/news"
     },
     {
+      "sourceId": "source-9c34c5e06b57be49",
+      "url": "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-9c4455ce4d74f798",
       "url": "https://eisamay.com/topic/kolkata-news"
     },
     {
       "sourceId": "source-9ca12fdc56acd06a",
       "url": "https://ahmedabadcity.gov.in/DC/Tenders"
+    },
+    {
+      "sourceId": "source-9cbe450f2cbca5b7",
+      "url": "https://eastmojo.com/sikkim-news"
     },
     {
       "sourceId": "source-9cedc47590319ed7",
@@ -1780,12 +2264,24 @@
       "url": "https://www.deendayalport.gov.in/tenders/e-tender"
     },
     {
+      "sourceId": "source-9f31d45a67c2c271",
+      "url": "https://www.hindustantimes.com/topic/haldwani/news"
+    },
+    {
       "sourceId": "source-9f3b2ef2e896b9cb",
       "url": "https://indianexpress.com/section/cities/delhi"
     },
     {
+      "sourceId": "source-9ffb845e84763c88",
+      "url": "https://realty.economictimes.indiatimes.com/tag/vrindavan"
+    },
+    {
       "sourceId": "source-a074a782eca0b33b",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/7503091.cms"
+    },
+    {
+      "sourceId": "source-a0cc72e169084acb",
+      "url": "https://eastmojo.com/meghalaya-news"
     },
     {
       "sourceId": "source-a1168f8a7328393a",
@@ -1816,12 +2312,20 @@
       "url": "https://gcda.kerala.gov.in"
     },
     {
+      "sourceId": "source-a36fddbd0d90e4a0",
+      "url": "https://realty.economictimes.indiatimes.com/tag/nagpur"
+    },
+    {
       "sourceId": "source-a396d591e4b2803f",
       "url": "https://indianexpress.com/section/cities/chennai"
     },
     {
       "sourceId": "source-a39ca9a845bd33e3",
       "url": "https://infra.economictimes.indiatimes.com/rss/economy"
+    },
+    {
+      "sourceId": "source-a4337555a06f9320",
+      "url": "https://www.bing.com/news/search?q=%28Sankoo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-a4fbd86de821babe",
@@ -1856,12 +2360,24 @@
       "url": "https://realty.economictimes.indiatimes.com/rss/lateststories"
     },
     {
+      "sourceId": "source-a61a85d0a4fe91bf",
+      "url": "https://realty.economictimes.indiatimes.com/tag/bhubaneswar"
+    },
+    {
       "sourceId": "source-a666553e888c987b",
       "url": "https://cidco.maharashtra.gov.in/Page?Token=1C64F4F8470"
     },
     {
       "sourceId": "source-a67efd5276a5e6f2",
       "url": "https://www.patrika.com/damoh-news"
+    },
+    {
+      "sourceId": "source-a6d3c28c8cea4cc1",
+      "url": "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-a6fbd0ebfa2783c4",
+      "url": "https://realty.economictimes.indiatimes.com/tag/agra"
     },
     {
       "sourceId": "source-a713949ae91d1194",
@@ -1912,6 +2428,10 @@
       "url": "https://hsiidc.etenders.in"
     },
     {
+      "sourceId": "source-aae04195f18493c9",
+      "url": "https://www.bing.com/news/search?q=%28Udhampur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-ab1441c2d0aab790",
       "url": "https://www.mahametro.org"
     },
@@ -1948,6 +2468,10 @@
       "url": "https://realty.economictimes.indiatimes.com/tag/greater%2Bnoida%2Bauthority"
     },
     {
+      "sourceId": "source-ad0464c549661b54",
+      "url": "https://himachalwatcher.com/feed"
+    },
+    {
       "sourceId": "source-ad39aeec46b44ddf",
       "url": "https://www.niairport.in/en/company/news/overview/news-overview"
     },
@@ -1976,6 +2500,10 @@
       "url": "https://www.bda.gov.in/archiveTender"
     },
     {
+      "sourceId": "source-afc4bfe6ae7c609d",
+      "url": "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-b069d46ed5de0b0a",
       "url": "https://www.hindustantimes.com/feeds/rss/cities/lucknow-news/rssfeed.xml"
     },
@@ -1994,6 +2522,10 @@
     {
       "sourceId": "source-b1453969ace75992",
       "url": "https://rera.telangana.gov.in/SUOMOTU-TG-RERA-15121976ORDERS"
+    },
+    {
+      "sourceId": "source-b1ba7c60e73d88ae",
+      "url": "https://www.hindustantimes.com/topic/gaya/news"
     },
     {
       "sourceId": "source-b1c0a9555a815997",
@@ -2056,12 +2588,20 @@
       "url": "https://www.jagran.com/uttar-pradesh/jhansi-city"
     },
     {
+      "sourceId": "source-b7b40dd925f185db",
+      "url": "https://www.bing.com/news/search?q=%28Berhampur+OR+Balasore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-b80e7c4a794e0b06",
       "url": "https://www.dlf.in/investor"
     },
     {
       "sourceId": "source-b85c31a004dc5391",
       "url": "https://api.livehindustan.com/feeds/rss/business/real-estate/rssfeed.xml"
+    },
+    {
+      "sourceId": "source-b89fee5d66a3ddd9",
+      "url": "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-b93f644fcac0e5d9",
@@ -2072,6 +2612,10 @@
       "url": "https://www.patrika.com/udaipur-news"
     },
     {
+      "sourceId": "source-b96415390e041416",
+      "url": "https://www.hindustantimes.com/topic/nagaland/news"
+    },
+    {
       "sourceId": "source-b9bc9278d35194fa",
       "url": "https://torbitrealty.com/category/news/city-updates/gurugram"
     },
@@ -2080,12 +2624,24 @@
       "url": "https://www.esakal.com/topic/jalna"
     },
     {
+      "sourceId": "source-bab7d4a8f31e8adb",
+      "url": "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-bafe11bb39571bdf",
       "url": "https://infra.economictimes.indiatimes.com/rss/construction"
     },
     {
+      "sourceId": "source-bb3dbe62f1494621",
+      "url": "https://realty.economictimes.indiatimes.com/tag/pune"
+    },
+    {
       "sourceId": "source-bb66beab33995794",
       "url": "https://www.amarujala.com/rss/faridabad.xml"
+    },
+    {
+      "sourceId": "source-bc9a2bceb7a6c1e5",
+      "url": "https://theshillongtimes.com/feed"
     },
     {
       "sourceId": "source-bcc812dd104e763d",
@@ -2100,8 +2656,16 @@
       "url": "https://rera.telangana.gov.in/amavlnjoiu7532845972-TG-RERA-74698ijgsdfjgbi349529"
     },
     {
+      "sourceId": "source-bd208811a97f2b33",
+      "url": "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-bd7674d2df65d10a",
       "url": "https://www.nhb.org.in/en/media-corner/media-press-releases"
+    },
+    {
+      "sourceId": "source-bd8c36eed8273838",
+      "url": "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-bdbefca42bbe0bc0",
@@ -2116,6 +2680,10 @@
       "url": "https://indianexpress.com/section/cities/guwahati"
     },
     {
+      "sourceId": "source-be2fa2b5d0f35fbb",
+      "url": "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-be82a9f394893307",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
     },
@@ -2124,12 +2692,24 @@
       "url": "https://realty.economictimes.indiatimes.com/news/residential"
     },
     {
+      "sourceId": "source-beb79a28e2c79b19",
+      "url": "https://realty.economictimes.indiatimes.com/tag/nashik"
+    },
+    {
       "sourceId": "source-bef5c9f33907ebb3",
       "url": "https://www.patrika.com/pali-news"
     },
     {
+      "sourceId": "source-bf2da1296b13b579",
+      "url": "https://www.bing.com/news/search?q=%28Wokha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-bf4a8258eb785191",
       "url": "https://www.jagran.com/uttar-pradesh/meerut-city"
+    },
+    {
+      "sourceId": "source-bf6257a57b0d79cd",
+      "url": "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-bf9ef90157bd7226",
@@ -2208,12 +2788,24 @@
       "url": "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
     },
     {
+      "sourceId": "source-c597d2250ce39815",
+      "url": "https://eastmojo.com/manipur-news"
+    },
+    {
+      "sourceId": "source-c624a5468b2d68da",
+      "url": "https://eastmojo.com/mizoram-news"
+    },
+    {
       "sourceId": "source-c665e245638011af",
       "url": "https://publish.tribuneindia.com/state/haryana/feed"
     },
     {
       "sourceId": "source-c70d152914837e28",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/442002.cms"
+    },
+    {
+      "sourceId": "source-c73e1ee021f66865",
+      "url": "https://realty.economictimes.indiatimes.com/tag/ahmedabad"
     },
     {
       "sourceId": "source-c7d973a10c046b5f",
@@ -2292,6 +2884,10 @@
       "url": "https://www.centralpark.in/media.php"
     },
     {
+      "sourceId": "source-cf781892423c4752",
+      "url": "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-cf81466ae1eed46c",
       "url": "https://www.newindianexpress.com/cities/bengaluru"
     },
@@ -2316,6 +2912,10 @@
       "url": "https://www.mmrcl.com/en/content/press-releases"
     },
     {
+      "sourceId": "source-d1ce1cb7c025c193",
+      "url": "https://www.bing.com/news/search?q=%28Tinsukia%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-d1da90d80302e378",
       "url": "https://www.jagran.com/uttar-pradesh/varanasi-city"
     },
@@ -2330,6 +2930,14 @@
     {
       "sourceId": "source-d27b544b2f5501e0",
       "url": "https://www.nicdc.in"
+    },
+    {
+      "sourceId": "source-d2e6610e6a68676f",
+      "url": "https://andamansheekha.com"
+    },
+    {
+      "sourceId": "source-d39681436dd7e85a",
+      "url": "https://realty.economictimes.indiatimes.com/tag/mangaluru"
     },
     {
       "sourceId": "source-d3d4e6c68539caec",
@@ -2376,6 +2984,10 @@
       "url": "https://indianexpress.com/section/cities/thiruvananthapuram"
     },
     {
+      "sourceId": "source-d802b3f30cbe1bb4",
+      "url": "https://www.bing.com/news/search?q=%28Purnia%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-d8886d6e04a3f7b6",
       "url": "https://residex.nhbonline.org.in"
     },
@@ -2384,12 +2996,20 @@
       "url": "https://in.esr.com/newsroom/news"
     },
     {
+      "sourceId": "source-d9608ffa8b857283",
+      "url": "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-d973eaed1ffbcba2",
       "url": "https://indianexpress.com/section/cities/patna"
     },
     {
       "sourceId": "source-d97c1b23a5f5de0b",
       "url": "https://www.brookfieldindiareit.in/stock-exchange-filings#Stock-Exchange-Filings"
+    },
+    {
+      "sourceId": "source-d9a01238c12031fd",
+      "url": "https://realty.economictimes.indiatimes.com/tag/indore"
     },
     {
       "sourceId": "source-d9fc81180d65a193",
@@ -2432,6 +3052,10 @@
       "url": "https://www.omaxe.com/investor/other-disclosures"
     },
     {
+      "sourceId": "source-dbb6951435aef73b",
+      "url": "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-dbccf470ef598275",
       "url": "https://www.rera.mp.gov.in"
     },
@@ -2452,6 +3076,10 @@
       "url": "https://realty.economictimes.indiatimes.com/rss/industry"
     },
     {
+      "sourceId": "source-deb3d1e5a7fd3590",
+      "url": "https://www.bing.com/news/search?q=%28%22Delhi+NCR%22+OR+Delhi+OR+%22New+Delhi%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-debc5f7ea1a8de14",
       "url": "https://www.patrika.com/burhanpur-news"
     },
@@ -2464,8 +3092,28 @@
       "url": "https://indianexpress.com/section/cities/baroda"
     },
     {
+      "sourceId": "source-df24ba753474db73",
+      "url": "https://www.bing.com/news/search?q=%28Vapi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-df511698860ac294",
+      "url": "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-dfb3328116835f9b",
+      "url": "https://www.indiatvnews.com/topic/lakshadweep"
+    },
+    {
+      "sourceId": "source-e00bdfe1c0360601",
+      "url": "https://realty.economictimes.indiatimes.com/tag/raipur"
+    },
+    {
       "sourceId": "source-e05617a306e169b9",
       "url": "https://indianexpress.com/section/cities/navi-mumbai"
+    },
+    {
+      "sourceId": "source-e06e1188df370999",
+      "url": "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-e0bc2624ee49e873",
@@ -2478,6 +3126,10 @@
     {
       "sourceId": "source-e0cb60d35f60526b",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/4118245.cms"
+    },
+    {
+      "sourceId": "source-e10a3939e4d2b160",
+      "url": "https://realty.economictimes.indiatimes.com/tag/hyderabad"
     },
     {
       "sourceId": "source-e158653ac8a1cd96",
@@ -2508,6 +3160,14 @@
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms"
     },
     {
+      "sourceId": "source-e3a5a2e3acd38e2e",
+      "url": "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-e3bee07cb621e97c",
+      "url": "https://www.telegraphindia.com/west-bengal"
+    },
+    {
       "sourceId": "source-e3dd159121bb9bf8",
       "url": "https://www.tribuneindia.com/topic/real-estate"
     },
@@ -2516,8 +3176,16 @@
       "url": "https://indianexpress.com/section/business/banking-and-finance"
     },
     {
+      "sourceId": "source-e4448710223a1b9b",
+      "url": "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-e4cff614bad560a8",
       "url": "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    },
+    {
+      "sourceId": "source-e4ebf98557ba5016",
+      "url": "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-e538b8d265fb17ba",
@@ -2542,6 +3210,10 @@
     {
       "sourceId": "source-e699c4999c217565",
       "url": "https://www.patrika.com/sagar-news"
+    },
+    {
+      "sourceId": "source-e6cb3a9009aae790",
+      "url": "https://morungexpress.com/feed"
     },
     {
       "sourceId": "source-e82bc3f2658867db",
@@ -2580,6 +3252,10 @@
       "url": "https://www.grinfra.com/intimations-under-regulation-30"
     },
     {
+      "sourceId": "source-ea63c71f1f1b7cdd",
+      "url": "https://realty.economictimes.indiatimes.com/tag/mumbai"
+    },
+    {
       "sourceId": "source-ea7427c046ceb95c",
       "url": "https://www.hindustantimes.com/feeds/rss/cities/bengaluru-news/rssfeed.xml"
     },
@@ -2604,6 +3280,10 @@
       "url": "https://www.irb.co.in/home/press-release"
     },
     {
+      "sourceId": "source-eb61741013d809a0",
+      "url": "https://www.hindustantimes.com/topic/mizoram/news"
+    },
+    {
       "sourceId": "source-ebe1ab1a6fc4b4d7",
       "url": "https://m3mindia.com/media"
     },
@@ -2612,8 +3292,16 @@
       "url": "https://www.aai.aero/en/media/latest-news"
     },
     {
+      "sourceId": "source-ec1b012a253bac95",
+      "url": "https://indiatodayne.in/arunachal-pradesh"
+    },
+    {
       "sourceId": "source-ecec6904b8979a75",
       "url": "https://www.prateekgroup.com/blog"
+    },
+    {
+      "sourceId": "source-ed6ceee0d9da900b",
+      "url": "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     },
     {
       "sourceId": "source-ede1b5b075841df9",
@@ -2632,6 +3320,10 @@
       "url": "https://www.gulshangroup.com"
     },
     {
+      "sourceId": "source-ef5260edc96c00c1",
+      "url": "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-ef58c5cb89515664",
       "url": "https://www.jagran.com/haryana/rohtak"
     },
@@ -2640,8 +3332,20 @@
       "url": "https://www.hiranandani.com/media-press-release.aspx"
     },
     {
+      "sourceId": "source-efe09b8297636195",
+      "url": "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
+      "sourceId": "source-efe0cc2105c49aaf",
+      "url": "https://realty.economictimes.indiatimes.com/tag/vadodara"
+    },
+    {
       "sourceId": "source-f09bba862442085f",
       "url": "https://www.mhada.gov.in"
+    },
+    {
+      "sourceId": "source-f10d54be9e6805b3",
+      "url": "https://realty.economictimes.indiatimes.com/tag/kolkata"
     },
     {
       "sourceId": "source-f13d4757d32076c7",
@@ -2680,6 +3384,10 @@
       "url": "https://maharera.mahaonline.gov.in"
     },
     {
+      "sourceId": "source-f36020bc7046cdb1",
+      "url": "https://www.hindustantimes.com/topic/shillong/news"
+    },
+    {
       "sourceId": "source-f3857c0b92c8e467",
       "url": "https://www.acegroupindia.com"
     },
@@ -2702,6 +3410,10 @@
     {
       "sourceId": "source-f535177838dc3512",
       "url": "https://rera.bihar.gov.in/Newsarticles.aspx"
+    },
+    {
+      "sourceId": "source-f545e144e1014b92",
+      "url": "https://realty.economictimes.indiatimes.com/tag/dholera"
     },
     {
       "sourceId": "source-f5493878540a29b2",
@@ -2728,6 +3440,18 @@
       "url": "https://www.jagran.com/haryana/rewari"
     },
     {
+      "sourceId": "source-f815c380f391a90d",
+      "url": "https://eastmojo.com/arunachal-pradesh-news"
+    },
+    {
+      "sourceId": "source-f82fd70715ffb67c",
+      "url": "https://www.hindustantimes.com/topic/srinagar/news"
+    },
+    {
+      "sourceId": "source-f8deb1e422b9883d",
+      "url": "https://www.bing.com/news/search?q=%28Thoubal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-f92f012650116bc1",
       "url": "https://navaraipuratalnagar.com"
     },
@@ -2744,8 +3468,16 @@
       "url": "https://www.suratmunicipal.gov.in/Information/pressreleases"
     },
     {
+      "sourceId": "source-fa5284957dbc39f6",
+      "url": "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-fa6e17f833a2e8ff",
       "url": "https://www.cnbctv18.com/real-estate"
+    },
+    {
+      "sourceId": "source-fb7a104160c166d1",
+      "url": "https://realty.economictimes.indiatimes.com/tag/kanpur"
     },
     {
       "sourceId": "source-fb89f87a22a066c3",
@@ -2768,6 +3500,10 @@
       "url": "https://rera.punjab.gov.in/circulars.html"
     },
     {
+      "sourceId": "source-fc4d8207cd7ea4b6",
+      "url": "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    },
+    {
       "sourceId": "source-fc72e4c6176af6fc",
       "url": "https://www.yamunaexpresswayauthority.com/web/announcement"
     },
@@ -2782,6 +3518,14 @@
     {
       "sourceId": "source-fd64501682e9e051",
       "url": "https://marathi.abplive.com/news/pune/feed"
+    },
+    {
+      "sourceId": "source-fdcac652d7cc44b1",
+      "url": "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    },
+    {
+      "sourceId": "source-fe4cf2d6cf6775c5",
+      "url": "https://www.hindustantimes.com/topic/ladakh/news"
     },
     {
       "sourceId": "source-fe633b7375aeafc3",
