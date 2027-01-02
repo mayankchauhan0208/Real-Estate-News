@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T06:22:50.548Z",
+  "updatedAt": "2027-01-02T06:22:53.231Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25290,7 +25290,7 @@
     },
     {
       "claimId": "436abdee-5dd8-4d11-ad8e-f6d1de98d2e9",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/industry/delhi-development-body-signs-agreement-with-developer-entities-for-land-pooling-policy/137239309",
         "title-city:delhi development body signs agreement with developer entities for land pooling policy|new_delhi",
@@ -25310,7 +25310,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T06:22:50.548Z",
-      "expiresAt": "2027-01-02T06:37:50.548Z"
+      "expiresAt": "2027-01-02T06:37:50.548Z",
+      "finalizedAt": "2027-01-02T06:22:53.231Z"
     }
   ]
 }
