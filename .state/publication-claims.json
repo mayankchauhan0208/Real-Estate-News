@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:54:31.690Z",
+  "updatedAt": "2027-01-02T08:54:40.931Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25366,6 +25366,32 @@
       "claimedAt": "2027-01-02T08:54:29.188Z",
       "expiresAt": "2027-01-02T09:09:29.188Z",
       "finalizedAt": "2027-01-02T08:54:31.690Z"
+    },
+    {
+      "claimId": "9a23fd60-6201-4317-9294-e6633c0f9ca1",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://ndtv.in/utility-news/purnia-satellite-township-spanning-26000-acres-will-be-established-located-near-an-patna-expressway-and-an-airport-12527361",
+        "title-city:प र ण य म 26000 एकड म बस ग नई ट उनश प एक सप र सव और एयरप र ट|purnia",
+        "dedupe:c243f1c66286499ccc3a1567bc6c36474ecd94e64dfe762f623f958d8fcfb81e",
+        "dedupe:5f94ef5a8bbbd71b6241ae9ff59d3d3ded293678c068e8d565055d68b9d89e38",
+        "dedupe:120f91163f7ca67af27f97824ea38369fb6b635eee3d1acb155b578dccf1b092",
+        "dedupe:d29818034cb0c890d0fa584d35e150e13d2fc2fbadd29df93b963a3a7927f030",
+        "dedupe:48c9b0d29f4fdd5f0de38452fa555c795917fac14f1b28b7a136eebf7a464e0a",
+        "dedupe:ecc1feee8d04d16c11a3cfd6b2a704e7627cd1af22ba6be9cb4eb0375cd049cf"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "purnia",
+      "displayTitle": "पूर्णिया में 26000 एकड़ में बसेगी नई टाउनशिप, एक्सप्रेसवे और एयरपोर्ट ...",
+      "canonicalEventCity": "purnia",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "purnia"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T08:54:40.931Z",
+      "expiresAt": "2027-01-02T09:09:40.931Z"
     }
   ]
 }
