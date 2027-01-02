@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:54:29.188Z",
+  "updatedAt": "2027-01-02T08:54:31.690Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25342,7 +25342,7 @@
     },
     {
       "claimId": "6f641afc-1f03-4214-9cac-9ce546440846",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://kannada.oneindia.com/news/bengaluru/bengaluru-property-dk-shivakumar-s-big-announcement-for-property-owners-online-platform-for-drc-an-478975.html",
         "title-city:bengaluru property ಆಸ ತ ದ ರರ ಗ ಡ ಕ ಶ ವಕ ಮ ರ ಗ ಡ ನ ಯ ಸ ಡ ಆರ ಸ ಟ ಡ ಆರ ಗ ಆನ ಲ ನ ವ ದ ಕ|bangalore",
@@ -25364,7 +25364,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T08:54:29.188Z",
-      "expiresAt": "2027-01-02T09:09:29.188Z"
+      "expiresAt": "2027-01-02T09:09:29.188Z",
+      "finalizedAt": "2027-01-02T08:54:31.690Z"
     }
   ]
 }
