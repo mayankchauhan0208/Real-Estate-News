@@ -4,6 +4,17 @@ import { getDashboardState } from "../src/admin-server.js";
 
 const outputPath = path.resolve("admin", "static-state.json");
 const state = await getDashboardState();
+// The hosted snapshot is committed after every run, so keep it small: the
+// rejected-articles audit list needs only what the admin page shows (about
+// 20 MB of full article text otherwise went into git each hour).
+const keep = ["title", "cityCode", "sourceName", "postedBy", "publishedAt", "newsLink"];
+for (const report of state.reports || []) {
+  if (!Array.isArray(report.rejectedArticles)) continue;
+  report.rejectedArticles = report.rejectedArticles.map((item) => {
+    const article = item.article || item;
+    return { article: Object.fromEntries(keep.filter((key) => article[key] != null).map((key) => [key, article[key]])), reasons: item.reasons || [] };
+  });
+}
 state.staticExport = true;
 state.generatedFor = "github-pages";
 await fs.writeFile(outputPath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
