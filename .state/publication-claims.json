@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:55:06.951Z",
+  "updatedAt": "2027-01-02T08:55:16.049Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25447,6 +25447,32 @@
       "claimedAt": "2027-01-02T08:55:04.117Z",
       "expiresAt": "2027-01-02T09:10:04.117Z",
       "finalizedAt": "2027-01-02T08:55:06.951Z"
+    },
+    {
+      "claimId": "2652ebf0-ae29-4a61-bfab-6a74d048ff84",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://jagran.com/haryana/kurukshetra-28-km-120-2027-40487799.html",
+        "title-city:28 km ब ईप स 120 कर ड क व श र म ग ह और मह भ रत थ म पर च क नए स ल 2027 म बदल ग क र क ष त र क तस व र|kurukshetra",
+        "dedupe:54a5866e23ba7749e20b245036148ee291d9413a747308770b3b69cd891cf062",
+        "dedupe:25334bdd15291a2990b65b4fbb88b75cf3c6c1e0f20ce4e8439876d1a7d6d75b",
+        "dedupe:a9b4934364871d49619a996f1ec900b56cd47f7a429ed81985887837274ae7d5",
+        "dedupe:b3651dca5afd36901fd9a634e8de5a34e98e7bb8989104cf9120ae64e6ffd455",
+        "dedupe:5a855c51c6c3adfcf3b0dc515a7a619549ce372d656c45ac9aff1627898836c1",
+        "dedupe:2cbe92ba8548aa12220304292ce2a00b8b48e340ac644fd69a3dac8c2db47a3c"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "kurukshetra",
+      "displayTitle": "28 KM बाईपास, 120 करोड़ का विश्राम गृह और महाभारत थीम पर चौक... नए साल 2027 में बदलेगी कुरुक्षेत्र की तस्वीर",
+      "canonicalEventCity": "kurukshetra",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "kurukshetra"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T08:55:16.049Z",
+      "expiresAt": "2027-01-02T09:10:16.049Z"
     }
   ]
 }
