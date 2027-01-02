@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T11:05:31.105Z",
+  "updatedAt": "2027-01-02T12:09:22.150Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25582,6 +25582,32 @@
       "claimedAt": "2027-01-02T11:05:28.729Z",
       "expiresAt": "2027-01-02T11:20:28.729Z",
       "finalizedAt": "2027-01-02T11:05:31.105Z"
+    },
+    {
+      "claimId": "47412722-d913-420f-93a6-d84ac069818f",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://proppuls.in/patancheru-villa-market-isnapur-rudraram-mutangi-chitkul",
+        "title-city:patancheru corridor attracts villa homebuyers|hyderabad",
+        "dedupe:342484831562156a6b1dce2b068cb0889eb6d65f5771faa3a051eb112089ef2a",
+        "dedupe:c8760dbb5912d0d59387823cb84179678530048e0ee5d5d9022846bbc69aefd9",
+        "dedupe:7202b8716ce6458e2e8177e1948bd25bc7738789e5cef920822123b594c8d298",
+        "dedupe:6b7f72c27bb9a87ca03d47bd28bb75ea6625f97784cf6550fe61ef242439931e",
+        "dedupe:8756d43c3f6aa018222d7df5203f9fc36baab0b409c3175f7fa65959a38fa713",
+        "dedupe:5a9a88d1cca65b25fa48cfc9f370fd7fe5d782ff3417d04191401d7e9d45647f"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "hyderabad",
+      "displayTitle": "Patancheru corridor attracts villa homebuyers",
+      "canonicalEventCity": "hyderabad",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "hyderabad"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T12:09:22.150Z",
+      "expiresAt": "2027-01-02T12:24:22.150Z"
     }
   ]
 }
