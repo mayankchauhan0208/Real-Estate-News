@@ -2,6 +2,8 @@ import { createArticleCache } from "./article-cache.js";
 import { createStoryMatcher } from "./story-match.js";
 import { createEditor, decisionUrlKey, readDecisions } from "./editor-decisions.js";
 import { reviewWithAi } from "./ai-review.js";
+import { publishGuardReason } from "./publish-guard.js";
+import { NOT_APP_CITIES, fromAppCityCode, toAppCityCode } from "./app-city-codes.js";
 import crypto from "node:crypto";
 import { execFile as execFileCallback } from "node:child_process";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
@@ -1881,17 +1883,14 @@ function getSourceRecoveryAliases(sourceUrl) {
         return [
           ...configuredAliases,
           ...hostAliases,
-          `https://www.hindustantimes.com/feeds/rss/cities/${citySlug}-news/rssfeed.xml`,
-          "https://realty.economictimes.indiatimes.com/rss/topstories"
+          `https://www.hindustantimes.com/feeds/rss/cities/${citySlug}-news/rssfeed.xml`
         ];
       }
 
-      return [
-        ...configuredAliases,
-        ...hostAliases,
-        "https://realty.economictimes.indiatimes.com/rss/topstories",
-        "https://infra.economictimes.indiatimes.com/rss/urban-infrastructure"
-      ];
+      // A failed regional section (e.g. north-east-india/assam) must not be
+      // replaced by a national feed: its stories would arrive labelled as that
+      // region's source. National feeds are configured as sources of their own.
+      return [...configuredAliases, ...hostAliases];
     }
   } catch {
     // The primary source URL is validated elsewhere; keep configured aliases for malformed inputs.
@@ -3785,6 +3784,26 @@ function normalizeArticleUrlForDedupe(rawUrl = "") {
   }
 }
 
+// Scripts people read in each state or UT. Devanagari covers Hindi and Marathi.
+const stateScripts = {
+  "Uttar Pradesh": ["Devanagari"], "Madhya Pradesh": ["Devanagari"], "Rajasthan": ["Devanagari"],
+  "Haryana": ["Devanagari"], "Bihar": ["Devanagari"], "Jharkhand": ["Devanagari"], "Chhattisgarh": ["Devanagari"],
+  "Uttarakhand": ["Devanagari"], "Himachal Pradesh": ["Devanagari"], "Delhi": ["Devanagari"],
+  "Chandigarh": ["Devanagari", "Gurmukhi"], "Punjab": ["Gurmukhi", "Devanagari"],
+  "Jammu and Kashmir": ["Devanagari"], "Maharashtra": ["Devanagari"], "Goa": ["Devanagari"],
+  "Gujarat": ["Gujarati"], "Dadra and Nagar Haveli and Daman and Diu": ["Gujarati"],
+  "Tamil Nadu": ["Tamil"], "Puducherry": ["Tamil"], "Karnataka": ["Kannada"],
+  "Andhra Pradesh": ["Telugu"], "Telangana": ["Telugu"], "Kerala": ["Malayalam"], "Lakshadweep": ["Malayalam"],
+  "West Bengal": ["Bengali"], "Tripura": ["Bengali"], "Assam": ["Bengali"], "Odisha": ["Odia"]
+};
+const cityStateByCode = new Map(workbookCityRules.map((rule) => [rule.code, rule.state]));
+
+function isNativeLanguageForCity(article = {}) {
+  const { language, script } = detectArticleLanguage(article);
+  if (!language || language === "en" || language === "not-captured") return false;
+  return (stateScripts[cityStateByCode.get(article.cityCode)] || []).includes(script);
+}
+
 function detectArticleLanguage(article = {}) {
   const text = `${article.title || ""} ${article.description || ""} ${article.articleText || ""}`.normalize("NFKC");
   const scripts = [
@@ -4133,7 +4152,9 @@ function cleanPublisherName(value = "", sourceUrl = "") {
     .at(-1)
     ?.replace(/\s*:\s*(latest|breaking).*$/i, "")
     .trim()
-    .slice(0, 48) || text.slice(0, 48);
+    .slice(0, 48) || text.slice(0, 48) || hostPublisher;
+  // Last resort above: the site's own domain, so a story whose feed names no
+  // publisher (news-search feeds, some local sites) is not dropped for it.
 }
 
 function getFallbackLogo(sourceUrl) {
@@ -6883,7 +6904,7 @@ function toApiPayload(article) {
   return {
     title: cleanTitle(article.title),
     description: cleanText(article.description, 180) || cleanTitle(article.title),
-    cityCode: article.cityCode,
+    cityCode: toAppCityCode(article),
     isActive: article.isActive,
     newsLink: article.newsLink,
     thumbnailImage,
@@ -7903,8 +7924,12 @@ function computeRejectionReasons(article, sentIds) {
     reasons.push("filter 18: source mode OFF");
   }
 
-  // Review-mode regional sources require an explicit editorial decision.
-  if (article.sourceMode === "ACTIVE_FOR_REVIEW" && !trustedRegionalHosts.has(articleHost(article.newsLink))) {
+  // Review-mode regional sources require an explicit editorial decision,
+  // except a story in the language of its own city's region (Hindi for a
+  // Hindi-belt city, Marathi for Maharashtra, Tamil for Tamil Nadu...), which
+  // the owner has approved for automatic publishing.
+  if (article.sourceMode === "ACTIVE_FOR_REVIEW" && !trustedRegionalHosts.has(articleHost(article.newsLink)) &&
+      !isNativeLanguageForCity(article)) {
     reasons.push("review: source requires editorial approval");
   }
 
@@ -8224,7 +8249,7 @@ async function reconcileRemoteSentIds() {
     const items = Array.isArray(pageData?.content) ? pageData.content : Array.isArray(pageData) ? pageData : [];
     for (const item of items) {
       for (const id of articleDedupeIds({
-        cityCode: item.cityCode || item.city || "",
+        cityCode: fromAppCityCode(item.cityCode || item.city || ""),
         newsLink: item.newsLink || item.url || "",
         title: item.title || ""
       })) ids.add(id);
@@ -8234,6 +8259,30 @@ async function reconcileRemoteSentIds() {
     if (items.length === 0 || (totalPages && page + 1 >= totalPages) || items.length < pageSize) break;
   }
   return { enabled: true, fetched: ids.size, pages, ids };
+}
+
+// News-search feeds (Bing News RSS) list stories from any publisher for a
+// city query; their item links go through a click-tracking redirect.
+function isNewsSearchFeedUrl(sourceUrl = "") {
+  try {
+    const url = new URL(sourceUrl);
+    return /(^|\.)bing\.com$/i.test(url.hostname) && url.pathname.startsWith("/news/search");
+  } catch {
+    return false;
+  }
+}
+
+function unwrapNewsSearchLink(link = "") {
+  try {
+    const url = new URL(link);
+    if (/(^|\.)bing\.com$/i.test(url.hostname) && url.searchParams.get("url")) {
+      const target = new URL(url.searchParams.get("url"));
+      if (["http:", "https:"].includes(target.protocol)) return target.toString();
+    }
+  } catch {
+    // Not a URL we can unwrap; keep it as it is.
+  }
+  return link;
 }
 
 async function fetchFeed(sourceUrl, options = {}) {
@@ -8251,8 +8300,9 @@ async function fetchFeed(sourceUrl, options = {}) {
   const publisherLogo = pickFirst(getPublisherLogo(feed), getFallbackLogo(sourceUrl));
   const feedItems = feed.items.slice(0, getMaxItemsPerSource());
 
+  const newsSearchFeed = isNewsSearchFeedUrl(sourceUrl);
   return mapWithConcurrency(feedItems, getArticleMetadataConcurrency(), async (item) => {
-    const newsLink = item.link || item.guid;
+    const newsLink = unwrapNewsSearchLink(item.link || item.guid);
     const metadata = newsLink ? await fetchArticleMetadataWithTimeout(newsLink, {}, options) : {};
     const publishedAt = metadata.publishedAt || item.isoDate || item.pubDate || null;
     const rawArticle = {
@@ -8263,8 +8313,9 @@ async function fetchFeed(sourceUrl, options = {}) {
       articleText: stripHtml(metadata.articleText || ""),
       newsLink,
       thumbnailImage: absoluteUrl(metadata.thumbnailImage || getThumbnail(item), newsLink || sourceUrl),
-      postedBy: source,
-      postedByLogo: publisherLogo,
+      // A news-search feed is not the publisher: credit the article's own site.
+      postedBy: newsSearchFeed ? "" : source,
+      postedByLogo: newsSearchFeed && isHttpUrl(newsLink) ? getFallbackLogo(newsLink) : publisherLogo,
       publishedAt,
       fetchedAt: new Date().toISOString()
     };
@@ -11938,6 +11989,16 @@ async function main() {
   const storyMatcher = createStoryMatcher(publishedClaims);
 
   for (const article of articlesToPush) {
+    const guardReason = NOT_APP_CITIES.has(article.cityCode) ? `"${article.cityCode}" is not a city in the app` : publishGuardReason(article, {
+      backfill: backfillMode,
+      blockHindi: getBooleanEnv("BLOCK_HINDI_HEADLINES", false),
+      maxAgeDays: Number(env("PUBLISH_MAX_AGE_DAYS") || 7)
+    });
+    if (guardReason) {
+      missedNewsCandidates.push({ article, reasons: [`filter 22: final headline check (${guardReason})`] });
+      console.log(`Final headline check held back (${article.cityCode}): ${article.title} | ${guardReason}`);
+      continue;
+    }
     const story = { title: article.title, city: article.cityCode, at: Date.now() };
     const approvedByEditor = editor.decisionFor(article) === "approve";
     const repeated = approvedByEditor ? null : storyMatcher.find(story);
@@ -12189,6 +12250,8 @@ export {
   assertRunModeContract,
   isLikelyFeedUrl,
   getFeedFallbackPageUrl,
+  isNewsSearchFeedUrl,
+  unwrapNewsSearchLink,
   getResponseBodyMaxBytes,
   getSourceRecoveryAliases,
   rankCoveragePriorityUrls,
@@ -12199,6 +12262,7 @@ export {
   articleDedupeIds,
   normalizeArticleUrlForDedupe,
   detectArticleLanguage,
+  isNativeLanguageForCity,
   isAllowedSource,
   isNegativeNews,
   classifyOfficialReraEvent,

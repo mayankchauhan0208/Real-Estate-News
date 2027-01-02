@@ -2028,6 +2028,739 @@ export const workbookCityRules = [
     "keywords": [
       "firozabad"
     ]
+  },
+  // Added 2027-01-02: every city live in the Brokket app is covered.
+  {
+    "code": "guntur",
+    "state": "Andhra Pradesh",
+    "name": "Guntur",
+    "keywords": [
+      "guntur",
+      "గుంటూరు",
+      "amaravati capital region guntur"
+    ]
+  },
+  {
+    "code": "panaji",
+    "state": "Goa",
+    "name": "Goa Panaji",
+    "keywords": [
+      "panaji",
+      "panjim",
+      "पणजी"
+    ]
+  },
+  {
+    "code": "kharagpur",
+    "state": "West Bengal",
+    "name": "Kharagpur",
+    "keywords": [
+      "kharagpur",
+      "খড়্গপুর"
+    ]
+  },
+  {
+    "code": "haldwani",
+    "state": "Uttarakhand",
+    "name": "Haldwani",
+    "keywords": [
+      "haldwani",
+      "हल्द्वानी",
+      "kathgodam"
+    ]
+  },
+  {
+    "code": "kotdwar",
+    "state": "Uttarakhand",
+    "name": "Kotdwar",
+    "keywords": [
+      "kotdwar",
+      "कोटद्वार"
+    ]
+  },
+  {
+    "code": "lansdowne",
+    "state": "Uttarakhand",
+    "name": "Lansdowne",
+    "keywords": [
+      "lansdowne",
+      "लैंसडाउन"
+    ]
+  },
+  {
+    "code": "baddi",
+    "state": "Himachal Pradesh",
+    "name": "Baddi",
+    "keywords": [
+      "baddi",
+      "बद्दी",
+      "baddi-barotiwala-nalagarh",
+      "bbn industrial area"
+    ]
+  },
+  {
+    "code": "dharamshala",
+    "state": "Himachal Pradesh",
+    "name": "Dharamshala",
+    "keywords": [
+      "dharamshala",
+      "dharamsala",
+      "धर्मशाला",
+      "mcleodganj"
+    ]
+  },
+  {
+    "code": "kullu",
+    "state": "Himachal Pradesh",
+    "name": "Kullu",
+    "keywords": [
+      "kullu",
+      "कुल्लू",
+      "manali"
+    ]
+  },
+  {
+    "code": "mandi",
+    "state": "Himachal Pradesh",
+    "name": "Mandi",
+    "keywords": [
+      "mandi district",
+      "mandi town",
+      "mandi himachal",
+      "mandi, himachal",
+      "mandi city"
+    ]
+  },
+  {
+    "code": "bhagalpur",
+    "state": "Bihar",
+    "name": "Bhagalpur",
+    "keywords": [
+      "bhagalpur",
+      "भागलपुर"
+    ]
+  },
+  {
+    "code": "darbhanga",
+    "state": "Bihar",
+    "name": "Darbhanga",
+    "keywords": [
+      "darbhanga",
+      "दरभंगा"
+    ]
+  },
+  {
+    "code": "gaya",
+    "state": "Bihar",
+    "name": "Gaya",
+    "keywords": [
+      "gaya bihar",
+      "gaya city",
+      "gaya district",
+      "gaya ji",
+      "gayaji",
+      "bodh gaya",
+      "bodhgaya"
+    ]
+  },
+  {
+    "code": "muzaffarpur",
+    "state": "Bihar",
+    "name": "Muzaffarpur",
+    "keywords": [
+      "muzaffarpur",
+      "मुजफ्फरपुर"
+    ]
+  },
+  {
+    "code": "purnia",
+    "state": "Bihar",
+    "name": "Purnia",
+    "keywords": [
+      "purnia",
+      "purnea",
+      "पूर्णिया"
+    ]
+  },
+  {
+    "code": "jammu",
+    "state": "Jammu and Kashmir",
+    "name": "Jammu",
+    "keywords": [
+      "jammu city",
+      "jammu district",
+      "jammu, j&k",
+      "jammu development authority",
+      "jda jammu"
+    ]
+  },
+  {
+    "code": "srinagar",
+    "state": "Jammu and Kashmir",
+    "name": "Srinagar",
+    "keywords": [
+      "srinagar",
+      "श्रीनगर",
+      "srinagar smart city"
+    ]
+  },
+  {
+    "code": "anantnag",
+    "state": "Jammu and Kashmir",
+    "name": "Anantnag",
+    "keywords": [
+      "anantnag",
+      "islamabad anantnag"
+    ]
+  },
+  {
+    "code": "baramulla",
+    "state": "Jammu and Kashmir",
+    "name": "Baramulla",
+    "keywords": [
+      "baramulla",
+      "baramula"
+    ]
+  },
+  {
+    "code": "kathua",
+    "state": "Jammu and Kashmir",
+    "name": "Kathua",
+    "keywords": [
+      "kathua"
+    ]
+  },
+  {
+    "code": "udhampur",
+    "state": "Jammu and Kashmir",
+    "name": "Udhampur",
+    "keywords": [
+      "udhampur"
+    ]
+  },
+  {
+    "code": "leh",
+    "state": "Ladakh",
+    "name": "Leh",
+    "keywords": [
+      "leh",
+      "leh ladakh",
+      "leh-ladakh"
+    ]
+  },
+  {
+    "code": "kargil",
+    "state": "Ladakh",
+    "name": "Kargil",
+    "keywords": [
+      "kargil"
+    ]
+  },
+  {
+    "code": "drass",
+    "state": "Ladakh",
+    "name": "Drass",
+    "keywords": [
+      "drass",
+      "dras"
+    ]
+  },
+  {
+    "code": "nyoma",
+    "state": "Ladakh",
+    "name": "Nyoma",
+    "keywords": [
+      "nyoma"
+    ]
+  },
+  {
+    "code": "padum",
+    "state": "Ladakh",
+    "name": "Padum",
+    "keywords": [
+      "padum",
+      "zanskar"
+    ]
+  },
+  {
+    "code": "sankoo",
+    "state": "Ladakh",
+    "name": "Sankoo",
+    "keywords": [
+      "sankoo",
+      "sankoo kargil"
+    ]
+  },
+  {
+    "code": "ambassa",
+    "state": "Tripura",
+    "name": "Ambassa",
+    "keywords": [
+      "ambassa"
+    ]
+  },
+  {
+    "code": "belonia",
+    "state": "Tripura",
+    "name": "Belonia",
+    "keywords": [
+      "belonia"
+    ]
+  },
+  {
+    "code": "dharmanagar",
+    "state": "Tripura",
+    "name": "Dharmanagar",
+    "keywords": [
+      "dharmanagar"
+    ]
+  },
+  {
+    "code": "kailashahar",
+    "state": "Tripura",
+    "name": "Kailashahar",
+    "keywords": [
+      "kailashahar"
+    ]
+  },
+  {
+    "code": "udaipur_tripura",
+    "state": "Tripura",
+    "name": "Udaipur Tripura",
+    "keywords": [
+      "udaipur tripura",
+      "udaipur, tripura",
+      "gomati district"
+    ]
+  },
+  {
+    "code": "gangtok",
+    "state": "Sikkim",
+    "name": "Gangtok",
+    "keywords": [
+      "gangtok"
+    ]
+  },
+  {
+    "code": "gyalshing",
+    "state": "Sikkim",
+    "name": "Gyalshing",
+    "keywords": [
+      "gyalshing",
+      "geyzing",
+      "gyalshing district"
+    ]
+  },
+  {
+    "code": "mangan",
+    "state": "Sikkim",
+    "name": "Mangan",
+    "keywords": [
+      "mangan sikkim",
+      "mangan district",
+      "mangan, north sikkim",
+      "north sikkim"
+    ]
+  },
+  {
+    "code": "namchi",
+    "state": "Sikkim",
+    "name": "Namchi",
+    "keywords": [
+      "namchi"
+    ]
+  },
+  {
+    "code": "rangpo",
+    "state": "Sikkim",
+    "name": "Rangpo",
+    "keywords": [
+      "rangpo"
+    ]
+  },
+  {
+    "code": "singtam",
+    "state": "Sikkim",
+    "name": "Singtam",
+    "keywords": [
+      "singtam"
+    ]
+  },
+  {
+    "code": "karaikal",
+    "state": "Puducherry",
+    "name": "Karaikal",
+    "keywords": [
+      "karaikal"
+    ]
+  },
+  {
+    "code": "mahe",
+    "state": "Puducherry",
+    "name": "Mahe",
+    "keywords": [
+      "mahe puducherry",
+      "mahe pondicherry",
+      "mahé",
+      "mahe region"
+    ]
+  },
+  {
+    "code": "ozhukarai",
+    "state": "Puducherry",
+    "name": "Ozhukarai",
+    "keywords": [
+      "ozhukarai",
+      "oulgaret"
+    ]
+  },
+  {
+    "code": "yanam",
+    "state": "Puducherry",
+    "name": "Yanam",
+    "keywords": [
+      "yanam"
+    ]
+  },
+  {
+    "code": "chumoukedima",
+    "state": "Nagaland",
+    "name": "Chumoukedima",
+    "keywords": [
+      "chumoukedima",
+      "chümoukedima"
+    ]
+  },
+  {
+    "code": "dimapur",
+    "state": "Nagaland",
+    "name": "Dimapur",
+    "keywords": [
+      "dimapur"
+    ]
+  },
+  {
+    "code": "kohima",
+    "state": "Nagaland",
+    "name": "Kohima",
+    "keywords": [
+      "kohima"
+    ]
+  },
+  {
+    "code": "mokokchung",
+    "state": "Nagaland",
+    "name": "Mokokchung",
+    "keywords": [
+      "mokokchung"
+    ]
+  },
+  {
+    "code": "tuensang",
+    "state": "Nagaland",
+    "name": "Tuensang",
+    "keywords": [
+      "tuensang"
+    ]
+  },
+  {
+    "code": "wokha",
+    "state": "Nagaland",
+    "name": "Wokha",
+    "keywords": [
+      "wokha"
+    ]
+  },
+  {
+    "code": "aizawl",
+    "state": "Mizoram",
+    "name": "Aizawl",
+    "keywords": [
+      "aizawl"
+    ]
+  },
+  {
+    "code": "champhai",
+    "state": "Mizoram",
+    "name": "Champhai",
+    "keywords": [
+      "champhai"
+    ]
+  },
+  {
+    "code": "kolasib",
+    "state": "Mizoram",
+    "name": "Kolasib",
+    "keywords": [
+      "kolasib"
+    ]
+  },
+  {
+    "code": "lunglei",
+    "state": "Mizoram",
+    "name": "Lunglei",
+    "keywords": [
+      "lunglei"
+    ]
+  },
+  {
+    "code": "saitual",
+    "state": "Mizoram",
+    "name": "Saitual",
+    "keywords": [
+      "saitual"
+    ]
+  },
+  {
+    "code": "serchhip",
+    "state": "Mizoram",
+    "name": "Serchhip",
+    "keywords": [
+      "serchhip"
+    ]
+  },
+  {
+    "code": "baghmara",
+    "state": "Meghalaya",
+    "name": "Baghmara",
+    "keywords": [
+      "baghmara"
+    ]
+  },
+  {
+    "code": "jowai",
+    "state": "Meghalaya",
+    "name": "Jowai",
+    "keywords": [
+      "jowai"
+    ]
+  },
+  {
+    "code": "nongpoh",
+    "state": "Meghalaya",
+    "name": "Nongpoh",
+    "keywords": [
+      "nongpoh"
+    ]
+  },
+  {
+    "code": "shillong",
+    "state": "Meghalaya",
+    "name": "Shillong",
+    "keywords": [
+      "shillong",
+      "new shillong"
+    ]
+  },
+  {
+    "code": "tura",
+    "state": "Meghalaya",
+    "name": "Tura",
+    "keywords": [
+      "tura meghalaya",
+      "tura town",
+      "tura, meghalaya",
+      "west garo hills"
+    ]
+  },
+  {
+    "code": "williamnagar",
+    "state": "Meghalaya",
+    "name": "Williamnagar",
+    "keywords": [
+      "williamnagar"
+    ]
+  },
+  {
+    "code": "bishnupur",
+    "state": "Manipur",
+    "name": "Bishnupur",
+    "keywords": [
+      "bishnupur manipur",
+      "bishnupur district",
+      "bishnupur, manipur"
+    ]
+  },
+  {
+    "code": "churachandpur",
+    "state": "Manipur",
+    "name": "Churachandpur",
+    "keywords": [
+      "churachandpur"
+    ]
+  },
+  {
+    "code": "imphal",
+    "state": "Manipur",
+    "name": "Imphal",
+    "keywords": [
+      "imphal"
+    ]
+  },
+  {
+    "code": "kakching",
+    "state": "Manipur",
+    "name": "Kakching",
+    "keywords": [
+      "kakching"
+    ]
+  },
+  {
+    "code": "senapati",
+    "state": "Manipur",
+    "name": "Senapati",
+    "keywords": [
+      "senapati manipur",
+      "senapati district",
+      "senapati, manipur"
+    ]
+  },
+  {
+    "code": "thoubal",
+    "state": "Manipur",
+    "name": "Thoubal",
+    "keywords": [
+      "thoubal"
+    ]
+  },
+  {
+    "code": "agatti",
+    "state": "Lakshadweep",
+    "name": "Agatti",
+    "keywords": [
+      "agatti"
+    ]
+  },
+  {
+    "code": "amini",
+    "state": "Lakshadweep",
+    "name": "Amini",
+    "keywords": [
+      "amini island",
+      "amini lakshadweep"
+    ]
+  },
+  {
+    "code": "andrott",
+    "state": "Lakshadweep",
+    "name": "Andrott",
+    "keywords": [
+      "andrott",
+      "androth"
+    ]
+  },
+  {
+    "code": "kavaratti",
+    "state": "Lakshadweep",
+    "name": "Kavaratti",
+    "keywords": [
+      "kavaratti",
+      "lakshadweep"
+    ]
+  },
+  {
+    "code": "minicoy",
+    "state": "Lakshadweep",
+    "name": "Minicoy",
+    "keywords": [
+      "minicoy"
+    ]
+  },
+  {
+    "code": "itanagar",
+    "state": "Arunachal Pradesh",
+    "name": "Itanagar",
+    "keywords": [
+      "itanagar"
+    ]
+  },
+  {
+    "code": "naharlagun",
+    "state": "Arunachal Pradesh",
+    "name": "Naharlagun",
+    "keywords": [
+      "naharlagun"
+    ]
+  },
+  {
+    "code": "namsai",
+    "state": "Arunachal Pradesh",
+    "name": "Namsai",
+    "keywords": [
+      "namsai"
+    ]
+  },
+  {
+    "code": "pasighat",
+    "state": "Arunachal Pradesh",
+    "name": "Pasighat",
+    "keywords": [
+      "pasighat"
+    ]
+  },
+  {
+    "code": "tawang",
+    "state": "Arunachal Pradesh",
+    "name": "Tawang",
+    "keywords": [
+      "tawang"
+    ]
+  },
+  {
+    "code": "ziro",
+    "state": "Arunachal Pradesh",
+    "name": "Ziro",
+    "keywords": [
+      "ziro valley",
+      "ziro arunachal",
+      "ziro, arunachal"
+    ]
+  },
+  {
+    "code": "diglipur",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Diglipur",
+    "keywords": [
+      "diglipur"
+    ]
+  },
+  {
+    "code": "hut_bay",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Hut Bay",
+    "keywords": [
+      "hut bay",
+      "little andaman"
+    ]
+  },
+  {
+    "code": "mayabunder",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Mayabunder",
+    "keywords": [
+      "mayabunder"
+    ]
+  },
+  {
+    "code": "rangat",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Rangat",
+    "keywords": [
+      "rangat andaman",
+      "rangat, andaman",
+      "rangat tehsil"
+    ]
+  },
+  {
+    "code": "sri_vijaya_puram",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Sri Vijaya Puram",
+    "keywords": [
+      "sri vijaya puram",
+      "port blair",
+      "andaman and nicobar",
+      "andaman & nicobar"
+    ]
   }
 ];
 
@@ -2296,6 +3029,2630 @@ export const citySourceRules = [
     "code": "surat",
     "urls": [
       "https://indianexpress.com/section/cities/surat/"
+    ]
+  },
+  // Local and regional news sources for the cities added on 2027-01-02.
+  {
+    "code": "guntur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/guntur/news",
+      "https://www.thehansindia.com/andhra-pradesh",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml",
+      "https://rera.ap.gov.in/RERA/Views/index.html"
+    ]
+  },
+  {
+    "code": "panaji",
+    "urls": [
+      "https://rera.goa.gov.in",
+      "https://www.heraldgoa.in/"
+    ]
+  },
+  {
+    "code": "kharagpur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/kharagpur/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/kolkata-news/rssfeed.xml",
+      "https://www.telegraphindia.com/west-bengal"
+    ]
+  },
+  {
+    "code": "haldwani",
+    "urls": [
+      "https://www.hindustantimes.com/topic/haldwani/news",
+      "https://publish.tribuneindia.com/state/uttarakhand/feed",
+      "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "kotdwar",
+    "urls": [
+      "https://publish.tribuneindia.com/state/uttarakhand/feed",
+      "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "lansdowne",
+    "urls": [
+      "https://publish.tribuneindia.com/state/uttarakhand/feed",
+      "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "baddi",
+    "urls": [
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "dharamshala",
+    "urls": [
+      "https://www.hindustantimes.com/topic/dharamshala/news",
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "kullu",
+    "urls": [
+      "https://www.hindustantimes.com/topic/kullu/news",
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "mandi",
+    "urls": [
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "bhagalpur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/bhagalpur/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "darbhanga",
+    "urls": [
+      "https://www.hindustantimes.com/topic/darbhanga/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "gaya",
+    "urls": [
+      "https://www.hindustantimes.com/topic/gaya/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "muzaffarpur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/muzaffarpur/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "purnia",
+    "urls": [
+      "https://www.hindustantimes.com/topic/purnia/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "jammu",
+    "urls": [
+      "https://www.hindustantimes.com/topic/jammu/news",
+      "https://www.dailyexcelsior.com/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "srinagar",
+    "urls": [
+      "https://www.hindustantimes.com/topic/srinagar/news",
+      "https://www.dailyexcelsior.com/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "anantnag",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "baramulla",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "kathua",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "udhampur",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "leh",
+    "urls": [
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "kargil",
+    "urls": [
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "drass",
+    "urls": [
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "nyoma",
+    "urls": [
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "padum",
+    "urls": [
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "sankoo",
+    "urls": [
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "ambassa",
+    "urls": [
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "belonia",
+    "urls": [
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "dharmanagar",
+    "urls": [
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "kailashahar",
+    "urls": [
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "udaipur_tripura",
+    "urls": [
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "gangtok",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "gyalshing",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "mangan",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "namchi",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "rangpo",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "singtam",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "karaikal",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "mahe",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "ozhukarai",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "yanam",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "chumoukedima",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "dimapur",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "kohima",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "mokokchung",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "tuensang",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "wokha",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "aizawl",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "champhai",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "kolasib",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "lunglei",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "saitual",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "serchhip",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "baghmara",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "jowai",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "nongpoh",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "shillong",
+    "urls": [
+      "https://www.hindustantimes.com/topic/shillong/news",
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "tura",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "williamnagar",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "bishnupur",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "churachandpur",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "imphal",
+    "urls": [
+      "https://www.hindustantimes.com/topic/imphal/news",
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "kakching",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "senapati",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "thoubal",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "agatti",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "amini",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "andrott",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "kavaratti",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "minicoy",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "itanagar",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "naharlagun",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "namsai",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "pasighat",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "tawang",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "ziro",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "diglipur",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/"
+    ]
+  },
+  {
+    "code": "hut_bay",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/"
+    ]
+  },
+  {
+    "code": "mayabunder",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/"
+    ]
+  },
+  {
+    "code": "rangat",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/"
+    ]
+  },
+  {
+    "code": "sri_vijaya_puram",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/"
+    ]
+  },
+  // More sources (2027-01-02): Bing News search per city group, Hindustan Times
+  // city feeds and ET Realty city tags, so every city is searched every cycle.
+  {
+    "code": "faridabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gurugram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rohtak",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "panipat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/panipat"
+    ]
+  },
+  {
+    "code": "karnal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sonipat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/sonipat"
+    ]
+  },
+  {
+    "code": "yamunanagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "panchkula",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://www.hindustantimes.com/feeds/rss/cities/chandigarh-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "ambala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kurukshetra",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rewari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Rewari+OR+Palwal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "palwal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Rewari+OR+Palwal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "indore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/indore"
+    ]
+  },
+  {
+    "code": "bhopal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://www.hindustantimes.com/feeds/rss/cities/bhopal-news/rssfeed.xml",
+      "https://realty.economictimes.indiatimes.com/tag/bhopal"
+    ]
+  },
+  {
+    "code": "gwalior",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jabalpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ujjain",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dewas",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "satna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ratlam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rewa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "burhanpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "khandwa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chhindwara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mandsaur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "damoh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "neemuch",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "khargone",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sehore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "betul",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "seoni",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "anantapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhimavaram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chittoor",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "eluru",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kadapa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kakinada",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "krishna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kurnool",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nellore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rajahmundry",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "srikakulam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tirupati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vijayawada",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "visakhapatnam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/visakhapatnam"
+    ]
+  },
+  {
+    "code": "vizianagaram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "west_godavari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22West+Godavari%22+OR+Guntur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "guntur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22West+Godavari%22+OR+Guntur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dibrugarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "golaghat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "guwahati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/guwahati"
+    ]
+  },
+  {
+    "code": "jorhat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kamrup",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "marigaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nagaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nalbari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "silchar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tezpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tinsukia",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tinsukia%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "patna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml",
+      "https://realty.economictimes.indiatimes.com/tag/patna"
+    ]
+  },
+  {
+    "code": "bhagalpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "darbhanga",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gaya",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "muzaffarpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "purnia",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Purnia%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chandigarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chandigarh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/chandigarh"
+    ]
+  },
+  {
+    "code": "bhilai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bilaspur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "durg",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "korba",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kota_chhattisgarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "raipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Raipur+OR+Rajnandgaon%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/raipur"
+    ]
+  },
+  {
+    "code": "rajnandgaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Raipur+OR+Rajnandgaon%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "daman_and_diu",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Daman+and+Diu%22+OR+Silvassa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "silvassa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Daman+and+Diu%22+OR+Silvassa%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "delhi_ncr",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Delhi+NCR%22+OR+Delhi+OR+%22New+Delhi%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "delhi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Delhi+NCR%22+OR+Delhi+OR+%22New+Delhi%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml",
+      "https://realty.economictimes.indiatimes.com/tag/delhi"
+    ]
+  },
+  {
+    "code": "new_delhi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Delhi+NCR%22+OR+Delhi+OR+%22New+Delhi%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/delhi"
+    ]
+  },
+  {
+    "code": "goa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Goa+OR+%22Goa+Panaji%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/goa"
+    ]
+  },
+  {
+    "code": "panaji",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Goa+OR+%22Goa+Panaji%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ahmedabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/ahmedabad"
+    ]
+  },
+  {
+    "code": "anand",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "banaskantha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bardoli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bharuch",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhavnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dholera",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/dholera"
+    ]
+  },
+  {
+    "code": "gandhinagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/gandhinagar"
+    ]
+  },
+  {
+    "code": "junagadh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kalol",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kheda",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kutch",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "navsari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "patan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rajkot",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/rajkot"
+    ]
+  },
+  {
+    "code": "sabarkantha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "surat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/surat"
+    ]
+  },
+  {
+    "code": "surendranagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vadodara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/vadodara"
+    ]
+  },
+  {
+    "code": "valsad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vapi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Vapi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jamshedpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ranchi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/ranchi"
+    ]
+  },
+  {
+    "code": "dhanbad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "calicut",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ernakulam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kochi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/kochi"
+    ]
+  },
+  {
+    "code": "palakkad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thrissur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "trivandrum",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thiruvananthapuram%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/thiruvananthapuram"
+    ]
+  },
+  {
+    "code": "bangalore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/bengaluru"
+    ]
+  },
+  {
+    "code": "belgaum",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hubli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mangalore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/mangaluru"
+    ]
+  },
+  {
+    "code": "mysore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/mysuru"
+    ]
+  },
+  {
+    "code": "udupi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Udupi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "shimla",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "solan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "baddi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dharamshala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kullu",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mandi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mandi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mohali",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://www.hindustantimes.com/feeds/rss/cities/chandigarh-news/rssfeed.xml",
+      "https://realty.economictimes.indiatimes.com/tag/mohali"
+    ]
+  },
+  {
+    "code": "ludhiana",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/ludhiana"
+    ]
+  },
+  {
+    "code": "amritsar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/amritsar"
+    ]
+  },
+  {
+    "code": "jalandhar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "patiala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hoshiarpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhatinda",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sangrur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chennai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/chennai"
+    ]
+  },
+  {
+    "code": "madurai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/madurai"
+    ]
+  },
+  {
+    "code": "coimbatore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/coimbatore"
+    ]
+  },
+  {
+    "code": "tiruchirappalli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "salem",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tirunelveli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vellore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tiruppur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "erode",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thoothukudi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thanjavur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dindigul",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hosur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "avadi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "cuddalore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tambaram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "namakkal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pudukkottai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tiruvannamalai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hyderabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/hyderabad"
+    ]
+  },
+  {
+    "code": "warangal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nizamabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karimnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "khammam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mahabubnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mancherial",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nalgonda",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "suryapet",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kolkata",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/kolkata"
+    ]
+  },
+  {
+    "code": "howrah",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "asansol",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "durgapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "siliguri",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kharagpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kharagpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "agartala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ambassa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "belonia",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dharmanagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kailashahar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udaipur_tripura",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Udaipur+Tripura%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mumbai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/mumbai"
+    ]
+  },
+  {
+    "code": "pune",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/pune"
+    ]
+  },
+  {
+    "code": "navi_mumbai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/navi%2Bmumbai"
+    ]
+  },
+  {
+    "code": "thane",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/thane"
+    ]
+  },
+  {
+    "code": "kalyan_dombivli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nagpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/nagpur"
+    ]
+  },
+  {
+    "code": "nashik",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/nashik"
+    ]
+  },
+  {
+    "code": "aurangabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kolhapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "solapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ahmednagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "amravati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "akola",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jalgaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nanded",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "latur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sangli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ratnagiri",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chandrapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "wardha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dhule",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jalna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "yavatmal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "beed",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "osmanabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "palghar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sindhudurg",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "raigad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhubaneswar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/bhubaneswar"
+    ]
+  },
+  {
+    "code": "cuttack",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "puri",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rourkela",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sambalpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "berhampur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Berhampur+OR+Balasore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "balasore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Berhampur+OR+Balasore%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dehradun",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/dehradun"
+    ]
+  },
+  {
+    "code": "haridwar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "roorkee",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rudrapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rishikesh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "haldwani",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kotdwar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "lansdowne",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pondicherry",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karaikal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mahe",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ozhukarai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "yanam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jaipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/jaipur"
+    ]
+  },
+  {
+    "code": "bhiwadi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/bhiwadi"
+    ]
+  },
+  {
+    "code": "kota",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udaipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jodhpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ajmer",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sikar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "alwar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "neemrana",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/neemrana"
+    ]
+  },
+  {
+    "code": "bikaner",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhilwara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pali",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sri_ganganagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sirohi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tonk",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hanumangarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nagaur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "barmer",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jhalawar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "noida",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ghaziabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/ghaziabad"
+    ]
+  },
+  {
+    "code": "lucknow",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/lucknow"
+    ]
+  },
+  {
+    "code": "kanpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/kanpur"
+    ]
+  },
+  {
+    "code": "varanasi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/varanasi"
+    ]
+  },
+  {
+    "code": "agra",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/agra"
+    ]
+  },
+  {
+    "code": "meerut",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vrindavan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/vrindavan"
+    ]
+  },
+  {
+    "code": "allahabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mathura",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
+      "https://realty.economictimes.indiatimes.com/tag/mathura"
+    ]
+  },
+  {
+    "code": "gorakhpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bareilly",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "aligarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jhansi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "moradabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "barabanki",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "firozabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jammu",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "srinagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "anantnag",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "baramulla",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kathua",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udhampur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Udhampur%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "leh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kargil",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "drass",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nyoma",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "padum",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sankoo",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sankoo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gangtok",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gyalshing",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mangan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "namchi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rangpo",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "singtam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Singtam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chumoukedima",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dimapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kohima",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mokokchung",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tuensang",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "wokha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Wokha%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "aizawl",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "champhai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kolasib",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "lunglei",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "saitual",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "serchhip",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Serchhip%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "baghmara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jowai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nongpoh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "shillong",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tura",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "williamnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Williamnagar%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bishnupur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "churachandpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "imphal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kakching",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "senapati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thoubal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thoubal%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "agatti",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "amini",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "andrott",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kavaratti",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "minicoy",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "itanagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "naharlagun",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "namsai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pasighat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tawang",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ziro",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ziro%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "diglipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hut_bay",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mayabunder",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rangat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sri_vijaya_puram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     ]
   }
 ];

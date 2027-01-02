@@ -135,6 +135,9 @@ export class GitHubPublicationClaimStore {
         identityKeys: identity.identityKeys,
         semanticIdentity: identity.semanticIdentity,
         publishedCity: identity.publishedCity || identity.city?.[0] || "",
+        // The real headline, for the admin page; identity keys keep only a
+        // lowercased, punctuation-free form used for matching.
+        displayTitle: String(article?.title || "").replace(/\s+/g, " ").trim().slice(0, 200),
         canonicalEventCity: identity.canonicalEventCity || identity.semanticIdentity?.canonicalEventCity || identity.city?.[0] || "",
         canonicalEventFingerprint: identity.semanticIdentity?.canonicalEventFingerprint || "",
         semanticClusterId: identity.semanticIdentity?.semanticClusterId || "",

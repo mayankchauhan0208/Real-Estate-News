@@ -156,6 +156,10 @@ assert.equal(adverse({ ...township, title: "RERA orders builder to refund buyers
 const needsApproval = (newsLink) => getRejectionReasons({ ...township, newsLink, sourceMode: "ACTIVE_FOR_REVIEW" }, new Set()).includes("review: source requires editorial approval");
 assert.equal(needsApproval("https://propnewstime.com/getdetailsStories/1/x"), false);
 assert.equal(needsApproval("https://www.jagran.com/uttar-pradesh/mathura-1.html"), true);
+// A story in its own city's regional language publishes without approval.
+const hindiTownship = { ...township, title: "ग्रेटर नोएडा में 90 एकड़ में बनेगी नई आवासीय टाउनशिप", description: "हीरो रियल्टी ग्रेटर नोएडा में नई आवासीय टाउनशिप परियोजना विकसित करेगी।", articleText: "हीरो रियल्टी ग्रेटर नोएडा में 90 एकड़ की आवासीय टाउनशिप परियोजना विकसित करेगी। ".repeat(6), sourceMode: "ACTIVE_FOR_REVIEW", newsLink: "https://www.jagran.com/uttar-pradesh/noida-township-1.html" };
+assert.equal(getRejectionReasons(hindiTownship, new Set()).includes("review: source requires editorial approval"), false);
+assert.equal(getRejectionReasons({ ...hindiTownship, cityCode: "chennai" }, new Set()).includes("review: source requires editorial approval"), true);
 
 // Editor decisions
 const { addDecision, createEditor } = await import("../src/editor-decisions.js");
