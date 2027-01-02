@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:55:16.049Z",
+  "updatedAt": "2027-01-02T08:55:18.302Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25450,7 +25450,7 @@
     },
     {
       "claimId": "2652ebf0-ae29-4a61-bfab-6a74d048ff84",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://jagran.com/haryana/kurukshetra-28-km-120-2027-40487799.html",
         "title-city:28 km ब ईप स 120 कर ड क व श र म ग ह और मह भ रत थ म पर च क नए स ल 2027 म बदल ग क र क ष त र क तस व र|kurukshetra",
@@ -25472,7 +25472,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T08:55:16.049Z",
-      "expiresAt": "2027-01-02T09:10:16.049Z"
+      "expiresAt": "2027-01-02T09:10:16.049Z",
+      "finalizedAt": "2027-01-02T08:55:18.302Z"
     }
   ]
 }
