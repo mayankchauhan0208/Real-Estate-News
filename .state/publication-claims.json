@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T16:43:43.589Z",
+  "updatedAt": "2027-01-02T18:49:37.736Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25768,6 +25768,32 @@
       "claimedAt": "2027-01-02T16:43:40.505Z",
       "expiresAt": "2027-01-02T16:58:40.505Z",
       "finalizedAt": "2027-01-02T16:43:43.589Z"
+    },
+    {
+      "claimId": "e384cd66-317e-408f-b9e4-30b83f8eccee",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://news.com.au/finance/real-estate/shock-salary-aussies-now-need-to-buy-their-own-home/news-story/e1e46588038178517005aac796f98732",
+        "title-city:shock salary aussies now need to buy their own home|erode",
+        "dedupe:85cf3e68cd4b63c988fd792d6848ca6d70d8a9df93fee2457af451dd4b88e104",
+        "dedupe:04aafa93d7f6448c259702417633b6e0d8d31bd6ca43242c92e67858f6a1cbbe",
+        "dedupe:91942188a47c2717728431d96b3f0028790e1a0b17986432175654b42150a942",
+        "dedupe:3538acc3ff5023ef34346dd6556a6f8089a56f22575f84be243b195011cff7b1",
+        "dedupe:c93403df79b061f7e18558db4469c67dc83426a0c8a0360ae9d0ccbecca42bce",
+        "dedupe:335158838b64c7bf08bf3f835b02d1c05d21dc0827f9217deeb34ec0053a8cbf"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "erode",
+      "displayTitle": "Shock salary Aussies now need to buy their own home",
+      "canonicalEventCity": "erode",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "erode"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T18:49:37.736Z",
+      "expiresAt": "2027-01-02T19:04:37.736Z"
     }
   ]
 }
