@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:55:39.759Z",
+  "updatedAt": "2027-01-02T08:55:42.134Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25504,7 +25504,7 @@
     },
     {
       "claimId": "260f87a5-15d0-4a4c-8c03-8cd86200e13b",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://jagran.com/uttar-pradesh/kanpur-city-kda-sell-7000-flats-worth-rs-1400-crore-in-kanpur-with-lower-prices-40488385.html",
         "title-city:क नप र म kda न 1400 कर ड क 7000 फ ल ट ब चन क फ र श र क कव यद द म भ कम|kanpur",
@@ -25526,7 +25526,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T08:55:39.759Z",
-      "expiresAt": "2027-01-02T09:10:39.759Z"
+      "expiresAt": "2027-01-02T09:10:39.759Z",
+      "finalizedAt": "2027-01-02T08:55:42.134Z"
     }
   ]
 }
