@@ -23,6 +23,7 @@ const checks=[
   [unwrapNewsSearchLink("https://www.hindustantimes.com/a.html"), "https://www.hindustantimes.com/a.html"],
   [isNewsSearchFeedUrl("https://www.bing.com/news/search?q=noida&format=rss"), true],
   [isNewsSearchFeedUrl("https://realty.economictimes.indiatimes.com/rss/topstories"), false],
+  [publishGuardReason({title:"Sukhu launches cashless health cover for 10 lakh families"}), "headline is not about real estate"],
 ];
 checks.forEach(([got, want], i) => assert.equal(got, want, `case ${i}`));
 console.log(`Publish guard and app city code regression passed: ${checks.length} cases.`);

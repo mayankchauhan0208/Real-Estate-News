@@ -4132,7 +4132,9 @@ function cleanPublisherName(value = "", sourceUrl = "") {
     .at(-1)
     ?.replace(/\s*:\s*(latest|breaking).*$/i, "")
     .trim()
-    .slice(0, 48) || text.slice(0, 48);
+    .slice(0, 48) || text.slice(0, 48) || hostPublisher;
+  // Last resort above: the site's own domain, so a story whose feed names no
+  // publisher (news-search feeds, some local sites) is not dropped for it.
 }
 
 function getFallbackLogo(sourceUrl) {

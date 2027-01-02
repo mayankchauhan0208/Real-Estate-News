@@ -14,7 +14,7 @@ const OFF_TOPIC = [
   /\bcinema halls?\b|\bmultiplex screens?\b|\bbox office\b|\bmovie\b|\bfilm (shoot|release)\b/i,
   /\b(e-? ?)?bus(es)? fares?\b|\bsenior citizens?\b|\bnight shelters?\b|\bration\b|\bwedding venues?\b|\bmusical event\b|\bconcert\b/i,
   /\bcold wave\b|\bweather\b|\bheavy rain\b|\bfire breaks out\b|\bblaze\b/i,
-  /\bdialysis\b|\bhospital tender\b/i
+  /\bdialysis\b|\bhospitals?\b|\bhealth (cover|insurance|scheme|card)s?\b|\bcashless\b|\brecruitment\b|\bapply online\b|\bcalendar released\b/i
 ];
 
 const AD_OR_GUIDE = [

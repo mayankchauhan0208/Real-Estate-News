@@ -3789,7 +3789,6 @@ export const citySourceRules = [
     "code": "indore",
     "urls": [
       "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/indore-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/indore"
     ]
   },
@@ -4489,7 +4488,6 @@ export const citySourceRules = [
     "code": "ludhiana",
     "urls": [
       "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/ludhiana-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/ludhiana"
     ]
   },
@@ -4497,15 +4495,13 @@ export const citySourceRules = [
     "code": "amritsar",
     "urls": [
       "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/amritsar-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/amritsar"
     ]
   },
   {
     "code": "jalandhar",
     "urls": [
-      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/jalandhar-news/rssfeed.xml"
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     ]
   },
   {
@@ -4536,7 +4532,6 @@ export const citySourceRules = [
     "code": "chennai",
     "urls": [
       "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/chennai-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/chennai"
     ]
   },
@@ -4660,7 +4655,6 @@ export const citySourceRules = [
     "code": "hyderabad",
     "urls": [
       "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/hyderabad-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/hyderabad"
     ]
   },
@@ -5208,7 +5202,6 @@ export const citySourceRules = [
     "code": "ghaziabad",
     "urls": [
       "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/ghaziabad-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/ghaziabad"
     ]
   },
@@ -5223,7 +5216,6 @@ export const citySourceRules = [
     "code": "kanpur",
     "urls": [
       "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/kanpur-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/kanpur"
     ]
   },
@@ -5231,7 +5223,6 @@ export const citySourceRules = [
     "code": "varanasi",
     "urls": [
       "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/varanasi-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/varanasi"
     ]
   },
@@ -5239,15 +5230,13 @@ export const citySourceRules = [
     "code": "agra",
     "urls": [
       "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/agra-news/rssfeed.xml",
       "https://realty.economictimes.indiatimes.com/tag/agra"
     ]
   },
   {
     "code": "meerut",
     "urls": [
-      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/meerut-news/rssfeed.xml"
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     ]
   },
   {
@@ -5260,8 +5249,7 @@ export const citySourceRules = [
   {
     "code": "allahabad",
     "urls": [
-      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22",
-      "https://www.hindustantimes.com/feeds/rss/cities/prayagraj-news/rssfeed.xml"
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     ]
   },
   {
