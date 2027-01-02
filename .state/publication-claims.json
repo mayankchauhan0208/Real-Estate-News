@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T16:34:55.003Z",
+  "updatedAt": "2027-01-02T03:14:49.711Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25236,6 +25236,31 @@
       "claimedAt": "2027-01-01T16:34:52.350Z",
       "expiresAt": "2027-01-01T16:49:52.350Z",
       "finalizedAt": "2027-01-01T16:34:55.003Z"
+    },
+    {
+      "claimId": "331ca01e-c25e-4f95-ab9b-8dc3754aec10",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://hindustantimes.com/cities/lucknow-news/sp-chief-akhilesh-yadav-threatens-statewide-stir-if-ssr-manipulated-101798858554854.html",
+        "title-city:sp chief akhilesh yadav threatens statewide stir if ssr manipulated|lucknow",
+        "dedupe:4963b72c1d3879520b5401d974c0cc9333cb8c4d7b43dda33c53f71b0d55144a",
+        "dedupe:1ebe6c09bc919e756cf690c011cee16a7e2e035c43797b2ddd34b1f4eba949f3",
+        "dedupe:7e7fa5914b52f9eff873d11cd6c471b31c304f053b0eea63354d53046f2d8974",
+        "dedupe:03b6cc1fece378aa44ee37099b2b3c4cb860d8947e6979e6ff1a7142a8b9efca",
+        "dedupe:00335ccb86fbe3b0f9a8dcae0f42a07434b0ac48b5f5e48998fe54eae6641473",
+        "dedupe:c9df5038f13e27027bbfb48df5104dae2a73d2dab03d62b1e59f8935918048af"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "lucknow",
+      "canonicalEventCity": "lucknow",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "lucknow"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T03:14:49.711Z",
+      "expiresAt": "2027-01-02T03:29:49.711Z"
     }
   ]
 }
