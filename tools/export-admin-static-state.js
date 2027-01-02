@@ -57,3 +57,42 @@ press **Run workflow**, and paste its link and city code. The next hourly run ap
 
 ${rows.length ? `| Story | City code | Link | Why it is waiting |\n|---|---|---|---|\n${rows.join("\n")}` : "Nothing is waiting right now."}
 `, "utf8");
+// City coverage report, refreshed with the snapshot after every run: which
+// cities get news, which get none, and how many of their sources work.
+{
+  const now = Date.now();
+  const day = 24 * 60 * 60 * 1000;
+  const perCity = new Map((state.cities || []).map((city) => [city.code, { name: city.name, state: city.state, week: 0, month: 0, last: "", sources: 0, working: 0 }]));
+  for (const item of state.postedNews || []) {
+    const row = perCity.get(item.cityCode);
+    if (!row) continue;
+    const at = Date.parse(item.publishedAt || "");
+    if (!Number.isFinite(at)) continue;
+    if (now - at <= 7 * day) row.week += 1;
+    if (now - at <= 30 * day) row.month += 1;
+    if (!row.last || item.publishedAt > row.last) row.last = item.publishedAt;
+  }
+  for (const source of state.sources || []) {
+    if (source.enabled === false) continue;
+    for (const code of source.cityCodes || []) {
+      const row = perCity.get(code);
+      if (!row) continue;
+      row.sources += 1;
+      if (source.lastRunStatus === "ok" && Number(source.lastRunCount) > 0) row.working += 1;
+    }
+  }
+  const rows = [...perCity.entries()].sort((a, b) => b[1].month - a[1].month || a[1].state.localeCompare(b[1].state) || a[1].name.localeCompare(b[1].name));
+  const silent = rows.filter(([, row]) => row.month === 0);
+  const line = ([code, row]) => `| ${plain(row.name)} | ${plain(row.state)} | \`${code}\` | ${row.week} | ${row.month} | ${row.last ? row.last.slice(0, 10) : "never"} | ${row.working}/${row.sources} |`;
+  await fs.writeFile("COVERAGE.md", `# City coverage
+
+Updated ${new Date(now).toISOString().slice(0, 16).replace("T", " ")} UTC after the latest news run.
+${rows.length} cities are live; ${rows.length - silent.length} had at least one story in the last 30 days and ${silent.length} had none.
+"Sources" counts the admin-panel sources assigned to each city that returned items in their latest check, out of all assigned.
+
+| City | State | Code | Stories, 7 days | Stories, 30 days | Last story | Sources working |
+|---|---|---|---|---|---|---|
+${rows.map(line).join("\n")}
+`, "utf8");
+  console.log(`Wrote COVERAGE.md: ${rows.length - silent.length} of ${rows.length} cities had news in the last 30 days.`);
+}

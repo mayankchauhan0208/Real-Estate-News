@@ -242,7 +242,7 @@ jobs:
           DISABLED_CITY_CODES: ${{ github.event.inputs.disabled_city_codes || '' }}
           SOURCE_OFFSET: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.source_offset || '0' }}
           SOURCE_LIMIT: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.source_limit || '0' }}
-          SOURCE_CONCURRENCY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.source_concurrency || '12' }}
+          SOURCE_CONCURRENCY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.source_concurrency || '16' }}
           BUILD_VERSION: "source-intelligence-v1"
           SOURCE_STRATEGY: "rotating-source-coverage"
           SOURCE_PRIORITY_URLS: "https://realty.economictimes.indiatimes.com/rss/commercial,https://realty.economictimes.indiatimes.com/tag/noida%2Bauthority,https://realty.economictimes.indiatimes.com/tag/greater%2Bnoida%2Bauthority,https://realty.economictimes.indiatimes.com/tag/greater%2Bnoida,https://www.hindustantimes.com/feeds/rss/cities/noida-news/rssfeed.xml,https://timesofindia.indiatimes.com/rssfeeds/8021716.cms"
@@ -266,7 +266,7 @@ jobs:
           ARTICLE_CACHE_PATH: .state/article-cache.json
           # Optional final AI check. Off until this repository secret exists.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ARTICLE_METADATA_CONCURRENCY: "6"
+          ARTICLE_METADATA_CONCURRENCY: "8"
           FETCH_TIMEOUT_MS: "25000"
           ARTICLE_METADATA_TIMEOUT_MS: "12000"
           SOURCE_FETCH_TIMEOUT_MS: "90000"
@@ -327,6 +327,6 @@ jobs:
           npm run admin:export
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add admin/static-state.json REVIEW_QUEUE.md
+          git add admin/static-state.json REVIEW_QUEUE.md COVERAGE.md
           git diff --cached --quiet || (git commit -m "Update hosted admin snapshot [skip ci]" && git pull --rebase --autostash origin main && git push origin HEAD:main)
 

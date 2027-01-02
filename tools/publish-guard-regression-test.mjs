@@ -34,6 +34,11 @@ const checks=[
   [isNativeLanguageForCity({cityCode:"chennai",title:"சென்னையில் புதிய குடியிருப்பு திட்டம்"}), true],
   [isNativeLanguageForCity({cityCode:"bangalore",title:"ಬೆಂಗಳೂರು ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಹೊಸ ಯೋಜನೆ"}), true],
   [isNativeLanguageForCity({cityCode:"mumbai",title:"Mumbai gets new housing project"}), false],
+  [publishGuardReason({title:"Chandigarh’s 2027 infrastructure push faces an execution test"}), "negative headline"],
+  [publishGuardReason({title:"Metro project stuck as land dispute drags on"}), "negative headline"],
+  [publishGuardReason({title:"मेट्रो परियोजना अधर में लटकी"}), "negative headline"],
+  [publishGuardReason({title:"Godrej Properties launches 300-unit tower in Sector 89"}), ""],
+  [publishGuardReason({title:"YEIDA to test new plot scheme lottery in March"}), ""],
 ];
 checks.forEach(([got, want], i) => assert.equal(got, want, `case ${i}`));
 console.log(`Publish guard and app city code regression passed: ${checks.length} cases.`);
