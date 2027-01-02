@@ -2,6 +2,8 @@ import { createArticleCache } from "./article-cache.js";
 import { createStoryMatcher } from "./story-match.js";
 import { createEditor, decisionUrlKey, readDecisions } from "./editor-decisions.js";
 import { reviewWithAi } from "./ai-review.js";
+import { publishGuardReason } from "./publish-guard.js";
+import { NOT_APP_CITIES, fromAppCityCode, toAppCityCode } from "./app-city-codes.js";
 import crypto from "node:crypto";
 import { execFile as execFileCallback } from "node:child_process";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
@@ -1881,17 +1883,14 @@ function getSourceRecoveryAliases(sourceUrl) {
         return [
           ...configuredAliases,
           ...hostAliases,
-          `https://www.hindustantimes.com/feeds/rss/cities/${citySlug}-news/rssfeed.xml`,
-          "https://realty.economictimes.indiatimes.com/rss/topstories"
+          `https://www.hindustantimes.com/feeds/rss/cities/${citySlug}-news/rssfeed.xml`
         ];
       }
 
-      return [
-        ...configuredAliases,
-        ...hostAliases,
-        "https://realty.economictimes.indiatimes.com/rss/topstories",
-        "https://infra.economictimes.indiatimes.com/rss/urban-infrastructure"
-      ];
+      // A failed regional section (e.g. north-east-india/assam) must not be
+      // replaced by a national feed: its stories would arrive labelled as that
+      // region's source. National feeds are configured as sources of their own.
+      return [...configuredAliases, ...hostAliases];
     }
   } catch {
     // The primary source URL is validated elsewhere; keep configured aliases for malformed inputs.
@@ -6883,7 +6882,7 @@ function toApiPayload(article) {
   return {
     title: cleanTitle(article.title),
     description: cleanText(article.description, 180) || cleanTitle(article.title),
-    cityCode: article.cityCode,
+    cityCode: toAppCityCode(article),
     isActive: article.isActive,
     newsLink: article.newsLink,
     thumbnailImage,
@@ -8224,7 +8223,7 @@ async function reconcileRemoteSentIds() {
     const items = Array.isArray(pageData?.content) ? pageData.content : Array.isArray(pageData) ? pageData : [];
     for (const item of items) {
       for (const id of articleDedupeIds({
-        cityCode: item.cityCode || item.city || "",
+        cityCode: fromAppCityCode(item.cityCode || item.city || ""),
         newsLink: item.newsLink || item.url || "",
         title: item.title || ""
       })) ids.add(id);
@@ -11938,6 +11937,16 @@ async function main() {
   const storyMatcher = createStoryMatcher(publishedClaims);
 
   for (const article of articlesToPush) {
+    const guardReason = NOT_APP_CITIES.has(article.cityCode) ? `"${article.cityCode}" is not a city in the app` : publishGuardReason(article, {
+      backfill: backfillMode,
+      blockHindi: getBooleanEnv("BLOCK_HINDI_HEADLINES", false),
+      maxAgeDays: Number(env("PUBLISH_MAX_AGE_DAYS") || 7)
+    });
+    if (guardReason) {
+      missedNewsCandidates.push({ article, reasons: [`filter 22: final headline check (${guardReason})`] });
+      console.log(`Final headline check held back (${article.cityCode}): ${article.title} | ${guardReason}`);
+      continue;
+    }
     const story = { title: article.title, city: article.cityCode, at: Date.now() };
     const approvedByEditor = editor.decisionFor(article) === "approve";
     const repeated = approvedByEditor ? null : storyMatcher.find(story);

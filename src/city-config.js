@@ -2028,6 +2028,739 @@ export const workbookCityRules = [
     "keywords": [
       "firozabad"
     ]
+  },
+  // Added 2027-01-02: every city live in the Brokket app is covered.
+  {
+    "code": "guntur",
+    "state": "Andhra Pradesh",
+    "name": "Guntur",
+    "keywords": [
+      "guntur",
+      "గుంటూరు",
+      "amaravati capital region guntur"
+    ]
+  },
+  {
+    "code": "panaji",
+    "state": "Goa",
+    "name": "Goa Panaji",
+    "keywords": [
+      "panaji",
+      "panjim",
+      "पणजी"
+    ]
+  },
+  {
+    "code": "kharagpur",
+    "state": "West Bengal",
+    "name": "Kharagpur",
+    "keywords": [
+      "kharagpur",
+      "খড়্গপুর"
+    ]
+  },
+  {
+    "code": "haldwani",
+    "state": "Uttarakhand",
+    "name": "Haldwani",
+    "keywords": [
+      "haldwani",
+      "हल्द्वानी",
+      "kathgodam"
+    ]
+  },
+  {
+    "code": "kotdwar",
+    "state": "Uttarakhand",
+    "name": "Kotdwar",
+    "keywords": [
+      "kotdwar",
+      "कोटद्वार"
+    ]
+  },
+  {
+    "code": "lansdowne",
+    "state": "Uttarakhand",
+    "name": "Lansdowne",
+    "keywords": [
+      "lansdowne",
+      "लैंसडाउन"
+    ]
+  },
+  {
+    "code": "baddi",
+    "state": "Himachal Pradesh",
+    "name": "Baddi",
+    "keywords": [
+      "baddi",
+      "बद्दी",
+      "baddi-barotiwala-nalagarh",
+      "bbn industrial area"
+    ]
+  },
+  {
+    "code": "dharamshala",
+    "state": "Himachal Pradesh",
+    "name": "Dharamshala",
+    "keywords": [
+      "dharamshala",
+      "dharamsala",
+      "धर्मशाला",
+      "mcleodganj"
+    ]
+  },
+  {
+    "code": "kullu",
+    "state": "Himachal Pradesh",
+    "name": "Kullu",
+    "keywords": [
+      "kullu",
+      "कुल्लू",
+      "manali"
+    ]
+  },
+  {
+    "code": "mandi",
+    "state": "Himachal Pradesh",
+    "name": "Mandi",
+    "keywords": [
+      "mandi district",
+      "mandi town",
+      "mandi himachal",
+      "mandi, himachal",
+      "mandi city"
+    ]
+  },
+  {
+    "code": "bhagalpur",
+    "state": "Bihar",
+    "name": "Bhagalpur",
+    "keywords": [
+      "bhagalpur",
+      "भागलपुर"
+    ]
+  },
+  {
+    "code": "darbhanga",
+    "state": "Bihar",
+    "name": "Darbhanga",
+    "keywords": [
+      "darbhanga",
+      "दरभंगा"
+    ]
+  },
+  {
+    "code": "gaya",
+    "state": "Bihar",
+    "name": "Gaya",
+    "keywords": [
+      "gaya bihar",
+      "gaya city",
+      "gaya district",
+      "gaya ji",
+      "gayaji",
+      "bodh gaya",
+      "bodhgaya"
+    ]
+  },
+  {
+    "code": "muzaffarpur",
+    "state": "Bihar",
+    "name": "Muzaffarpur",
+    "keywords": [
+      "muzaffarpur",
+      "मुजफ्फरपुर"
+    ]
+  },
+  {
+    "code": "purnia",
+    "state": "Bihar",
+    "name": "Purnia",
+    "keywords": [
+      "purnia",
+      "purnea",
+      "पूर्णिया"
+    ]
+  },
+  {
+    "code": "jammu",
+    "state": "Jammu and Kashmir",
+    "name": "Jammu",
+    "keywords": [
+      "jammu city",
+      "jammu district",
+      "jammu, j&k",
+      "jammu development authority",
+      "jda jammu"
+    ]
+  },
+  {
+    "code": "srinagar",
+    "state": "Jammu and Kashmir",
+    "name": "Srinagar",
+    "keywords": [
+      "srinagar",
+      "श्रीनगर",
+      "srinagar smart city"
+    ]
+  },
+  {
+    "code": "anantnag",
+    "state": "Jammu and Kashmir",
+    "name": "Anantnag",
+    "keywords": [
+      "anantnag",
+      "islamabad anantnag"
+    ]
+  },
+  {
+    "code": "baramulla",
+    "state": "Jammu and Kashmir",
+    "name": "Baramulla",
+    "keywords": [
+      "baramulla",
+      "baramula"
+    ]
+  },
+  {
+    "code": "kathua",
+    "state": "Jammu and Kashmir",
+    "name": "Kathua",
+    "keywords": [
+      "kathua"
+    ]
+  },
+  {
+    "code": "udhampur",
+    "state": "Jammu and Kashmir",
+    "name": "Udhampur",
+    "keywords": [
+      "udhampur"
+    ]
+  },
+  {
+    "code": "leh",
+    "state": "Ladakh",
+    "name": "Leh",
+    "keywords": [
+      "leh",
+      "leh ladakh",
+      "leh-ladakh"
+    ]
+  },
+  {
+    "code": "kargil",
+    "state": "Ladakh",
+    "name": "Kargil",
+    "keywords": [
+      "kargil"
+    ]
+  },
+  {
+    "code": "drass",
+    "state": "Ladakh",
+    "name": "Drass",
+    "keywords": [
+      "drass",
+      "dras"
+    ]
+  },
+  {
+    "code": "nyoma",
+    "state": "Ladakh",
+    "name": "Nyoma",
+    "keywords": [
+      "nyoma"
+    ]
+  },
+  {
+    "code": "padum",
+    "state": "Ladakh",
+    "name": "Padum",
+    "keywords": [
+      "padum",
+      "zanskar"
+    ]
+  },
+  {
+    "code": "sankoo",
+    "state": "Ladakh",
+    "name": "Sankoo",
+    "keywords": [
+      "sankoo",
+      "sankoo kargil"
+    ]
+  },
+  {
+    "code": "ambassa",
+    "state": "Tripura",
+    "name": "Ambassa",
+    "keywords": [
+      "ambassa"
+    ]
+  },
+  {
+    "code": "belonia",
+    "state": "Tripura",
+    "name": "Belonia",
+    "keywords": [
+      "belonia"
+    ]
+  },
+  {
+    "code": "dharmanagar",
+    "state": "Tripura",
+    "name": "Dharmanagar",
+    "keywords": [
+      "dharmanagar"
+    ]
+  },
+  {
+    "code": "kailashahar",
+    "state": "Tripura",
+    "name": "Kailashahar",
+    "keywords": [
+      "kailashahar"
+    ]
+  },
+  {
+    "code": "udaipur_tripura",
+    "state": "Tripura",
+    "name": "Udaipur Tripura",
+    "keywords": [
+      "udaipur tripura",
+      "udaipur, tripura",
+      "gomati district"
+    ]
+  },
+  {
+    "code": "gangtok",
+    "state": "Sikkim",
+    "name": "Gangtok",
+    "keywords": [
+      "gangtok"
+    ]
+  },
+  {
+    "code": "gyalshing",
+    "state": "Sikkim",
+    "name": "Gyalshing",
+    "keywords": [
+      "gyalshing",
+      "geyzing",
+      "gyalshing district"
+    ]
+  },
+  {
+    "code": "mangan",
+    "state": "Sikkim",
+    "name": "Mangan",
+    "keywords": [
+      "mangan sikkim",
+      "mangan district",
+      "mangan, north sikkim",
+      "north sikkim"
+    ]
+  },
+  {
+    "code": "namchi",
+    "state": "Sikkim",
+    "name": "Namchi",
+    "keywords": [
+      "namchi"
+    ]
+  },
+  {
+    "code": "rangpo",
+    "state": "Sikkim",
+    "name": "Rangpo",
+    "keywords": [
+      "rangpo"
+    ]
+  },
+  {
+    "code": "singtam",
+    "state": "Sikkim",
+    "name": "Singtam",
+    "keywords": [
+      "singtam"
+    ]
+  },
+  {
+    "code": "karaikal",
+    "state": "Puducherry",
+    "name": "Karaikal",
+    "keywords": [
+      "karaikal"
+    ]
+  },
+  {
+    "code": "mahe",
+    "state": "Puducherry",
+    "name": "Mahe",
+    "keywords": [
+      "mahe puducherry",
+      "mahe pondicherry",
+      "mahé",
+      "mahe region"
+    ]
+  },
+  {
+    "code": "ozhukarai",
+    "state": "Puducherry",
+    "name": "Ozhukarai",
+    "keywords": [
+      "ozhukarai",
+      "oulgaret"
+    ]
+  },
+  {
+    "code": "yanam",
+    "state": "Puducherry",
+    "name": "Yanam",
+    "keywords": [
+      "yanam"
+    ]
+  },
+  {
+    "code": "chumoukedima",
+    "state": "Nagaland",
+    "name": "Chumoukedima",
+    "keywords": [
+      "chumoukedima",
+      "chümoukedima"
+    ]
+  },
+  {
+    "code": "dimapur",
+    "state": "Nagaland",
+    "name": "Dimapur",
+    "keywords": [
+      "dimapur"
+    ]
+  },
+  {
+    "code": "kohima",
+    "state": "Nagaland",
+    "name": "Kohima",
+    "keywords": [
+      "kohima"
+    ]
+  },
+  {
+    "code": "mokokchung",
+    "state": "Nagaland",
+    "name": "Mokokchung",
+    "keywords": [
+      "mokokchung"
+    ]
+  },
+  {
+    "code": "tuensang",
+    "state": "Nagaland",
+    "name": "Tuensang",
+    "keywords": [
+      "tuensang"
+    ]
+  },
+  {
+    "code": "wokha",
+    "state": "Nagaland",
+    "name": "Wokha",
+    "keywords": [
+      "wokha"
+    ]
+  },
+  {
+    "code": "aizawl",
+    "state": "Mizoram",
+    "name": "Aizawl",
+    "keywords": [
+      "aizawl"
+    ]
+  },
+  {
+    "code": "champhai",
+    "state": "Mizoram",
+    "name": "Champhai",
+    "keywords": [
+      "champhai"
+    ]
+  },
+  {
+    "code": "kolasib",
+    "state": "Mizoram",
+    "name": "Kolasib",
+    "keywords": [
+      "kolasib"
+    ]
+  },
+  {
+    "code": "lunglei",
+    "state": "Mizoram",
+    "name": "Lunglei",
+    "keywords": [
+      "lunglei"
+    ]
+  },
+  {
+    "code": "saitual",
+    "state": "Mizoram",
+    "name": "Saitual",
+    "keywords": [
+      "saitual"
+    ]
+  },
+  {
+    "code": "serchhip",
+    "state": "Mizoram",
+    "name": "Serchhip",
+    "keywords": [
+      "serchhip"
+    ]
+  },
+  {
+    "code": "baghmara",
+    "state": "Meghalaya",
+    "name": "Baghmara",
+    "keywords": [
+      "baghmara"
+    ]
+  },
+  {
+    "code": "jowai",
+    "state": "Meghalaya",
+    "name": "Jowai",
+    "keywords": [
+      "jowai"
+    ]
+  },
+  {
+    "code": "nongpoh",
+    "state": "Meghalaya",
+    "name": "Nongpoh",
+    "keywords": [
+      "nongpoh"
+    ]
+  },
+  {
+    "code": "shillong",
+    "state": "Meghalaya",
+    "name": "Shillong",
+    "keywords": [
+      "shillong",
+      "new shillong"
+    ]
+  },
+  {
+    "code": "tura",
+    "state": "Meghalaya",
+    "name": "Tura",
+    "keywords": [
+      "tura meghalaya",
+      "tura town",
+      "tura, meghalaya",
+      "west garo hills"
+    ]
+  },
+  {
+    "code": "williamnagar",
+    "state": "Meghalaya",
+    "name": "Williamnagar",
+    "keywords": [
+      "williamnagar"
+    ]
+  },
+  {
+    "code": "bishnupur",
+    "state": "Manipur",
+    "name": "Bishnupur",
+    "keywords": [
+      "bishnupur manipur",
+      "bishnupur district",
+      "bishnupur, manipur"
+    ]
+  },
+  {
+    "code": "churachandpur",
+    "state": "Manipur",
+    "name": "Churachandpur",
+    "keywords": [
+      "churachandpur"
+    ]
+  },
+  {
+    "code": "imphal",
+    "state": "Manipur",
+    "name": "Imphal",
+    "keywords": [
+      "imphal"
+    ]
+  },
+  {
+    "code": "kakching",
+    "state": "Manipur",
+    "name": "Kakching",
+    "keywords": [
+      "kakching"
+    ]
+  },
+  {
+    "code": "senapati",
+    "state": "Manipur",
+    "name": "Senapati",
+    "keywords": [
+      "senapati manipur",
+      "senapati district",
+      "senapati, manipur"
+    ]
+  },
+  {
+    "code": "thoubal",
+    "state": "Manipur",
+    "name": "Thoubal",
+    "keywords": [
+      "thoubal"
+    ]
+  },
+  {
+    "code": "agatti",
+    "state": "Lakshadweep",
+    "name": "Agatti",
+    "keywords": [
+      "agatti"
+    ]
+  },
+  {
+    "code": "amini",
+    "state": "Lakshadweep",
+    "name": "Amini",
+    "keywords": [
+      "amini island",
+      "amini lakshadweep"
+    ]
+  },
+  {
+    "code": "andrott",
+    "state": "Lakshadweep",
+    "name": "Andrott",
+    "keywords": [
+      "andrott",
+      "androth"
+    ]
+  },
+  {
+    "code": "kavaratti",
+    "state": "Lakshadweep",
+    "name": "Kavaratti",
+    "keywords": [
+      "kavaratti",
+      "lakshadweep"
+    ]
+  },
+  {
+    "code": "minicoy",
+    "state": "Lakshadweep",
+    "name": "Minicoy",
+    "keywords": [
+      "minicoy"
+    ]
+  },
+  {
+    "code": "itanagar",
+    "state": "Arunachal Pradesh",
+    "name": "Itanagar",
+    "keywords": [
+      "itanagar"
+    ]
+  },
+  {
+    "code": "naharlagun",
+    "state": "Arunachal Pradesh",
+    "name": "Naharlagun",
+    "keywords": [
+      "naharlagun"
+    ]
+  },
+  {
+    "code": "namsai",
+    "state": "Arunachal Pradesh",
+    "name": "Namsai",
+    "keywords": [
+      "namsai"
+    ]
+  },
+  {
+    "code": "pasighat",
+    "state": "Arunachal Pradesh",
+    "name": "Pasighat",
+    "keywords": [
+      "pasighat"
+    ]
+  },
+  {
+    "code": "tawang",
+    "state": "Arunachal Pradesh",
+    "name": "Tawang",
+    "keywords": [
+      "tawang"
+    ]
+  },
+  {
+    "code": "ziro",
+    "state": "Arunachal Pradesh",
+    "name": "Ziro",
+    "keywords": [
+      "ziro valley",
+      "ziro arunachal",
+      "ziro, arunachal"
+    ]
+  },
+  {
+    "code": "diglipur",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Diglipur",
+    "keywords": [
+      "diglipur"
+    ]
+  },
+  {
+    "code": "hut_bay",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Hut Bay",
+    "keywords": [
+      "hut bay",
+      "little andaman"
+    ]
+  },
+  {
+    "code": "mayabunder",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Mayabunder",
+    "keywords": [
+      "mayabunder"
+    ]
+  },
+  {
+    "code": "rangat",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Rangat",
+    "keywords": [
+      "rangat andaman",
+      "rangat, andaman",
+      "rangat tehsil"
+    ]
+  },
+  {
+    "code": "sri_vijaya_puram",
+    "state": "Andaman and Nicobar Islands",
+    "name": "Sri Vijaya Puram",
+    "keywords": [
+      "sri vijaya puram",
+      "port blair",
+      "andaman and nicobar",
+      "andaman & nicobar"
+    ]
   }
 ];
 
@@ -2296,6 +3029,711 @@ export const citySourceRules = [
     "code": "surat",
     "urls": [
       "https://indianexpress.com/section/cities/surat/"
+    ]
+  },
+  // Local and regional news sources for the cities added on 2027-01-02.
+  {
+    "code": "guntur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/guntur/news",
+      "https://www.thehansindia.com/andhra-pradesh",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml",
+      "https://rera.ap.gov.in/RERA/Views/index.html"
+    ]
+  },
+  {
+    "code": "panaji",
+    "urls": [
+      "https://rera.goa.gov.in",
+      "https://www.heraldgoa.in/"
+    ]
+  },
+  {
+    "code": "kharagpur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/kharagpur/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/kolkata-news/rssfeed.xml",
+      "https://www.telegraphindia.com/west-bengal"
+    ]
+  },
+  {
+    "code": "haldwani",
+    "urls": [
+      "https://www.hindustantimes.com/topic/haldwani/news",
+      "https://publish.tribuneindia.com/state/uttarakhand/feed",
+      "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "kotdwar",
+    "urls": [
+      "https://publish.tribuneindia.com/state/uttarakhand/feed",
+      "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "lansdowne",
+    "urls": [
+      "https://publish.tribuneindia.com/state/uttarakhand/feed",
+      "https://www.hindustantimes.com/feeds/rss/cities/dehradun-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "baddi",
+    "urls": [
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "dharamshala",
+    "urls": [
+      "https://www.hindustantimes.com/topic/dharamshala/news",
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "kullu",
+    "urls": [
+      "https://www.hindustantimes.com/topic/kullu/news",
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "mandi",
+    "urls": [
+      "https://publish.tribuneindia.com/state/himachal/feed",
+      "https://himachalwatcher.com/feed/"
+    ]
+  },
+  {
+    "code": "bhagalpur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/bhagalpur/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "darbhanga",
+    "urls": [
+      "https://www.hindustantimes.com/topic/darbhanga/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "gaya",
+    "urls": [
+      "https://www.hindustantimes.com/topic/gaya/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "muzaffarpur",
+    "urls": [
+      "https://www.hindustantimes.com/topic/muzaffarpur/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "purnia",
+    "urls": [
+      "https://www.hindustantimes.com/topic/purnia/news",
+      "https://www.hindustantimes.com/cities/patna-news",
+      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "jammu",
+    "urls": [
+      "https://www.hindustantimes.com/topic/jammu/news",
+      "https://www.dailyexcelsior.com/feed/",
+      "https://kashmirobserver.net/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "srinagar",
+    "urls": [
+      "https://www.hindustantimes.com/topic/srinagar/news",
+      "https://www.dailyexcelsior.com/feed/",
+      "https://kashmirobserver.net/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "anantnag",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://kashmirobserver.net/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "baramulla",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://kashmirobserver.net/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "kathua",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://kashmirobserver.net/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "udhampur",
+    "urls": [
+      "https://www.dailyexcelsior.com/feed/",
+      "https://kashmirobserver.net/feed/",
+      "https://www.greaterkashmir.com/",
+      "https://www.hindustantimes.com/topic/jammu-and-kashmir/news"
+    ]
+  },
+  {
+    "code": "leh",
+    "urls": [
+      "https://ladakh.gov.in/category/news/",
+      "https://ladakh.gov.in/category/press-release/",
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "kargil",
+    "urls": [
+      "https://ladakh.gov.in/category/news/",
+      "https://ladakh.gov.in/category/press-release/",
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "drass",
+    "urls": [
+      "https://ladakh.gov.in/category/news/",
+      "https://ladakh.gov.in/category/press-release/",
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "nyoma",
+    "urls": [
+      "https://ladakh.gov.in/category/news/",
+      "https://ladakh.gov.in/category/press-release/",
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "padum",
+    "urls": [
+      "https://ladakh.gov.in/category/news/",
+      "https://ladakh.gov.in/category/press-release/",
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "sankoo",
+    "urls": [
+      "https://ladakh.gov.in/category/news/",
+      "https://ladakh.gov.in/category/press-release/",
+      "https://www.hindustantimes.com/topic/ladakh/news",
+      "https://www.dailyexcelsior.com/feed/"
+    ]
+  },
+  {
+    "code": "ambassa",
+    "urls": [
+      "https://tripuranet.com/news/Tripura-1.html",
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "belonia",
+    "urls": [
+      "https://tripuranet.com/news/Tripura-1.html",
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "dharmanagar",
+    "urls": [
+      "https://tripuranet.com/news/Tripura-1.html",
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "kailashahar",
+    "urls": [
+      "https://tripuranet.com/news/Tripura-1.html",
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "udaipur_tripura",
+    "urls": [
+      "https://tripuranet.com/news/Tripura-1.html",
+      "https://ukhrultimes.com/tripura",
+      "https://indiatodayne.in/tripura",
+      "https://eastmojo.com/tripura-news/"
+    ]
+  },
+  {
+    "code": "gangtok",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "gyalshing",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "mangan",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "namchi",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "rangpo",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "singtam",
+    "urls": [
+      "https://eastmojo.com/sikkim-news/",
+      "https://indiatodayne.in/sikkim",
+      "https://www.sikkimexpress.com/",
+      "https://www.hindustantimes.com/topic/sikkim/news"
+    ]
+  },
+  {
+    "code": "karaikal",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "mahe",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "ozhukarai",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "yanam",
+    "urls": [
+      "https://prera.py.gov.in/",
+      "https://www.hindustantimes.com/topic/puducherry/news",
+      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml"
+    ]
+  },
+  {
+    "code": "chumoukedima",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "dimapur",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "kohima",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "mokokchung",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "tuensang",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "wokha",
+    "urls": [
+      "https://morungexpress.com/feed",
+      "https://eastmojo.com/nagaland-news/",
+      "https://indiatodayne.in/nagaland",
+      "https://www.hindustantimes.com/topic/nagaland/news"
+    ]
+  },
+  {
+    "code": "aizawl",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "champhai",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "kolasib",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "lunglei",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "saitual",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "serchhip",
+    "urls": [
+      "https://theaizawlpost.org/",
+      "https://eastmojo.com/mizoram-news/",
+      "https://indiatodayne.in/mizoram",
+      "https://www.hindustantimes.com/topic/mizoram/news"
+    ]
+  },
+  {
+    "code": "baghmara",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "jowai",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "nongpoh",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "shillong",
+    "urls": [
+      "https://www.hindustantimes.com/topic/shillong/news",
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "tura",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "williamnagar",
+    "urls": [
+      "https://highlandpost.com/feed/",
+      "https://theshillongtimes.com/feed/",
+      "https://eastmojo.com/meghalaya-news/",
+      "https://indiatodayne.in/meghalaya"
+    ]
+  },
+  {
+    "code": "bishnupur",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "churachandpur",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "imphal",
+    "urls": [
+      "https://www.hindustantimes.com/topic/imphal/news",
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "kakching",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "senapati",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "thoubal",
+    "urls": [
+      "https://www.ifp.co.in/",
+      "https://eastmojo.com/manipur-news/",
+      "https://indiatodayne.in/manipur",
+      "https://www.hindustantimes.com/topic/manipur/news"
+    ]
+  },
+  {
+    "code": "agatti",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "amini",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "andrott",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "kavaratti",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "minicoy",
+    "urls": [
+      "https://www.hindustantimes.com/topic/lakshadweep/news",
+      "https://www.indiatvnews.com/topic/lakshadweep"
+    ]
+  },
+  {
+    "code": "itanagar",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "naharlagun",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "namsai",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "pasighat",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "tawang",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "ziro",
+    "urls": [
+      "https://arunachaltimes.in/index.php/feed/",
+      "https://eastmojo.com/arunachal-pradesh-news/",
+      "https://indiatodayne.in/arunachal-pradesh",
+      "https://www.hindustantimes.com/topic/arunachal-pradesh/news"
+    ]
+  },
+  {
+    "code": "diglipur",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/",
+      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+    ]
+  },
+  {
+    "code": "hut_bay",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/",
+      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+    ]
+  },
+  {
+    "code": "mayabunder",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/",
+      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+    ]
+  },
+  {
+    "code": "rangat",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/",
+      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
+    ]
+  },
+  {
+    "code": "sri_vijaya_puram",
+    "urls": [
+      "https://andamansheekha.com/",
+      "https://nicobartimes.com/",
+      "https://www.hindustantimes.com/topic/andaman-and-nicobar-islands/news"
     ]
   }
 ];

@@ -719,7 +719,7 @@ function buildPostedNews(reportRows, claims, settings = {}) {
     if (!newsLink) continue;
     const title = (keys.find((key) => key.startsWith("title-city:")) || "").slice(11).replace(/\|[^|]*$/, "");
     const row = {
-      title: title ? title[0].toUpperCase() + title.slice(1) : newsLink,
+      title: claim.displayTitle || (title ? title[0].toUpperCase() + title.slice(1) : newsLink),
       newsLink,
       cityCode: claim.publishedCity || claim.city?.[0] || "",
       postedBy: newsLink.split("/")[2] || "",
