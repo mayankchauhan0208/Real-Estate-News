@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T05:17:08.937Z",
+  "updatedAt": "2027-01-02T05:17:11.048Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25265,7 +25265,7 @@
     },
     {
       "claimId": "5d8e6ce0-03a6-4195-85c5-40139137eefd",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://realty.economictimes.indiatimes.com/news/industry/karnataka-eases-building-norms-across-bengaluru-region-raises-high-rise-threshold-to-21-metres/137239446",
         "title-city:karnataka eases building norms across bengaluru region raises high rise threshold to 21 metres|bangalore",
@@ -25285,7 +25285,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T05:17:08.937Z",
-      "expiresAt": "2027-01-02T05:32:08.937Z"
+      "expiresAt": "2027-01-02T05:32:08.937Z",
+      "finalizedAt": "2027-01-02T05:17:11.048Z"
     }
   ]
 }
