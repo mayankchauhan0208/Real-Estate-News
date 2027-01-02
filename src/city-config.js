@@ -5654,5 +5654,1891 @@ export const citySourceRules = [
     "urls": [
       "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28real+estate+OR+property+OR+housing+OR+township+OR+flats%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
     ]
+  },
+  // Second Bing News search per city group: infrastructure and authority news
+  // (metro, expressways, development authorities, RERA, land pooling, plots).
+  {
+    "code": "faridabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gurugram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rohtak",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "panipat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karnal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Faridabad+OR+Gurgaon+OR+Rohtak+OR+Panipat+OR+Karnal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sonipat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "yamunanagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "panchkula",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ambala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kurukshetra",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sonipat+OR+Yamunanagar+OR+Panchkula+OR+Ambala+OR+Kurukshetra%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rewari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Rewari+OR+Palwal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "palwal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Rewari+OR+Palwal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "indore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhopal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gwalior",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jabalpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ujjain",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Indore+OR+Bhopal+OR+Gwalior+OR+Jabalpur+OR+Ujjain%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dewas",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "satna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ratlam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rewa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sagar+OR+Dewas+OR+Satna+OR+Ratlam+OR+Rewa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "burhanpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "khandwa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chhindwara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mandsaur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "damoh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Burhanpur+OR+Khandwa+OR+Chhindwara+OR+Mandsaur+OR+Damoh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "neemuch",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "khargone",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sehore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "betul",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "seoni",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Neemuch+OR+Khargone+OR+Sehore+OR+Betul+OR+Seoni%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "anantapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhimavaram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chittoor",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "eluru",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kadapa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Anantapur+OR+Bhimavaram+OR+Chittoor+OR+Eluru+OR+Kadapa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kakinada",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "krishna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kurnool",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nellore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rajahmundry",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kakinada+OR+Krishna+OR+Kurnool+OR+Nellore+OR+Rajahmundry%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "srikakulam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tirupati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vijayawada",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "visakhapatnam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vizianagaram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Srikakulam+OR+Tirupati+OR+Vijayawada+OR+Visakhapatnam+OR+Vizianagaram%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "west_godavari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22West+Godavari%22+OR+Guntur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "guntur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22West+Godavari%22+OR+Guntur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dibrugarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "golaghat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "guwahati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jorhat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kamrup",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dibrugarh+OR+Golaghat+OR+Guwahati+OR+Jorhat+OR+Kamrup%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "marigaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nagaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nalbari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "silchar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tezpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Marigaon+OR+Nagaon+OR+Nalbari+OR+Silchar+OR+Tezpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tinsukia",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tinsukia%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "patna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhagalpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "darbhanga",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gaya",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "muzaffarpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Patna+OR+Bhagalpur+OR+Darbhanga+OR+Gaya+OR+Muzaffarpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "purnia",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Purnia%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chandigarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chandigarh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhilai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bilaspur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "durg",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "korba",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kota_chhattisgarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilai+OR+Bilaspur+OR+Durg+OR+Korba+OR+%22Kota+Chhattisgarh%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "raipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Raipur+OR+Rajnandgaon%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rajnandgaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Raipur+OR+Rajnandgaon%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "daman_and_diu",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Daman+and+Diu%22+OR+Silvassa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "silvassa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Daman+and+Diu%22+OR+Silvassa%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "delhi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Delhi+OR+%22New+Delhi%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "new_delhi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Delhi+OR+%22New+Delhi%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "goa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Goa+OR+%22Goa+Panaji%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "panaji",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Goa+OR+%22Goa+Panaji%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ahmedabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "anand",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "banaskantha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bardoli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bharuch",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmedabad+OR+Anand+OR+Banaskantha+OR+Bardoli+OR+Bharuch%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhavnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dholera",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gandhinagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "junagadh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kalol",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhavnagar+OR+Dholera+OR+Gandhinagar+OR+Junagadh+OR+Kalol%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kheda",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kutch",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "navsari",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "patan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rajkot",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kheda+OR+Kutch+OR+Navsari+OR+Patan+OR+Rajkot%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sabarkantha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "surat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "surendranagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vadodara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "valsad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sabarkantha+OR+Surat+OR+Surendranagar+OR+Vadodara+OR+Valsad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vapi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Vapi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jamshedpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ranchi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dhanbad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jamshedpur+OR+Ranchi+OR+Dhanbad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "calicut",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ernakulam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kochi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "palakkad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thrissur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kozhikode+OR+Ernakulam+OR+Kochi+OR+Palakkad+OR+Thrissur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "trivandrum",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thiruvananthapuram%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bangalore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "belgaum",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hubli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mangalore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mysore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bengaluru+OR+Belgaum+OR+Hubballi-Dharwad+OR+Mangaluru+OR+Mysuru%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udupi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Udupi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "shimla",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "solan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "baddi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dharamshala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kullu",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Shimla+OR+Solan+OR+Baddi+OR+Dharamshala+OR+Kullu%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mandi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mandi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mohali",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ludhiana",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "amritsar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jalandhar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "patiala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mohali+OR+Ludhiana+OR+Amritsar+OR+Jalandhar+OR+Patiala%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hoshiarpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhatinda",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sangrur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hoshiarpur+OR+Bhatinda+OR+Sangrur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chennai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "madurai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "coimbatore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tiruchirappalli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "salem",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chennai+OR+Madurai+OR+Coimbatore+OR+Tiruchirappalli+OR+Salem%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tirunelveli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vellore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tiruppur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "erode",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thoothukudi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Tirunelveli+OR+Vellore+OR+Tiruppur+OR+Erode+OR+Thoothukudi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thanjavur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dindigul",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hosur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "avadi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "cuddalore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thanjavur+OR+Dindigul+OR+Hosur+OR+Avadi+OR+Cuddalore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tambaram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "namakkal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pudukkottai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tiruvannamalai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Karur+OR+Tambaram+OR+Namakkal+OR+Pudukkottai+OR+Tiruvannamalai%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hyderabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "warangal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nizamabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karimnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "khammam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hyderabad+OR+Warangal+OR+Nizamabad+OR+Karimnagar+OR+Khammam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mahabubnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mancherial",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nalgonda",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "suryapet",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mahabubnagar+OR+Mancherial+OR+Nalgonda+OR+Suryapet%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kolkata",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "howrah",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "asansol",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "durgapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "siliguri",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kolkata+OR+Howrah+OR+Asansol+OR+Durgapur+OR+Siliguri%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kharagpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Kharagpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "agartala",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ambassa",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "belonia",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dharmanagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kailashahar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agartala+OR+Ambassa+OR+Belonia+OR+Dharmanagar+OR+Kailashahar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udaipur_tripura",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Udaipur+Tripura%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mumbai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pune",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "navi_mumbai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thane",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kalyan_dombivli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Mumbai+OR+Pune+OR+%22Navi+Mumbai%22+OR+Thane+OR+Kalyan-Dombivli%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nagpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nashik",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "aurangabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kolhapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "solapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Nagpur+OR+Nashik+OR+Aurangabad+OR+Kolhapur+OR+Solapur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ahmednagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "amravati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "akola",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jalgaon",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nanded",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ahmednagar+OR+Amravati+OR+Akola+OR+Jalgaon+OR+Nanded%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "latur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sangli",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ratnagiri",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chandrapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "wardha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Latur+OR+Sangli+OR+Ratnagiri+OR+Chandrapur+OR+Wardha%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dhule",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jalna",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "yavatmal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "beed",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "osmanabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dhule+OR+Jalna+OR+Yavatmal+OR+Beed+OR+Osmanabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "palghar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sindhudurg",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "raigad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Palghar+OR+Sindhudurg+OR+Raigad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhubaneswar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "cuttack",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "puri",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rourkela",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sambalpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhubaneswar+OR+Cuttack+OR+Puri+OR+Rourkela+OR+Sambalpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "berhampur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Berhampur+OR+Balasore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "balasore",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Berhampur+OR+Balasore%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dehradun",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "haridwar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "roorkee",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rudrapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rishikesh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Dehradun+OR+Haridwar+OR+Roorkee+OR+Rudrapur+OR+Rishikesh%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "haldwani",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kotdwar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "lansdowne",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Haldwani+OR+Kotdwar+OR+Lansdowne%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pondicherry",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "karaikal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mahe",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ozhukarai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "yanam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Puducherry+OR+Karaikal+OR+Mahe+OR+Ozhukarai+OR+Yanam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jaipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhiwadi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kota",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udaipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jodhpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jaipur+OR+Bhiwadi+OR+Kota+OR+Udaipur+OR+Jodhpur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ajmer",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sikar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "alwar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "neemrana",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bikaner",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ajmer+OR+Sikar+OR+Alwar+OR+Neemrana+OR+Bikaner%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bhilwara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pali",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sri_ganganagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sirohi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tonk",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bhilwara+OR+Pali+OR+%22Sri+Ganganagar%22+OR+Sirohi+OR+Tonk%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hanumangarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nagaur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "barmer",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jhalawar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hanumangarh+OR+Nagaur+OR+Barmer+OR+Jhalawar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "noida",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ghaziabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "lucknow",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kanpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "varanasi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28%22Greater+Noida%22+OR+Ghaziabad+OR+Lucknow+OR+Kanpur+OR+Varanasi%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "agra",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "meerut",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "vrindavan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "allahabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mathura",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agra+OR+Meerut+OR+Vrindavan+OR+Allahabad+OR+Mathura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gorakhpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bareilly",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "aligarh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jhansi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "moradabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gorakhpur+OR+Bareilly+OR+Aligarh+OR+Jhansi+OR+Moradabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "barabanki",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "firozabad",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Hapur+OR+Barabanki+OR+Firozabad%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jammu",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "srinagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "anantnag",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "baramulla",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kathua",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Jammu+OR+Srinagar+OR+Anantnag+OR+Baramulla+OR+Kathua%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "udhampur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Udhampur%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "leh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kargil",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "drass",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nyoma",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "padum",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Leh+OR+Kargil+OR+Drass+OR+Nyoma+OR+Padum%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sankoo",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Sankoo%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gangtok",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "gyalshing",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mangan",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "namchi",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rangpo",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Gangtok+OR+Gyalshing+OR+Mangan+OR+Namchi+OR+Rangpo%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "singtam",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Singtam%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "chumoukedima",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "dimapur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kohima",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mokokchung",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tuensang",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Chumoukedima+OR+Dimapur+OR+Kohima+OR+Mokokchung+OR+Tuensang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "wokha",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Wokha%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "aizawl",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "champhai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kolasib",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "lunglei",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "saitual",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Aizawl+OR+Champhai+OR+Kolasib+OR+Lunglei+OR+Saitual%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "serchhip",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Serchhip%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "baghmara",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "jowai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "nongpoh",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "shillong",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tura",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Baghmara+OR+Jowai+OR+Nongpoh+OR+Shillong+OR+Tura%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "williamnagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Williamnagar%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "bishnupur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "churachandpur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "imphal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kakching",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "senapati",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Bishnupur+OR+Churachandpur+OR+Imphal+OR+Kakching+OR+Senapati%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "thoubal",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Thoubal%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "agatti",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "amini",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "andrott",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "kavaratti",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "minicoy",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Agatti+OR+Amini+OR+Andrott+OR+Kavaratti+OR+Minicoy%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "itanagar",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "naharlagun",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "namsai",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "pasighat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "tawang",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Itanagar+OR+Naharlagun+OR+Namsai+OR+Pasighat+OR+Tawang%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "ziro",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Ziro%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "diglipur",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "hut_bay",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "mayabunder",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "rangat",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
+  },
+  {
+    "code": "sri_vijaya_puram",
+    "urls": [
+      "https://www.bing.com/news/search?q=%28Diglipur+OR+%22Hut+Bay%22+OR+Mayabunder+OR+Rangat+OR+%22Sri+Vijaya+Puram%22%29+%28metro+OR+expressway+OR+%22development+authority%22+OR+%22smart+city%22+OR+RERA+OR+%22land+pooling%22+OR+plots%29&format=rss&setlang=en-IN&cc=IN&qft=sortbydate%3D%221%22"
+    ]
   }
 ];
