@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T07:40:32.023Z",
+  "updatedAt": "2027-01-02T08:54:29.188Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25339,6 +25339,32 @@
       "claimedAt": "2027-01-02T07:40:29.462Z",
       "expiresAt": "2027-01-02T07:55:29.462Z",
       "finalizedAt": "2027-01-02T07:40:32.023Z"
+    },
+    {
+      "claimId": "6f641afc-1f03-4214-9cac-9ce546440846",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://kannada.oneindia.com/news/bengaluru/bengaluru-property-dk-shivakumar-s-big-announcement-for-property-owners-online-platform-for-drc-an-478975.html",
+        "title-city:bengaluru property ಆಸ ತ ದ ರರ ಗ ಡ ಕ ಶ ವಕ ಮ ರ ಗ ಡ ನ ಯ ಸ ಡ ಆರ ಸ ಟ ಡ ಆರ ಗ ಆನ ಲ ನ ವ ದ ಕ|bangalore",
+        "dedupe:cec8adf99470520c948982ce0bcec5121e6c111a9f5f06daa79264777f3eba0f",
+        "dedupe:c893d5f72fa54ae859da2dd913b135bb2d663948266135ecac6ce22dd804b69c",
+        "dedupe:b1b076dfac993975c90aff97bccb911b331f5bb36f0343bd4adc7d9efa345bbf",
+        "dedupe:fc450b3366e8e968bdb89322eb41bf339ccf19fe64a96be7e47d21b561802522",
+        "dedupe:daad5a0ba31fa4383f9164cd7e1a6cbd19071553dc795d52ecc26aaac5821bed",
+        "dedupe:1c199ec057e259e6a3e9c9e9487c5ea0c6b88ec8b45119fa7003ba0f275ce9a6"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "bangalore",
+      "displayTitle": "Bengaluru Property: ಆಸ್ತಿದಾರರಿಗೆ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಗುಡ್ನ್ಯೂಸ್; ಡಿಆರ್ಸಿ, ಟಿಡಿಆರ್ಗೆ ಆನ್ಲೈನ್ ವೇದಿಕೆ!",
+      "canonicalEventCity": "bangalore",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "bangalore"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T08:54:29.188Z",
+      "expiresAt": "2027-01-02T09:09:29.188Z"
     }
   ]
 }
