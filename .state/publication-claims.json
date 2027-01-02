@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T07:40:29.462Z",
+  "updatedAt": "2027-01-02T07:40:32.023Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25315,7 +25315,7 @@
     },
     {
       "claimId": "562b42d0-61ef-4024-ad5d-7b21825f2a94",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://propnewstime.com/latestnewsstories/ndqzotq=/hilite-group-enters-kochi-with-4-75-acre-waterfront-retail-and-leisure-project",
         "title-city:hilite group enters kochi with 4 75 acre waterfront retail and leisure project|kochi",
@@ -25337,7 +25337,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T07:40:29.462Z",
-      "expiresAt": "2027-01-02T07:55:29.462Z"
+      "expiresAt": "2027-01-02T07:55:29.462Z",
+      "finalizedAt": "2027-01-02T07:40:32.023Z"
     }
   ]
 }
