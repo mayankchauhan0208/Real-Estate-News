@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:55:27.753Z",
+  "updatedAt": "2027-01-02T08:55:30.167Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25477,7 +25477,7 @@
     },
     {
       "claimId": "14af6d88-d4bf-4c5a-8492-f3c85ba79ce8",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://jagran.com/uttar-pradesh/noida-yeida-2026-industrial-investment-22080-crore-98-plots-34000-jobs-40487858.html",
         "title-city:यम न स ट म न व श क रफ त र द ग न 98 औद य ग क भ ख ड स आए 22 080 कर ड 34 हज र र जग र क उम म द|noida",
@@ -25499,7 +25499,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T08:55:27.753Z",
-      "expiresAt": "2027-01-02T09:10:27.753Z"
+      "expiresAt": "2027-01-02T09:10:27.753Z",
+      "finalizedAt": "2027-01-02T08:55:30.167Z"
     }
   ]
 }
