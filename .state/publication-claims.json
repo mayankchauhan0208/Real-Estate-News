@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T08:55:18.302Z",
+  "updatedAt": "2027-01-02T08:55:27.753Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25474,6 +25474,32 @@
       "claimedAt": "2027-01-02T08:55:16.049Z",
       "expiresAt": "2027-01-02T09:10:16.049Z",
       "finalizedAt": "2027-01-02T08:55:18.302Z"
+    },
+    {
+      "claimId": "14af6d88-d4bf-4c5a-8492-f3c85ba79ce8",
+      "status": "CLAIMED",
+      "identityKeys": [
+        "url:https://jagran.com/uttar-pradesh/noida-yeida-2026-industrial-investment-22080-crore-98-plots-34000-jobs-40487858.html",
+        "title-city:यम न स ट म न व श क रफ त र द ग न 98 औद य ग क भ ख ड स आए 22 080 कर ड 34 हज र र जग र क उम म द|noida",
+        "dedupe:c449c86079b60055e99c05f3e352c50fc11fdd1153cd8154c5be27320a792a29",
+        "dedupe:89b8550e1358e99cfc9acf7880dc599e64fd3a0654d2b38d292bb70b62403bf9",
+        "dedupe:4a863dfa0cdc449c5846dd574bda57c1a731cb8faee14289ad7556ac3dc5f28a",
+        "dedupe:8f9c026dae9f85f1e2ceeb39a23f47ec1bde046f69810b4c22d4465a8ae3a829",
+        "dedupe:7af67a027749a14d9ab651e81b68d0afbdb10dc1e22a5312e7d6e50a4f502c47",
+        "dedupe:34936fa9a89cd2c4d4aea722880cb900e8952067f8681607d655401096cee111"
+      ],
+      "semanticIdentity": null,
+      "publishedCity": "noida",
+      "displayTitle": "यमुना सिटी में निवेश की रफ्तार दोगुनी, 98 औद्योगिक भूखंडों से आए 22,080 करोड़; 34 हजार रोजगार की उम्मीद",
+      "canonicalEventCity": "noida",
+      "canonicalEventFingerprint": "",
+      "semanticClusterId": "",
+      "city": [
+        "noida"
+      ],
+      "originMode": "NORMAL",
+      "claimedAt": "2027-01-02T08:55:27.753Z",
+      "expiresAt": "2027-01-02T09:10:27.753Z"
     }
   ]
 }
