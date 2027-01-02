@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T16:43:40.505Z",
+  "updatedAt": "2027-01-02T16:43:43.589Z",
   "claims": [
     {
       "claimId": "099d3f76-1980-4fa7-a199-23617b4c08ef",
@@ -25744,7 +25744,7 @@
     },
     {
       "claimId": "3a652011-f938-43ab-9e93-45a061ae5640",
-      "status": "CLAIMED",
+      "status": "PUBLISHED",
       "identityKeys": [
         "url:https://proppuls.in/hyderabad-resale-homes-middle-class-buyers-property-trend",
         "title-city:resale homes gain traction in hyd|hyderabad",
@@ -25766,7 +25766,8 @@
       ],
       "originMode": "NORMAL",
       "claimedAt": "2027-01-02T16:43:40.505Z",
-      "expiresAt": "2027-01-02T16:58:40.505Z"
+      "expiresAt": "2027-01-02T16:58:40.505Z",
+      "finalizedAt": "2027-01-02T16:43:43.589Z"
     }
   ]
 }
